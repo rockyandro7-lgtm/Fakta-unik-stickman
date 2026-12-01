@@ -63,7 +63,7 @@ Semua [Perlu cek] ke sumber primer sebelum naskah; yang bertanda (!) paling perl
 | 30-11 | 05.30 | Trik viral biji alpukat gagal, guacamole cokelat | Enzim + oksigen; biji cuma melindungi bagian yang ditutupinya. Jeruk nipis / plastik rapat menang | dapur |
 | 30-11 | 15.30 | Jari keriput setelah mandi lama | Bukan kemasukan air: perintah saraf (pembuluh menyempit); jari dengan saraf putus tidak keriput | rumah |
 | 1-12 | 05.30 | AC diset 16 derajat biar cepat dingin | Kecepatan mendinginkan sama; 16 cuma membuat kompresor tidak berhenti = boros. (Uji ulang topik AC dengan hook stickman, bukan infografis) | `rumahBG` |
-| 1-12 | 15.30 | Noda kunyit digosok sabun malah jadi MERAH (!) | Kurkumin berubah warna di sabun basa; pudar kena sinar matahari | `env_jemur.js` |
+| 1-12 | 15.30 → 2-12 05.30 | **SUDAH DIRENDER 1-12** (`episodes/kunyit/`, usulan tayang Rabu 2-12 05.30): Noda kunyit dikucek sabun malah jadi MERAH | Kurkumin = indikator: kuning -> merah di pH 7,5-8,5 (sabun basa), dibilas balik kuning; sinar matahari memecahnya jadi zat tak berwarna (Priyadarsini 2014) | halaman (`halamanBG`) + `rumahBG` |
 | 2-12 | 05.30 | Es teh gula 5 sendok tetap tawar | Gula sulit larut di air dingin, mengendap; warung melarutkan di teh panas / air gula dulu | `warungBG` |
 | 2-12 | 15.30 | Bau tanah habis hujan | Dibuat bakteri tanah (geosmin); hidung manusia sangat peka terhadapnya (!) | `terasBG` |
 | 3-12 | 05.30 | Kucing dikasih susu malah diare | Kucing dewasa tidak mencerna laktosa; tambahkan "bukan pengganti saran dokter hewan" | rumah |
