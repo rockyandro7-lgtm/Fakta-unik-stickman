@@ -1,4 +1,4 @@
-# Metadata YouTube Shorts: AC diset 16 derajat biar cepat dingin (dirender 3-12-2026, 62,2 dtk)
+# Metadata YouTube Shorts: AC diset 16 derajat biar cepat dingin (dirender 3-12-2026, 63,8 dtk; suara v2: "AC" dibaca "ase")
 
 **Judul (pilih satu):**
 1. AC Diset 16 Derajat Biar Cepat Dingin? #shorts  (rekomendasi)
@@ -27,6 +27,6 @@ ac 16 derajat, suhu ac yang benar, ac cepat dingin, ac boros listrik, suhu ac he
 - Dibuat dari aset video yang sama: `node thumb.js`.
 
 ## Data pendukung
-- Durasi 62,2 dtk, 1080x1920, 30 fps. Render: `ac-16.mp4` (**upload yang ini**) + `ac-16_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
-- Suara: ElevenLabs "Jonathan Wiratama", eleven_v4 (sekitar 929 kredit) + Scribe (sekitar 405 kredit).
+- Durasi 63,8 dtk, 1080x1920, 30 fps. Render: `ac-16.mp4` (**upload yang ini**) + `ac-16_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
+- Suara: ElevenLabs "Jonathan Wiratama", eleven_v4. Take 1 (sekitar 929 kredit + Scribe 405) membaca "A C"; take 2 dengan prompt "ase" (sekitar 932 kredit + Scribe 410) yang dipakai.
 - Tanpa CTA di video, tanpa taruhan, tanpa lelucon sisipan. Sumber fakta: `SUMBER.md` (U.S. DOE Energy Saver, Carrier, Trane, PG&E, Midea Indonesia, jurnal ITNY/Unissula, Kementerian ESDM, Permen ESDM 13/2012).

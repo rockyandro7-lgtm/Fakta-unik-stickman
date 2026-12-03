@@ -17,6 +17,7 @@ Video explainer stickman vertikal (1080x1920, 30 fps) untuk channel YouTube **Mi
 - **Hook di 0,1 detik:** suara dan gerakan mulai di frame pertama; klaim mitos ada di kalimat pertama.
 - Durasi target **30-40 detik**, sekitar 90-100 kata. Tulis angka sebagai digit ("4 sampai 60 derajat", "2 jam").
 - Tidak ada tanda pisah panjang (em dash) di layar.
+- **Singkatan dibaca seperti orang Indonesia sehari-hari (pemilik 3-12-2026: "AC" harus "ase", bukan "A C").** Di prompt suara ElevenLabs tulis sesuai ucapan (`ase`, `asenya`), di `script.json` tetap ejaan caption (`AC`, `AC-nya`). Scribe menulis "ase" kembali sebagai "AC"/"ACnya", jadi biasanya tidak perlu `merge.json`. Cek singkatan lain dengan cara yang sama sebelum membuat suara (contoh: TV = "tivi", HP = "hape").
 - **Jangan menyebut proses cek fakta di narasi atau layar** (tidak ada kalimat "kami cek ke jurnal/sumber ilmiah", tidak ada ikon jurnal). Pengecekan tetap wajib dilakukan di balik layar; sumber dicatat di file catatan, bukan diucapkan.
 
 ## Persiapan lingkungan (sekali per sesi)
