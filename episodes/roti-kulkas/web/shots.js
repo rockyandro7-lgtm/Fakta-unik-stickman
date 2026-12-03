@@ -74,7 +74,7 @@ function rotiTeflon(c, o = {}) { const u = clamp(o.flip || 0); drawRoti(c, 0, -1
 // Waktu negatif (dipakai shot loop terakhir): Budi mengambil roti dari kulkas, lalu mengangkatnya. Frame 0 = roti sedang diayun ke meja.
 const H0 = { ro: wt(0, 'roti'), ba: wt(0, 'baru'), du: wt(0, 'dua'), ku: wt(0, 'kulkas'), ud: wt(0, 'udah'), ke: wt(0, 'keras'), ka: wt(0, 'kayak'), pa: wt(0, 'papan') };
 const HIT0 = [.08, H0.ke + .05, H0.ka + .05, H0.pa + .08];
-const P_IN = [150, 1030, -.08], P_OUT = [420, 1080, .18], P_REST = [560, 1120, .12], P_UP = [548, 1030, .25], P_HIT = [505, 1318, 0], P_MID = [530, 1210, .1];
+const P_IN = [385, 1275, -.06], P_OUT = [420, 1080, .18], P_REST = [560, 1120, .12], P_UP = [548, 1030, .25], P_HIT = [505, 1318, 0], P_MID = [530, 1210, .1];
 const HAND0 = mono([[-9, P_IN], [-2.0, P_IN], [-1.45, P_OUT, easeInOut], [-1.0, P_REST, easeOut], [-.6, P_REST], [-.3, P_UP, easeInOut], [HIT0[0], P_HIT, easeIn], [.4, P_REST, easeOut],
   [H0.ke - .6, P_REST], [H0.ke - .28, P_UP, easeInOut], [HIT0[1], P_HIT, easeIn], [HIT0[2] - .13, P_MID, easeOut], [HIT0[2], P_HIT, easeIn], [HIT0[3] - .12, P_MID, easeOut], [HIT0[3], P_HIT, easeIn], [HIT0[3] + .4, P_REST, easeOut]]);
 const cam0 = tl => CKS(tl, [[-3, { x: 230, y: 1080, z: 1.45 }], [-1.6, { x: 240, y: 1085, z: 1.45 }], [-.9, { x: 340, y: 1130, z: 1.55 }, easeInOut], [0, { x: 385, y: 1160, z: 1.6 }, ease],
@@ -102,7 +102,7 @@ SH(ls(1), ls(2), { tr: 'whip' }, (ctx, lt, t) => {
   const cam = CKS(t, [[ls(1), { x: -190, y: 1080, z: 1.32 }], [T1.ku, { x: -200, y: 1085, z: 1.36 }, ease], [ls(2), { x: -205, y: 1090, z: 1.4 }, ease]], 2);
   const laugh = win(t, T1.ng - .05, T1.ku + .1, .1), pt = win(t, T1.ku - .1, T1.bd + .1, .2);
   dapur(ctx, t, cam, { plateN: 3,
-    fR: EM(t, [[ls(1), 'licik', { look: [.7, 0] }], [T1.ng, { eyes: 'happy', mouth: 'teeth', browUp: .35 }], [T1.ny, 'sombong', { look: [.7, -.2] }], [T1.ke, 'licik', { look: [.9, .1] }]], 3),
+    fR: EM(t, [[ls(1) - .1, 'licik', { look: [.7, 0] }], [T1.ng, { eyes: 'happy', mouth: 'teeth', browUp: .35 }], [T1.ny, 'sombong', { look: [.7, -.2] }], [T1.ke, 'licik', { look: [.9, .1] }]], 3),
     rExtra: { bob: laugh * Math.abs(Math.sin(t * 16)) * .02, headTilt: laugh * Math.sin(t * 13) * .07 },
     armsR: { L: laugh > 0 ? reach(RTL.rani, BK, S, 1, RTL.rani - 40, 1290, -1) : idleArms(t, 1).L, R: pt > 0 ? reach(RTL.rani, BK, S, 1, lerp(RTL.rani + 80, RTL.rani + 230, easeOut(pt)), lerp(1250, 1040, easeOut(pt)), 1) : idleArms(t, 1).R } });
   const hk = inv(T1.ku - .1, T1.ku + .25, t), hp = toScreen(cam, RTL.rani + 70, HEADY - 120);
@@ -170,7 +170,7 @@ SH(ls(4), T4.lu, { tr: 'whip' }, (ctx, lt, t) => {
     armsB: { R: reach(RTL.budi, BK, S, 1, hand[0], hand[1], 1), L: idleArms(t).L },
     extra: c => { drawRoti(c, SL[0], SL[1], .8, { hard: 1, wet, t, drip: wet > .3 });
       drawBotolSemprot(c, base[0], base[1], .5, { press }); kabutSemprot(c, m[0], m[1], ang, press, t, 3, 190); } });
-  puls.forEach((p, i) => { const q = toScreen(cam, m[0] + 20, m[1] - 70); sfxS(ctx, 'PSST!', q[0] + i * 40, q[1] - i * 30, 70, win(t, p, p + .4, .08), '#9fd3ff', -.1); });
+  puls.forEach((p, i) => { const q = toScreen(cam, m[0] + 20, m[1] - 70); sfxS(ctx, 'PSST!', q[0] + i * 70, q[1] - i * 80, 70, win(t, p, p + .28, .06), '#9fd3ff', -.1 + i * .08); });
   tagSeq(ctx, t, [['SEMPROT AIR', T4.se - .05, null, '#9fd3ff', 108]], 290);
 });
 // ===== 4b (sisipan) Luarnya lembek, dalamnya tetap keras =====

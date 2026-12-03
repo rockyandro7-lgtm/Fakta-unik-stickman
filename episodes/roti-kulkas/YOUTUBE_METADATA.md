@@ -1,4 +1,4 @@
-# Metadata YouTube Shorts: Roti tawar di kulkas malah cepat keras (dibuat 3-12-2026, durasi ±63 dtk)
+# Metadata YouTube Shorts: Roti tawar di kulkas malah cepat keras (dibuat 3-12-2026, durasi 64,7 dtk)
 
 **Judul (pilih satu):**
 1. Roti di Kulkas Malah Cepat Keras? #shorts  (rekomendasi)
@@ -27,6 +27,6 @@ roti tawar keras, roti di kulkas, cara menyimpan roti tawar, roti tawar cepat ke
 - Dibuat dari aset video yang sama: `node thumb.js`.
 
 ## Data pendukung
-- Durasi ±63 dtk, 1080x1920, 30 fps. Render: `roti-kulkas.mp4` (**upload yang ini**) + `roti-kulkas_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
+- Durasi 64,7 dtk, 1080x1920, 30 fps. Render: `roti-kulkas.mp4` (**upload yang ini**) + `roti-kulkas_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
 - Suara: ElevenLabs "Jonathan Wiratama", eleven_v4 (sekitar 993 kredit + Scribe 413).
 - Tanpa CTA di video, tanpa taruhan, tanpa lelucon sisipan. Sumber fakta: `SUMBER.md` (Univ. of Guelph, Quadram Institute, America's Test Kitchen, AGRIS/FAO, Real Bread Campaign).

@@ -38,7 +38,7 @@ Satu analogi benda sehari-hari (nasi dingin keras, dikukus pulen lagi), lalu pen
 11a (dissolve) dingin: rantai pati merapat dan mengunci tetes air · 11b papan suhu: FREEZER beku, KULKAS paling cepat mengeras, MEJA pelan ·
 12a dipanasin: gembok lepas KLIK KLIK, rantai mengendur · 12b sisipan analogi: mangkuk nasi dingin diketok TOK, masuk dandang, keluar pulen beruap ·
 13a lima teman makan roti isi di dapur, ludes (NYAM NYAM) · 13b (dissolve) close-up freezer: sisa roti didorong masuk, berembun es ·
-13c loop ke hook (waktu negatif, frame terakhir = frame 0).
+13c loop ke hook (waktu negatif, frame terakhir = frame 0). Durasi akhir 64,7 dtk.
 
 ## Aset baru (`web/env_roti.js`, palet `RTP`, tata letak `RTL`)
 `drawRoti` satu fungsi untuk roti biasa/keras/basah (`wet`, `core` inti keras terlihat)/lepek (`droop`, ditekuk per pita)/panggang (`toast`)/ditekan (`press`)/digigit/beku (`frost`)/beruap/berwajah,
@@ -52,5 +52,6 @@ Di `shots.js`: `dapur()` (set bersama, opsi `pan: false`), `rotiTeflon`, `rotiDi
 - Jebakan nama: `drawSutil` dan `drawBotolMinyak` (env_nasi), `drawThermo` (env_home), `drawTermoPisang`, `drawTermoKilat`, `drawTermoMinyak`, `drawTermoRuang` sudah ada; termometer papan episode ini `drawTermoRoti`.
 - Lengan tokoh digambar sebelum kepala, meja, dan teflon: tangan Ibu di teflon memakai `armLen: 1.6` dan target lebih tinggi supaya tidak tertutup wajan.
 - Gagang teflon arah kiri (`dir: -1`) dipendekkan supaya tidak menabrak wajah Rani di shot 9; shot 13a menyembunyikan teflon (`pan: false`) supaya wajah teman paling kanan terlihat.
+- Di waktu negatif hook, roti dipegang di samping dada (`P_IN`), bukan di depan wajah.
 - Fungsi `puff` error bila radius negatif, jadi hook yang diputar dengan waktu negatif memakai `te = tl + 100` untuk animasi lingkungan.
 - Render ulang di Windows: `powershell -ExecutionPolicy Bypass -File fakta-unik/engine/tools/win/build.ps1 -Dir episodes/roti-kulkas`; thumbnail `node thumb.js`.
