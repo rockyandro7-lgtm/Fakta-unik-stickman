@@ -1,6 +1,6 @@
 # Mitos Rumahan: AC diset 16 derajat biar cepat dingin (setpoint = tujuan, bukan gas), tanpa CTA. Semua cue dari waktu kata (audio/words_new.json), aturan v6.
 # Suara (audio/vo_raw.mp3): ElevenLabs eleven_v4, voice Jonathan Wiratama (QC3gSHMyKh8m20lGyUNZ), generations_count 1, prompt = script.json digabung
-#   2-12-2026 take 1 (66,4 dtk, ~929 kredit) membaca "A C"; 3-12-2026 take 2 dengan prompt "ase"/"asenya" (caption tetap AC), 67,2 dtk mentah, ~932 kredit. Timing: Scribe eleven_scribe_v1 -> scribe_raw.json (~410 kredit; 131/131 kata cocok;
+#   2-12-2026 take 1 (66,4 dtk, ~929 kredit) membaca "A C"; 3-12-2026 take 2 prompt "ase" terbaca "A S E"; take 3 (dipakai) prompt "asé"/"asénya" (dipilih pemilik dari klip uji), 66,1 dtk mentah, ~932 kredit. Timing: Scribe eleven_scribe_v1 -> scribe_raw.json (~403 kredit; 131/131 kata cocok;
 #   merge.json: enam belas/dua puluh lima/tiga puluh/dua puluh delapan -> 16/25/30/28, tit tit tit -> tit-tit-tit, remot -> remote).
 # Sinkron: tools/sync/tighten.py --keep 0.26 (tanpa atempo) -> mapwords.py -> snaponset.py -> align_scribe.py.
 from audio_lib import *
@@ -93,7 +93,7 @@ place(sfx, acwind(W(7, 'dan') - B[7], 1.0, 1.0), B[7], .4)
 place(sfx, chatter(W(7, 'dan') - W(7, 'menggigil') + .2), W(7, 'menggigil'), .5)
 # 7b meteran bunyi tit-tit-tit, kompresor menderu
 TI = W(7, 'tittittit')
-for k, dt in enumerate([0, .36, .74]): place(sfx, beep(2900, .14), TI + dt, .75)
+for k, dt in enumerate([0, .36, .69]): place(sfx, beep(2900, .14), TI + dt, .75)
 place(sfx, compressor(B[8] - W(7, 'dan') + .2), W(7, 'dan'), .45)
 # 8 Rani: tujuan, bukan gas
 place(sfx, acwind(B[9] - B[8], .8, .8), B[8], .3)

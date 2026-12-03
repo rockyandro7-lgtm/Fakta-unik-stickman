@@ -207,7 +207,7 @@ SH(ls(6), ls(7), { tr: 'dissolve' }, (ctx, lt, t) => {
 
 // ===== 7a Sejam kemudian, Budi menggigil pakai selimut, =====
 const T7 = { se: wt(7, 'sejam'), ke: wt(7, 'kemudian'), bu: wt(7, 'budi'), me: wt(7, 'menggigil'), pa: wt(7, 'pakai'), sl: wt(7, 'selimut'), da: wt(7, 'dan'), mt: wt(7, 'meteran'), li: wt(7, 'listrik'), bn: wt(7, 'bunyi'), ti: wt(7, 'tittittit') };
-const TIT = [T7.ti, T7.ti + .36, T7.ti + .74];   // jarak tit di audio final (timemap)
+const TIT = [T7.ti, T7.ti + .36, T7.ti + .69];   // jarak tit di audio final (timemap)
 function budiBeku(c, t, x, face, flip = 1) {   // Budi terbungkus selimut, menggigil
   selimutBack(c, x, FT, S, t, 1);
   tokoh(c, t, BUDI, x + Math.sin(t * 47) * 3, face, { L: [.15, -.2], R: [.15, -.2] }, flip, { headTilt: Math.sin(t * 40) * .02 });

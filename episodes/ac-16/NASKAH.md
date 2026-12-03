@@ -45,9 +45,9 @@ Dipakai ulang: `RANI` (env_nasi), `drawWind` (env_health), `drawZzz` (env_listri
 Di `shots.js`: `rumah()` + `isiKamar()` (set bersama), `split()` + `splitScene()` (dua kamar berdampingan), `TEMP`/`tempB`/`tempR` (satu sumber suhu untuk semua shot), `budiBeku`, `papanScene`, `hookScene`.
 
 ## Catatan teknis
-- **Suara v2 (3-12-2026, permintaan pemilik):** take pertama membaca "AC" sebagai "A C". Prompt suara diganti `ase`/`asenya` (caption tetap `AC`); Scribe menulisnya kembali "AC"/"ACnya". Suara final 63,24 dtk, video 63,8 dtk.
+- **Ucapan "AC" (3-12-2026, permintaan pemilik):** v1 prompt `AC` terbaca "A C"; v2 prompt `ase` terbaca "A S E" (tidak ketahuan karena Scribe tetap menulis "AC"); klip uji 4 ejaan (`a-se`, `asé`, `asse`, `a se`), pemilik memilih **`asé`**. v3 = prompt `asé`/`asénya`, caption tetap `AC`. Suara final 61,82 dtk, video 62,4 dtk.
 - Scribe mengeja angka ("enam belas", "dua puluh lima", "tiga puluh", "dua puluh delapan"), menulis "remot" dan "tit, tit, tit": `merge.json` menggabungkan ke "16", "25", "30", "28", "remote", "tit-tit-tit".
-  Bunyi meteran di video memakai waktu token `tit-tit-tit` + 0,36 dan + 0,74 dtk (jarak tit di audio final, dihitung lewat `audio/timemap.json`).
+  Bunyi meteran di video memakai waktu token `tit-tit-tit` + 0,36 dan + 0,69 dtk (jarak tit di audio final, dihitung lewat `audio/timemap.json`).
 - Split screen: kamera panel `{x: 565, y: 880, z: .84-.96}` supaya tokoh (x 400) dan termometer (x 760) sama-sama masuk. Teks tag di shot kamar ditaruh di y 1650 (di y 300 menabrak AC).
 - Jebakan nama: `drawThermo` (env_home), `drawTermoMinyak`, `drawTermoPisang`, `drawTermoKilat` sudah ada; termometer episode ini `drawTermoRuang`.
 - Render ulang di Windows: `powershell -ExecutionPolicy Bypass -File fakta-unik/engine/tools/win/build.ps1 -Dir episodes/ac-16`; thumbnail `node thumb.js`.
