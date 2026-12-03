@@ -189,7 +189,7 @@ SH(ls(5), ls(6), { tr: 'whip' }, (ctx, lt, t) => {
   nameTags(ctx, t, 1, 'BUDI 16°', 'RANI 25°');
   tagSeq(ctx, t, [['20 MENIT', T5.du - .05, T5.n, '#fff', 110]], 1650);
   if (t > T5.kl - .1) scrTag(ctx, 'KALEM', inv(T5.kl - .1, T5.kl + .05, t), '#9dff7a', 1650, 110, 810);
-  if (t > T5.n - .05) scrTag(ctx, '25°', inv(T5.n - .05, T5.n + .1, t), '#ffc08a', 1650, 110, 270);
+  { const t25 = fe(5, '25') - .1; if (t > t25) scrTag(ctx, '25°', inv(t25, t25 + .15, t), '#ffc08a', 1650, 110, 270); }
 });
 
 // ===== 6 Kamar Budi juga 25, tapi AC-nya terus ngebut. =====
@@ -207,7 +207,7 @@ SH(ls(6), ls(7), { tr: 'dissolve' }, (ctx, lt, t) => {
 
 // ===== 7a Sejam kemudian, Budi menggigil pakai selimut, =====
 const T7 = { se: wt(7, 'sejam'), ke: wt(7, 'kemudian'), bu: wt(7, 'budi'), me: wt(7, 'menggigil'), pa: wt(7, 'pakai'), sl: wt(7, 'selimut'), da: wt(7, 'dan'), mt: wt(7, 'meteran'), li: wt(7, 'listrik'), bn: wt(7, 'bunyi'), ti: wt(7, 'tittittit') };
-const TIT = [T7.ti, T7.ti + .48, T7.ti + 1.0];
+const TIT = [T7.ti, T7.ti + .33, T7.ti + .71];   // jarak tit di audio final (timemap)
 function budiBeku(c, t, x, face, flip = 1) {   // Budi terbungkus selimut, menggigil
   selimutBack(c, x, FT, S, t, 1);
   tokoh(c, t, BUDI, x + Math.sin(t * 47) * 3, face, { L: [.15, -.2], R: [.15, -.2] }, flip, { headTilt: Math.sin(t * 40) * .02 });

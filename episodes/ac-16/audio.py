@@ -93,7 +93,7 @@ place(sfx, acwind(W(7, 'dan') - B[7], 1.0, 1.0), B[7], .4)
 place(sfx, chatter(W(7, 'dan') - W(7, 'menggigil') + .2), W(7, 'menggigil'), .5)
 # 7b meteran bunyi tit-tit-tit, kompresor menderu
 TI = W(7, 'tittittit')
-for k, dt in enumerate([0, .48, 1.0]): place(sfx, beep(2900, .16), TI + dt, .75); place(sfx, beep(2900, .16), TI + dt + .19, .5)
+for k, dt in enumerate([0, .33, .71]): place(sfx, beep(2900, .14), TI + dt, .75)
 place(sfx, compressor(B[8] - W(7, 'dan') + .2), W(7, 'dan'), .45)
 # 8 Rani: tujuan, bukan gas
 place(sfx, acwind(B[9] - B[8], .8, .8), B[8], .3)
