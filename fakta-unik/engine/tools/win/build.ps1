@@ -27,6 +27,16 @@ Write-Host '== final mux'
 ffmpeg -v error -y -i silent.mp4 -i audio\mix.wav -map 0:v -map 1:a -c:v copy -af 'alimiter=limit=0.8:attack=2:release=60,loudnorm=I=-14:TP=-1.5:LRA=9' -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$name.part.mp4"
 if ($LASTEXITCODE) { throw 'mux gagal' }
 Move-Item -Force "$name.part.mp4" "$name.mp4"; Write-Host "done: $(Join-Path $Dir "$name.mp4")"
+# MP4 asli wajib di bawah 100 MB supaya bisa disimpan di HP (permintaan pemilik 3-12-2026).
+$sz = (Get-Item "$name.mp4").Length
+if ($sz -gt 95000000) {
+  $dur = [double](ffprobe -v error -show_entries format=duration -of csv=p=0 "$name.mp4")
+  $vb = [int](90e6 * 8 / $dur / 1000) - 200
+  Write-Host "== $([int]($sz / 1e6)) MB > 95 MB, kompres ulang video ke ${vb}k"
+  ffmpeg -v error -y -i "$name.mp4" -c:v libx264 -preset slow -b:v "${vb}k" -maxrate "$([int]($vb * 1.5))k" -bufsize "$($vb * 2)k" -pix_fmt yuv420p -c:a copy -movflags +faststart "$name.part.mp4"
+  if ($LASTEXITCODE) { throw 'kompres asli gagal' }
+  Move-Item -Force "$name.part.mp4" "$name.mp4"; Write-Host "done: $([int]((Get-Item "$name.mp4").Length / 1e6)) MB"
+}
 # versi kecil untuk dikirim (permintaan pemilik 21-11-2026)
 Write-Host '== versi kecil'
 ffmpeg -v error -y -i "$name.mp4" -c:v libx264 -preset slow -crf 24 -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart "${name}_kecil.part.mp4"

@@ -30,6 +30,17 @@ ffmpeg -v error -y -i silent.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v copy \
   -af "alimiter=limit=0.8:attack=2:release=60,loudnorm=I=-14:TP=-1.5:LRA=9" \
   -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$NAME.part.mp4"
 mv "$NAME.part.mp4" "$NAME.mp4"; echo "done: $DIR/$NAME.mp4"
+# MP4 asli wajib di bawah 100 MB supaya bisa disimpan di HP (permintaan pemilik 3-12-2026).
+# Bila lebih dari 95 MB, video dikompres ulang ke sekitar 90 MB (audio disalin apa adanya).
+SZ=$(stat -c %s "$NAME.mp4")
+if [ "$SZ" -gt 95000000 ]; then
+  DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$NAME.mp4")
+  VB=$(python3 -c "print(int(90e6*8/$DUR/1000) - 200)")
+  echo "== $((SZ / 1000000)) MB > 95 MB, kompres ulang video ke ${VB}k"
+  ffmpeg -v error -y -i "$NAME.mp4" -c:v libx264 -preset slow -b:v ${VB}k -maxrate $((VB * 3 / 2))k -bufsize $((VB * 2))k \
+    -pix_fmt yuv420p -c:a copy -movflags +faststart "$NAME.part.mp4"
+  mv "$NAME.part.mp4" "$NAME.mp4"; echo "done: $DIR/$NAME.mp4 ($(( $(stat -c %s "$NAME.mp4") / 1000000 )) MB)"
+fi
 # versi kecil untuk dikirim ke pemilik (wajib dilampirkan otomatis bersama MP4 asli, permintaan pemilik 21-11-2026)
 echo "== versi kecil"
 ffmpeg -v error -y -i "$NAME.mp4" -c:v libx264 -preset slow -crf 24 -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart "${NAME}_kecil.part.mp4"
