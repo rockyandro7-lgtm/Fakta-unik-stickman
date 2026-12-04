@@ -68,7 +68,7 @@ Semua [Perlu cek] ke sumber primer sebelum naskah; yang bertanda (!) paling perl
 | 2-12 | 15.30 | Bau tanah habis hujan | Dibuat bakteri tanah (geosmin); hidung manusia sangat peka terhadapnya (!) | `terasBG` |
 | 3-12 | 05.30 | Kucing dikasih susu malah diare | Kucing dewasa tidak mencerna laktosa; tambahkan "bukan pengganti saran dokter hewan" | rumah |
 | 3-12 | 15.30 | Susu mendidih meluap, air tidak | Lapisan protein/lemak di permukaan menahan gelembung uap (!) | dapur |
-| 4-12 | 05.30 | Ikan amis makin dicuci makin bau | Bau dari senyawa basa (TMA); air saja tidak cukup, asam jeruk nipis mengikatnya (!) | dapur |
+| 4-12 | 05.30 → 15.30 | **SUDAH DIRENDER 4-12** (`episodes/ikan-amis/`, 58,3 dtk, 16 shot, dipilih pemilik; jadwal 15.30): Ikan amis dicuci 5x tetap amis (sudut naskah: air cuma membilas permukaan, bukan "makin dicuci makin bau") | Bau dari senyawa basa (TMA); air saja tidak cukup, asam jeruk nipis mengikatnya (!) | dapur |
 | 4-12 | 15.30 | Lantai keramik dingin, karpet hangat, termometer sama | Keramik menyedot panas kaki lebih cepat (konduksi), suhunya sama | rumah |
 | 5-12 | 05.30 | Bulu kaki dicukur jadi makin lebat? | Mitos: ujung jadi tumpul sehingga terasa kasar dan tampak gelap, jumlah dan tebal tidak berubah | rumah |
 | 5-12 | 15.30 | Daging rendang alot: direbus lebih lama malah empuk (!) | Otot mengeras di suhu tengah; kolagen baru lumer setelah lama | dapur |
