@@ -73,7 +73,7 @@ Semua [Perlu cek] ke sumber primer sebelum naskah; yang bertanda (!) paling perl
 | 5-12 | 05.30 | Bulu kaki dicukur jadi makin lebat? | Mitos: ujung jadi tumpul sehingga terasa kasar dan tampak gelap, jumlah dan tebal tidak berubah | rumah |
 | 5-12 | 15.30 | Daging rendang alot: direbus lebih lama malah empuk (!) | Otot mengeras di suhu tengah; kolagen baru lumer setelah lama | dapur |
 | 6-12 | 05.30 | Mangga dibungkus koran cepat matang | Gas etilen dari buah terperangkap, bukan panas koran (jangan berurutan dengan Pisang) | dapur |
-| 6-12 | 15.30 | Kipas angin di kamar kosong | Kipas mendinginkan kulit (penguapan), bukan ruangan; kamar kosong = buang listrik | rumah |
+| 6-12 | 15.30 | **SUDAH DIRENDER 6-12** (`episodes/kipas/`, ±60,5 dtk, 17 shot, dipilih pemilik; jadwal 15.30, menunggu review pemilik; cerita "menabung dingin" untuk Nenek, tokoh baru Nenek): Kipas angin di kamar kosong | Kipas mendinginkan kulit (penguapan), bukan ruangan; kamar kosong = buang listrik | rumah |
 | 7-12 | 05.30 → 4-12 05.30 | **SUDAH DIRENDER 3-12** (`episodes/roti-kulkas/`, 64,7 dtk, 24 shot, dipilih pemilik dari 5 usulan; usulan tayang Jumat 4-12 05.30, menunggu review pemilik): Roti tawar di kulkas malah cepat keras | Roti keras bukan kering: air kekunci pati yang mengkristal (retrogradasi), paling cepat di suhu kulkas; dipanaskan empuk lagi; freezer aman | dapur (`dapurBack` env_listrik + `env_roti.js`) |
 | 7-12 | 15.30 | Soda dikocok, diketuk tutupnya, tetap menyembur (!) | Ketukan tidak terbukti membantu; menunggu yang membuat gelembung naik dan pecah | warung |
 | 8-12 | 05.30 | Tutup toples macet, Budi kalah | Vakum + logam memuai lebih dari kaca: air panas di tutup, atau congkel sedikit supaya udara masuk | dapur |
