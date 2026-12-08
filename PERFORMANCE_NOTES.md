@@ -451,3 +451,19 @@ Kebocoran yang bisa diperbaiki:
 - Advanced mode, breakdown Content: metrik `ENGAGED_VIEWS`, `AVERAGE_WATCH_PERCENTAGE`, `SHORTS_FEED_IMPRESSIONS_VTR` (= stayed to watch), `SUBSCRIBERS_GAINED`, `RATINGS_LIKES`, `SHARINGS`, `COMMENTS` (parameter `t_metrics` di URL explore). Breakdown traffic: `dimension=TRAFFIC_SOURCE_TYPE`.
 - Kurva retensi per video: `studio.youtube.com/video/<id>/analytics/hub_overview/explore?entity_type=VIDEO&entity_id=<id>&time_period=lifetime&explore_type=AUDIENCE_RETENTION`. Kurva bisa dibaca dari `path.line-series` di SVG (sumbu % ada di elemen `text`).
 - Detik tiap kalimat naskah: kolom `s` dan `line` di `episodes/<nama>/audio/words_new.json` (sudah dalam waktu video final).
+
+## Snapshot 8-12-2026 22.39 WIB (screenshot app Studio, pemilik)
+| Short | Umur | Views | Like | Komen | APV |
+|---|---|---|---|---|---|
+| Garam biar air cepat mendidih | 7 jam 40 mnt | 1,0K (peringkat 10 dari 10) | 7 | 0 | 71,8% |
+| Ayam berkokok (kandang ditutup sarung) | 15 jam 16 mnt | 56K | 547 | 3 | - |
+| Tutup toples macet | 1 hari 3 jam | 40K | 663 | 3 | - |
+
+Channel 28 hari: 6,6M views, 58,3K jam tonton.
+
+Dugaan Garam berhenti di batch uji pertama (~1K):
+1. **Keyakinan yang dibantah bukan keyakinan umum penonton Indonesia.** Mitos "garam biar cepat mendidih" populer di luar negeri; di sini orang menabur garam untuk rasa, bukan kecepatan. Pemenang (Pisang, Telur, Laron, Nyamuk, Semut, Toples, Ayam) membantah hal yang penonton sendiri lakukan/alami. Penonton tidak merasa "itu aku".
+2. **Bukan keluhan.** Air lama mendidih jarang dikeluhkan; tidak ada rasa sakit/rugi yang dikenali di frame 0.
+3. **Jawaban kecil dan sudah diketahui.** Efek garam "sedikit lebih panas" (tidak terasa) dan solusinya "pakai tutup" sudah umum, jadi tidak ada momen "hah, masa?". APV 71,8% jauh di bawah video sesudah Pisang (85-92%).
+4. Like 0,7% per view (Toples 1,7%, Ayam 1,0%).
+Bukan karena jam/dua upload sehari (lihat catatan 27-11: dua upload tidak saling memakan). Jangan hapus/upload ulang. Yang perlu dicek: stayed to watch (tab Reach) dan kurva retensi, untuk memastikan bocornya di hook atau di tengah.
