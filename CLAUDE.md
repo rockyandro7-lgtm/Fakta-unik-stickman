@@ -87,6 +87,18 @@ Channel YouTube Shorts **Mitos Rumahan & Fakta Unik** (@MitosRumahan): video sti
 - Checklist analitik (retensi per detik, sumber traffic, audiens) sudah diisi 27-11. Yang belum: kurva retensi Telur hijau, Cicak, Es teh (data belum cukup per 27-11) dan angka tab Earn sesudah 21-11.
 - Kalau pengguna hanya bilang "ide topik" atau "lanjut", mulai dari antrean di atas, cek `PERFORMANCE_NOTES.md`, lalu usulkan.
 
+## KEMBALI KE GAYA NYAMUK/SEMUT/LARON/CICAK (pemilik 9-12-2026, ATURAN NASKAH UTAMA)
+Sesudah Garam, Kucing, Kumis gagal berturut-turut (lihat `PERFORMANCE_NOTES.md` 9-12), pemilik minta penulisan naskah dan struktur video **kembali ke tahap Nyamuk, Semut, Laron, Cicak (25-27 Nov)**. Baca `NASKAH.md` keempat episode itu sebelum menulis. Ciri yang dipakai lagi:
+- **Topik = fenomena/benda/hewan rumah yang dilihat semua orang** (dirubung nyamuk, semut balik lagi, laron sayap copot, ekor cicak joget). Bukan mitos impor, bukan topik untuk segmen tertentu.
+- **Kalimat 0 = keanehan yang terlihat**, langsung di layar ("Ekor cicak ini udah putus, tapi masih joget sendiri."). Jangan buka dengan rutinitas "Tiap pagi/sore ..., biar ..." (pola Garam/Kucing/Kumis).
+- **Kalimat 1 = ejekan/tebakan Rani atau Budi** yang menyuarakan keyakinan umum yang salah ("Darahmu kemanisan, Bud!").
+- **Usaha Budi naik level** 2-3 kali, gagal semua (montase cepat), atau taruhan tebak-tebakan.
+- **Tokoh inti Budi, Rani, Ibu.** Ibu/Rani memecahkan dengan satu tindakan sederhana, tanpa banyak bicara. Tanpa tokoh tambahan (Nenek, Bapak, tamu) dan tanpa "tenggat" buatan.
+- **Penjelasan "Jadi begini / Ternyata" 4-6 kalimat** dengan fakta yang bikin "hah?" (rayap calon raja-ratu, tulang ekor punya garis retak) + satu perbandingan sehari-hari (warteg, jalan tol).
+- Taruhan boleh bila pas (Laron); humor natural (contoh Cicak: "Kucing, burung, atau Budi").
+- Tanpa CTA, loop kalimat terakhir ke kalimat 0, 55-60 dtk, ±120-135 kata.
+Aturan sesudahnya yang bertentangan dengan ini (penjelasan 2 kalimat, "tanpa taruhan", tekanan tenggat dtk 6-15, tokoh baru tiap episode) **tidak dipakai lagi**.
+
 ## Aturan arah konten (update 12-11-2026, dari pemilik)
 - **HOOK wajib kuat untuk calon penonton yang swipe**: stickman terlihat + gerak + suara di frame 0, klaim/pertanyaan di 3 detik pertama, bukan infografis padat.
 - Kurangi topik kesehatan dan hindari kemasan "setengah mitos". Format utama sekarang: **"Kenapa X begitu?"** (fakta unik: benda, makanan, alam, teknologi, sejarah), dijelaskan bertahap lewat rantai masalah-solusi dalam satu adegan bersambung.
