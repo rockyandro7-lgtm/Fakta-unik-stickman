@@ -467,3 +467,16 @@ Dugaan Garam berhenti di batch uji pertama (~1K):
 3. **Jawaban kecil dan sudah diketahui.** Efek garam "sedikit lebih panas" (tidak terasa) dan solusinya "pakai tutup" sudah umum, jadi tidak ada momen "hah, masa?". APV 71,8% jauh di bawah video sesudah Pisang (85-92%).
 4. Like 0,7% per view (Toples 1,7%, Ayam 1,0%).
 Bukan karena jam/dua upload sehari (lihat catatan 27-11: dua upload tidak saling memakan). Jangan hapus/upload ulang. Yang perlu dicek: stayed to watch (tab Reach) dan kurva retensi, untuk memastikan bocornya di hook atau di tengah.
+
+## Snapshot 9-12-2026 16.56 WIB (screenshot app Studio, pemilik)
+| Short | Umur | Views | Like | Komen |
+|---|---|---|---|---|
+| Kumis dicukur (silet Bapak) | 56 mnt | 1,1K (peringkat 9 dari 10) | 6 | 0 |
+| Kucing dikasih susu | 6 jam 38 mnt | 30K | 220 | 0 |
+| Garam biar cepat mendidih | 1 hari 1 jam | 24K | 157 | 1 |
+
+Pemilik menilai "3 video gagal berturut-turut". Bacaan per umur yang sama:
+- **Garam** bukan berhenti di 1K: 1,0K (7 jam 40) -> 24K (25 jam). Start lambat, lalu naik. Tetap di bawah Toples (40K di 27 jam) dan jauh di bawah kelompok Nyamuk/Semut/Laron (135-185K).
+- **Kucing** 30K dalam 6,6 jam = laju ~4,5K/jam, lebih cepat dari Ayam (56K/15 jam = 3,7K/jam). Belum gagal; cek lagi di 24 jam. Like 0,73% per view, 0 komentar (Ayam 1,0%, Toples 1,7%).
+- **Kumis** 1,1K di 56 menit = batch uji pertama, belum bisa dinilai (Garam juga 1K di 7 jam). Nilai paling cepat di 24 jam.
+- Pola yang memang terlihat: sejak Toples/Ayam, lantai per video turun dari 135-185K ke 25-60K. Penyebab yang mungkin: topik makin sempit/jauh dari keluhan semua orang (Garam mitos asing, Kumis remaja laki-laki, Kucing pemilik kucing), dan 2 upload/hari selama 2 minggu (slot 05.30 sepi menurut heatmap). Perlu stayed to watch (tab Reach) ketiganya untuk membedakan hook vs topik.
