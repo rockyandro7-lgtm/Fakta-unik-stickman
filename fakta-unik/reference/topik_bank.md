@@ -81,6 +81,12 @@ Semua [Perlu cek] ke sumber primer sebelum naskah; yang bertanda (!) paling perl
 | 9-12 → 10-12 | 05.30 | Es batu rumah keruh, es kafe bening | Udara dan mineral terdorong ke tengah saat air membeku dari semua sisi; air direbus hanya sedikit membantu | dapur / warung |
 | 9-12 | 15.30 | Durian satu biji, bau satu rumah (musim durian) | Puluhan senyawa belerang yang mudah menguap (!) | rumah |
 
+## Sesudah rencana 2 minggu (STANDAR NASKAH UTAMA 9-12)
+| Tanggal | Jam | Topik | Inti | Set |
+|---|---|---|---|---|
+| 10-12 | 17.00 | **SUDAH DIRENDER 10-12** (`episodes/magic-com/`, 67,2 dtk, 20 shot, dipilih pemilik): Magic com dicolok seharian biar nasi tetap anget | Mode WARM tetap memanaskan seharian: nasi kering, menguning; listrik ngangetin seharian bisa melebihi listrik masak | dapur (`env_magic.js`) |
+| 10-12 | 19.00 | **SUDAH DIRENDER 10-12** (`episodes/motor-panas/`, ±62,2 dtk, 17 shot, dipilih pemilik): Motor harus dipanasin lama tiap pagi? | Injeksi + sensor mengatur bensin saat dingin; semenit cukup, mesin lebih cepat hangat bila dijalankan pelan; idle lama membuang bensin | garasi (`env_motor.js`) + `jalanBG` |
+
 Cadangan: gelas bertumpuk lengket, kucing jatuh selalu kaki dulu, tomat di kulkas hambar, brain freeze, kecoak mati telentang.
 
 ## Seri sejarah perang Indonesia (13-11-2026, sudut pandang: taktik)
