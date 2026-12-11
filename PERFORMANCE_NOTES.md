@@ -483,3 +483,126 @@ Pemilik menilai "3 video gagal berturut-turut". Bacaan per umur yang sama:
 - **Update 16.59 (grafik Overview, pemilik: "ketiganya sudah flat"):** setuju, ketiganya datar. Garam datar ~15 jam, naik satu gelombang ke 24,9K, lalu datar (Studio: 18,8K di bawah biasanya, "more viewers swiped away"). Kucing naik ke ~29K dalam ±1,5 jam lalu datar 5 jam (Studio: "sama seperti biasanya", 30-36,8K, +28 subs). Kumis 1,1K datar (2,7K di bawah biasanya, "more viewers swiped away"). Catatan: angka "biasanya" versi Studio sekarang ~30K di umur 6 jam, jauh di bawah masa Nyamuk/Semut/Laron.
 - **Kesamaan hook ketiganya:** kalimat 0 berpola sama "Tiap pagi/sore, X ngelakuin Y, biar Z" = rutinitas tenang, mitosnya langsung disebut, belum ada masalah atau keanehan di frame 0. Pemenang membuka dengan keanehan/perjuangan yang terlihat: Pisang (Budi ngambil pisang hitam legam), Toples (10 menit, muka merah, tutup nggak gerak), Ayam (kandang ditutup sarung). Aturan untuk naskah berikutnya: frame 0 = aksi aneh atau perjuangan yang kelihatan, jangan buka dengan "biar ..." yang langsung membocorkan mitos.
 - **Koreksi 9-12 malam (data pemilik: Pisang 2 juta views, AC 16 derajat 1,3 juta):** dugaan "hook 'biar ...' penyebab gagal" di atas TIDAK tepat. AC 16 membuka dengan "...mencet tombolnya sampai 16 derajat, biar kamarnya cepat dingin" dan jadi video terbesar kedua. Pembeda yang lebih cocok dengan data: (1) Pisang dan AC membantah kebiasaan yang hampir semua penonton lakukan sendiri, dengan kerugian nyata (pisang dibuang, listrik boros); Garam/Kumis/Kucing jarang dilakukan atau hanya segmen tertentu. (2) Keduanya memakai uji banding berdampingan (dua pisang sesisir, dua kamar AC). (3) Keduanya paling panjang (Pisang 66,6 dtk/154 kata, AC 62,4 dtk/131 kata) dan efek bunyinya padat (40 dan 47); Garam/Kucing/Kumis 44-53 dtk, 101-111 kata, 28-31 efek bunyi. (4) Judul pemenang berupa pertanyaan yang mengulang keyakinan umum tanpa membocorkan jawaban. Standar baru ditulis di `CLAUDE.md` (STANDAR NASKAH UTAMA).
+
+## 2026-12-11: Analisis mendalam lewat Chrome (Studio Advanced mode, lifetime, data sampai 9-12 waktu Pasifik)
+
+Diambil langsung dari Studio. Data mentah (views harian per video, kurva retensi tiap 5% durasi, tabel lifetime) + skrip pencocok naskah:
+`fakta-unik/reference/analisis/data/studio_2026-12-11.py` (`python studio_2026-12-11.py esteh` = retensi per kalimat).
+Channel: **4.999 subs**, 7,29 juta views lifetime (3,93 juta engaged), 48-hour views 477,7K (11-12 siang).
+Resep naskah baru dari analisis ini: `fakta-unik/reference/resep-naskah-v8.md`.
+
+### Semua Short, lifetime (urut views)
+| Short | Views | Hari ke-1* | Hari >= 20K | Stayed | APV | Subs | Like | Share | Komen |
+|---|---|---|---|---|---|---|---|---|---|
+| Pisang | 1.939.598 | 420K | 17 | 86,2% | 91,9% | 2.382 | 17.233 | 223 | 44 |
+| AC 16 derajat | 1.437.191 | 248K | 8 (masih jalan) | 83,0% | 89,6% | 780 | 10.972 | 159 | 29 |
+| Cicak | 1.070.911 | 288K | 13 | 84,7% | 85,7% | 712 | 5.726 | 83 | 19 |
+| Semut | 666.313 | 104K | 12 | **88,1%** | 87,2% | 499 | 4.609 | 33 | 11 |
+| Kipas kamar kosong | 404.749 | 330K | 2 | 82,1% | 85,5% | 219 | 3.005 | 18 | 11 |
+| Telur bopeng | 315.458 | - | - | 87,9% | 81,8% | 169 | 2.776 | 22 | 5 |
+| Laron | 256.757 | 154K | 3 | 82,5% | 89,3% | 144 | 1.769 | 31 | 11 |
+| Nyamuk | 227.624 | 66K | 4 | 81,0% | 87,3% | 151 | 1.590 | 14 | 13 |
+| Ikan goreng meletup | 180.057 | 97K | 2 | 83,2% | 86,0% | 142 | 1.623 | 26 | 7 |
+| Ikan amis | 140.933 | 64K | 1 | 84,8% | 83,9% | 111 | 1.318 | 16 | 3 |
+| Telur hijau | 76.494 | 64K | 1 | 85,7% | 84,8% | 40 | 664 | 20 | 5 |
+| Ayam berkokok | 67.642 | 40K | 2 | 81,2% | 85,9% | 78 | 659 | 2 | 4 |
+| Kumis | 52.702 (106,6K per 11-12) | 53K | 1 | 86,2% | 91,1% | 18 | 321 | 0 | 1 |
+| Bawang goreng | 48.173 | 44K | 1 | 83,4% | 90,9% | 28 | 610 | 6 | 2 |
+| Bawang (asah pisau) | 47.286 | - | - | 86,4% | 92,5% | 63 | 613 | 6 | 3 |
+| Kepedasan | 44.959 | - | - | 85,3% | 84,6% | 53 | 486 | 5 | 2 |
+| Kunyit | 44.720 | 35K | 1 | **73,4%** | 90,8% | 29 | 409 | 0 | 3 |
+| Toples | 41.289 | 33K | 1 | 81,8% | 89,0% | 48 | 668 | 4 | 3 |
+| Roti kulkas | 36.651 | 34K | 1 | 83,2% | 86,7% | 18 | 346 | 2 | 4 |
+| Es teh | 36.612 | 34K | 1 | 83,1% | 85,1% | 13 | 339 | 5 | 1 |
+| Jemuran/pewangi | 33.414 | - | - | 79,1% | 88,5% | 33 | 449 | 0 | 3 |
+| Nasi goreng | 30.957 | - | - | 82,2% | 92,1% | 47 | 514 | 5 | 5 |
+| Kucing susu | 30.390 | 30K | 1 | 77,4% | 86,0% | 28 | 221 | 1 | 0 |
+| Garam mendidih | 26.844 | 25K | 1 | 79,4% | 86,8% | 10 | 163 | 2 | 1 |
+| Motor dipanasin | 10.207 (18,3K per 11-12) | 10K | 0 | **74,3%** | 84,7% | 10 | 172 | 2 | 1 |
+| Magic com | (4.970 per 11-12; 9,3K di 19 jam, APV 86%) | - | - | - | - | - | - | - | - |
+*Hari ke-1 = hari terbesar dari dua hari pertama (tanggal Pasifik). "-" = data harian tidak diambil (video lama).
+
+### Views harian: dua jenis nasib
+- **Evergreen** (didorong 1-2 minggu): Pisang 420K -> 268K -> 191K -> ... masih 28-94K/hari di minggu ke-2; Semut 104K lalu 23-80K/hari 12 hari;
+  Cicak 288K lalu 35-90K/hari 12 hari; AC 192K -> 248K -> **424K (hari ke-4)** -> 125-145K/hari dan masih jalan.
+- **Satu ledakan lalu mati**: Kipas 330K -> 52K -> 16K -> 6K; Laron 154K -> 45K -> 7K; Telur hijau 64K -> 10K -> 0,7K;
+  Es teh, Roti, Kunyit, Toples, Garam, Kucing: 25-35K di hari pertama, di bawah 2K mulai hari ke-3.
+- Views channel per hari (Pasifik): 26-11 644K, 27-11 612K, 29-11 168K, 1-12 249K, 3-12 466K, **5-12 640K, 6-12 628K**, 7-12 374K, 8-12 345K, **9-12 262K**.
+  Puncak = ekor Pisang + Semut + Cicak + AC bertumpuk. Turunnya sejak 7-12 = ekor Semut (70K -> 8K) dan Cicak (50K -> 10K) habis
+  bersamaan, sementara sesudah AC (3-12) belum ada evergreen baru. Kipas hanya meledak 2 hari.
+
+### Kurva retensi (lifetime, % views, titik 0/25/50/75/100% durasi)
+| Short | 0% | 25% | 50% | 75% | akhir |
+|---|---|---|---|---|---|
+| Pisang | 167 | 93 | 91 | 85 | 71 |
+| AC 16 | 162 | 94 | 91 | 82 | 63 |
+| Cicak | 163 | 93 | 82 | 72 | 63 |
+| Semut | 166 | 89 | 86 | 78 | 69 |
+| Kipas | 165 | 85 | 81 | 78 | 67 |
+| Laron | 159 | 96 | 93 | 78 | 59 |
+| Nyamuk | 159 | 91 | 87 | 85 | 63 |
+| Ikan goreng | 165 | 87 | 85 | 80 | 64 |
+| Ikan amis | 161 | 87 | 85 | 73 | 60 |
+| Telur hijau | 158 | 90 | 86 | 69 | 59 |
+| Kumis | 172 | 90 | 86 | 82 | **75** |
+| Kunyit | 171 | 90 | 86 | 85 | **75** |
+| Toples | 168 | 91 | 89 | 82 | 67 |
+| Roti | 162 | 89 | 85 | 80 | 64 |
+| Es teh | 152 | 98 | **94** | 67 | **44** |
+| Ayam | 156 | 90 | 86 | 76 | **50** |
+| Kucing | 162 | 85 | 81 | 75 | 66 |
+| Garam | 168 | 90 | 82 | 77 | 67 |
+| Motor | 153 | 89 | 86 | 77 | **53** |
+
+Bacaan:
+1. **Bagian tengah tidak membedakan pemenang.** Di 50% durasi semua video 81-94%. Cicak (1 juta) 82%, Es teh (37K) 94%.
+2. **Yang membedakan: stayed to watch (detik 0-2) dan topik.** Kelima video dengan stayed < 80% (Kunyit, Motor, Kucing, Jemuran, Garam)
+   semuanya < 45K. Tetapi stayed >= 82% saja tidak cukup (Telur hijau 85,7%, Bawang 86,4% tetap kecil); topiknya juga harus luas.
+3. **Jatuh di akhir = penjelasan sesudah jawaban terlalu panjang** (sama dengan pelajaran 27-11):
+   Es teh 94 -> 58 sejak detik 32 (jawaban "dari udara" di detik 24, lalu 6 kalimat lagi); Motor 85 -> 53 sejak detik 45; Ayam 76 -> 50 di analogi + penutup.
+   Kumis dan Kunyit (penjelasan 2-3 kalimat) berakhir paling tinggi (75).
+
+### Kelompok topik
+| Kelompok | Video | Rata-rata views |
+|---|---|---|
+| Hewan kecil di dalam rumah | Cicak, Semut, Laron, Nyamuk | **555K (4 dari 4 di atas 220K)** |
+| Alat listrik rumah | AC 16, Kipas | 920K (Magic com belum bisa dinilai) |
+| Dapur dengan hasil aneh yang kelihatan | Pisang, Telur bopeng, Ikan goreng, Ikan amis, Telur hijau | 530K (3 dari 5 di bawah 200K) |
+| Dapur/cucian prosedur | Roti, Bawang goreng, Toples, Garam, Kunyit, Es teh, Pedas, Jemuran | ~39K |
+| Hewan peliharaan/kampung | Ayam, Kucing | 49K |
+"3 video bagus sesudah Pisang" = Nyamuk, Semut, Laron (+ Cicak): empat topik hewan rumah berturut-turut. Dari 15 upload sesudah Cicak,
+**tidak satu pun hewan rumah**; 6 dapur/cucian prosedur (semuanya < 50K), 2 hewan peliharaan/kampung (< 70K). Yang tetap berhasil
+sesudah Cicak hanya dari kelompok alat listrik (AC, Kipas) dan dapur dengan hasil aneh (Ikan goreng, Ikan amis), plus Kumis.
+
+### Audiens (28 hari sampai 9-12)
+- Usia: **13-17 tahun 31,8%** (25,0% per 27-11), 25-34 28,4%, 35-44 23,7%, 18-24 5,9%, 45+ 10,1%. L 52,5%, P 47,4%.
+- Per video: Pisang 24,8% remaja, Cicak 27,8%, Semut 30,0%; video Desember jauh lebih remaja: AC 44,8%, Ikan amis 42,0%, Toples 46,0%,
+  Kipas 48,2%, Roti 36,7%. Video baru sekarang diuji ke kelompok yang hampir separuhnya umur 13-17. Ini bukan pembeda topik
+  (Toples dan Kipas sama-sama remaja tetapi nasibnya beda), tetapi berarti topik harus dikenali anak SMP, bukan hanya ibu rumah tangga.
+- Penonton baru 96,0%, kasual 4,0%, rutin 0,0%. Jam tonton dari subscriber 0,2%. Indonesia 91,0%, Malaysia 5,4%. HP 81,6%, TV 12,6%.
+- Traffic 28 hari: Shorts feed 96,7%, YouTube search 2,7% (193,5K views), channel pages 0,4%.
+- "Videos growing your audience": Pisang, Telur, Cicak, AC, Semut = very high.
+- Penonton kita juga menonton InfoEkspress (1,4 jt subs). Short mereka minggu ini 10,9 juta dan 13,8 juta views dengan pola
+  judul "Masalah? Jangan X, lakukan Y!" (contoh: digigit lintah, anak kutuan). Pola yang sama dengan AC/Pisang: kebiasaan salah + cara benar.
+
+### Koreksi atas catatan 9-12
+- **Kumis bukan gagal**: 1,1K di menit ke-56 -> 52,7K di hari pertama -> **107,4K dalam 48 jam**, stayed 86,2%, APV 91,1% (tertinggi minggu ini).
+  STANDAR 9-12 menaruh Kumis di tingkat "di bawah 60K"; itu dinilai terlalu cepat. Aturan baru: nilai video paling cepat di 48 jam.
+- Ayam berkokok naik ke 67,6K. Garam 26,8K, Kucing 30,4K, Toples 41,3K (ketiganya berhenti di hari ke-2).
+- Motor (18,3K) dan Magic com (5,0K) per 11-12 belum 48 jam; Motor stayed 74,3% = hook lemah (kalimat 0 dibuka dengan Rani pergi,
+  motor diam di garasi).
+
+### Komentar (contoh 11-12)
+"Budi ini gue banget waktu pertama kali pegang remote AC" (AC), "Tiap hari aku pake 17 tapi gak pernah dingin" (AC). Penonton merasa
+dirinya = Budi. Komentar masih belum dibalas.
+
+### Cara ambil data ini lagi
+- Tabel lifetime per video: Advanced mode, `dimension=VIDEO`, `time_period=lifetime`, `t_metrics=VIEWS, ENGAGED_VIEWS,
+  SHORTS_FEED_IMPRESSIONS_VTR, AVERAGE_WATCH_PERCENTAGE, SUBSCRIBERS_GAINED, RATINGS_LIKES, SHARINGS, COMMENTS`.
+  (`SHORTS_FEED_IMPRESSIONS`, `AVERAGE_VIEW_DURATION`, `EST_MINUTES_WATCHED` tidak dikenali dan membuat tabel error.)
+- Views harian per video: `studio.youtube.com/video/<id>/analytics/hub_overview/explore?entity_type=VIDEO&entity_id=<id>&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=VIEWS&granularity=DAY&t_metrics=VIEWS&t_metrics=SHORTS_FEED_IMPRESSIONS_VTR&dimension=DAY&o_column=DAY&o_direction=ANALYTICS_ORDER_DIRECTION_ASC`.
+  Bisa dibuka di iframe tersembunyi dari halaman Studio (satu origin) lalu dibaca `innerText`; jalankan satu-satu atau di latar
+  (loop > 45 dtk membuat perintah JS timeout dan tab bisa membeku).
+- Kurva retensi: `explore_type=AUDIENCE_RETENTION`; `path.line-series` = 100 titik, lebar 1011 px, tinggi 140 px (0% di y=140,
+  puncak sumbu = label % tertinggi).
+- Usia per video: `studio.youtube.com/video/<id>/analytics/tab-build_audience/period-default` (Kumis: "Not enough data" per 11-12).

@@ -32,6 +32,7 @@ Jika unduhan audio ElevenLabs ditolak proxy (403), host `elevenlabsusercontent.c
 ## Alur kerja
 1. **Topik + cek fakta.** Cari 2-3 sumber, catat angka dan nuansa. Tentukan satu kalimat "jawaban".
 2. **Naskah** di `script.json` (satu kalimat per entri, maksimal sekitar 11 entri):
+   **Sebelum memilih topik dan menulis naskah, baca `reference/resep-naskah-v8.md` (11-12-2026, dari data Studio): saringan topik 5 pertanyaan, aturan detik 0-2, struktur detik per detik, batas penjelasan sesudah jawaban.**
    Pola terbaru (13-11-2026, `reference/analisis/ref-02-ricksclips-naskah.md`, contoh `episodes/bawang/`): 0. aksi aneh tokoh yang terlihat bodoh  1. tokoh pengejek bereaksi (dialog langsung)  2. taruhan/konteks  3-10. eskalasi + penanda waktu + satu "gagal palsu"  11-15. mekanisme di akhir dengan satu analogi sehari-hari  16. kalimat penutup yang menyambung ke kalimat 0 (loop). Tanpa CTA.
    Pola lama (masih boleh untuk mitos pendek): 1. Hook: "Katanya, <klaim>."  2. "Benar nggak sih?"  3. "Ternyata ini mitos." / "Ternyata benar."  4-8. Fakta dan penjelasan  9. Langkah praktis  10. kalimat yang menyambung ke hook (loop). Tanpa CTA.
    Jika pengguna sedang online, tampilkan naskah dulu. Pada eksekusi terjadwal/otomatis, lanjut tanpa menunggu.
