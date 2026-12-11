@@ -89,6 +89,16 @@ Semua [Perlu cek] ke sumber primer sebelum naskah; yang bertanda (!) paling perl
 
 Cadangan: gelas bertumpuk lengket, kucing jatuh selalu kaki dulu, tomat di kulkas hambar, brain freeze, kecoak mati telentang.
 
+## Usulan 11-12-2026 (saringan `resep-naskah-v8.md`; fakta dicek awal lewat WebSearch, sumber primer tetap dicek saat produksi)
+Urutan prioritas. Kolom Q1-Q5 = lima pertanyaan saringan di resep v8.
+| # | Topik | Q1-Q5 | Kalimat 0 (draf) | Inti jawaban | Catatan fakta |
+|---|---|---|---|---|---|
+| 1 | **Lalat gosok-gosok tangan, katanya lagi minta maaf** | ya/ya/ya/ya (tutup makanan)/ya | "Lalat di nasi goreng Budi gosok-gosok tangan, kayak lagi minta maaf." | Lalat ngerasain makanan pakai kaki; gosok tangan = ngelap sensor rasanya. Tiap hinggap = nyicip, termasuk habis dari tong sampah. Solusi: tudung saji | Reseptor rasa di kaki lalat: kuat (riset Drosophila). "Gosok = membersihkan sensor": sumber populer (discoverwildlife, a-z-animals). Kepercayaan "minta maaf" = candaan budaya, tandai sebagai kepercayaan |
+| 2 | **Cicak jalan terbalik di langit-langit, nggak pernah jatuh** (lanjutan Cicak 1 jt) | ya/ya (dikira lem/menyedot)/ya/tidak/ya | "Cicak ini lari terbalik di langit-langit, dan nggak pernah jatuh." | Bukan lem (tak ada kelenjar, kaca tetap bersih), bukan sedotan (tetap nempel di vakum); ratusan ribu bulu halus bercabang, tiap ujung nempel sedikit sekali, ditotal kuat; lepas dengan digulung kayak selotip | Kuat: Autumn dkk. 2000 *Nature*, 2002 *PNAS* (gaya van der Waals) |
+| 3 | **Kulkas diputar ke angka paling dingin biar awet** | ya/ya/sedang (sayur bening beku)/ya (sayur rusak, listrik)/tidak | "Kulkas Budi diputar sampai angka paling dingin, biar sayurnya awet seminggu." | Di bawah 0 derajat air di sayur membeku, kristal es merobek sel, begitu cair lembek; ±4 derajat (angka tengah) sudah cukup | FDA: kulkas ≤ 4 °C; 1-4 °C supaya tidak membekukan sayur. Klaim boros listrik per derajat BELUM ada sumber, cari dulu (atau buang dari naskah) |
+| 4 | **Kecoak terbang lurus ke muka, katanya ngincer orang yang takut** | ya/ya/ya/sedang (jangan heboh, minggir)/ya | "Kecoak ini terbang lurus ke muka Budi." | Kecoak tidak ngincer; dia kaget lalu kabur, badannya berat untuk sayapnya jadi cuma melayang dan susah belok; kita kebetulan di jalur kaburnya | Sedang: sebagian besar sumber perusahaan pembasmi hama + HowStuffWorks. Cari sumber entomologi sebelum produksi |
+Cadangan yang dicek: kecoak mati telentang (badan berat di atas + racun bikin kejang; Rentokil ID), lampu LED dinyala-matikan tidak boros (energy.gov: umur LED tidak terpengaruh; Q3 lemah), laba-laba tidak lengket di jaringnya (Briceño & Eberhard 2012; Q2 lemah). Dicoret: nyamuk ngiung di kuping (jawabannya napas + bau kulit = sama dengan episode Nyamuk).
+
 ## Seri sejarah perang Indonesia (13-11-2026, sudut pandang: taktik)
 Semua [Perlu cek]. Hindari topik sensitif (1965, Timor Timur, konflik Aceh/GAM modern).
 - **Palagan Ambarawa (1945), taktik supit urang Soedirman** (SUDAH DIRENDER 16-11-2026: `episodes/ambarawa/`, 60,6 dtk, jadwal upload 16-11 18.30-19.30 WIB; rencana 15-12 dibatalkan pemilik)
