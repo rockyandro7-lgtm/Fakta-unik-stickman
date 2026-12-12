@@ -606,3 +606,16 @@ dirinya = Budi. Komentar masih belum dibalas.
 - Kurva retensi: `explore_type=AUDIENCE_RETENTION`; `path.line-series` = 100 titik, lebar 1011 px, tinggi 140 px (0% di y=140,
   puncak sumbu = label % tertinggi).
 - Usia per video: `studio.youtube.com/video/<id>/analytics/tab-build_audience/period-default` (Kumis: "Not enough data" per 11-12).
+
+## Snapshot singkat 12-12-2026, 08.50 WIB (Studio lewat Chrome)
+Channel 5.109 subs (4.999 per 11-12). 48 jam terakhir: Kumis 112,1K, Pisang 85,7K, AC 79,2K.
+| Video | Tayang | Views | Catatan |
+|---|---|---|---|
+| Lalat (judul diganti pemilik: "Lalat Cuma Hinggap Sebentar, Nggak Apa-Apa?") | 11-12 17.18 | 35,6K dalam 15,5 jam | stayed **86,3%**, +28 subs, 60 menit terakhir 2,8K dan masih naik; Shorts feed 97,5%. Sedikit di bawah kisaran wajar (-1,8K). Nilai lagi sesudah 48 jam |
+| Cicak nempel | 12-12 pagi | 1,1K | baru tayang |
+| Magic com | 10-12 | 30,4K | |
+| Motor | 10-12 | 26,7K | |
+| Kumis | 9-12 | 116,4K | masih naik |
+| Kipas | 6-12 | 409,1K | |
+| Ayam | 8-12 | 70,1K | |
+Terjadwal: Kulkas 12-12, Kecoak terbang 13-12.
