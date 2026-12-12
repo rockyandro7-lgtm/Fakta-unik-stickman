@@ -1,4 +1,4 @@
-# Naskah: Kutu rambut nggak hilang padahal keramas tiga kali sehari (draf 12-12-2026, menunggu persetujuan pemilik)
+# Naskah: Kutu rambut nggak hilang padahal keramas tiga kali sehari (SUDAH DIRENDER 12-12-2026, 66,6 dtk, 20 shot)
 
 Mengikuti **resep v8**. Kelompok: hewan kecil di rumah (4 dari 4 berhasil, rata-rata 555K; Lalat 35,6K dalam 15,5 jam, stayed 86,3%).
 "Penonton yang menonton ini juga mengalami/melakukan: pernah kutuan atau serumah/sekelas dengan yang kutuan, dan mengira itu karena jorok."
@@ -24,13 +24,21 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Loop: "Akhirnya
 12. Akhirnya semua bersih. Terus Rani selfie bareng sepupunya, kepala nempel, dan
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. Kutu Rambut Cuma Buat yang Jarang Keramas? #shorts  (rekomendasi)
 2. Udah Keramas 3 Kali, Kok Masih Kutuan? #shorts
 3. Kutuan Itu Tandanya Jorok? #shorts
 
-## Set dan aset (rencana)
+## Rencana aset awal
 Kamar mandi (env_kumis) + ruang tengah `rumahBG`. Baru: `drawKutu` satu fungsi (berwajah, 6 kaki bercapit), close-up hutan rambut, busa sampo, kolam renang, sisir serit, kutu menyeberang dari kepala ke kepala.
 
 ## Catatan produksi
 Deskripsi wajib "Bukan pengganti saran dokter." Suara: tulis "hape" untuk HP (caption tetap HP).
+
+## Produksi (12-12-2026)
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Selasa 15-12-2026, 18.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 547 kredit, 71,2 dtk mentah. Timing kata 142/142 cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/kutu-rambut`.
+- Aset: `web/env_kutu.js` (`drawKutu` satu fungsi berwajah dengan kaki bercapit, hutan rambut, busa sampo, kolam renang, sisir serit, kutu menyeberang dari kepala ke kepala) + salinan `env_kumis.js` (kamar mandi) dan `env_jemur.js` (ruang tengah).
+- 20 shot di `web/shots.js` memakai `shots_base.js` (pembantu bersama), efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

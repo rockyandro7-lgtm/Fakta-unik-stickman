@@ -99,15 +99,15 @@ Urutan prioritas. Kolom Q1-Q5 = lima pertanyaan saringan di resep v8.
 | 4 | **SUDAH (11-12-2026, `episodes/kecoak-terbang/`)** **Kecoak terbang lurus ke muka, katanya ngincer orang yang takut** | ya/ya/ya/sedang (jangan heboh, minggir)/ya | "Kecoak ini terbang lurus ke muka Budi." | Kecoak tidak ngincer; dia kaget lalu kabur, badannya berat untuk sayapnya jadi cuma melayang dan susah belok; kita kebetulan di jalur kaburnya | Sedang: sebagian besar sumber perusahaan pembasmi hama + HowStuffWorks. Cari sumber entomologi sebelum produksi |
 Cadangan yang dicek: kecoak mati telentang (badan berat di atas + racun bikin kejang; Rentokil ID), lampu LED dinyala-matikan tidak boros (energy.gov: umur LED tidak terpengaruh; Q3 lemah), laba-laba tidak lengket di jaringnya (Briceño & Eberhard 2012; Q2 lemah). Dicoret: nyamuk ngiung di kuping (jawabannya napas + bau kulit = sama dengan episode Nyamuk).
 
-## Usulan 12-12-2026 (5 topik + naskah draf, saringan resep v8, menunggu persetujuan pemilik)
+## Batch 12-12-2026 (5 topik, saringan resep v8) - SUDAH DIRENDER 12-12-2026, menunggu review pemilik
 Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-masing. Jadwal usulan satu per hari 18.30 WIB (Kulkas 12-12 dan Kecoak 13-12 sudah terjadwal di Studio).
 | # | Tayang (usulan) | Topik | Folder | Kelompok | Inti jawaban |
 |---|---|---|---|---|---|
-| 1 | Sen 14-12 | **Mi instan direbus tiga kali, biar lilinnya hilang** | `episodes/mi-lilin/` | kebiasaan semua orang | Bukan lilin: mi digoreng dulu, yang mengilap sisa minyak + tepung; cukup rebus sekali |
-| 2 | Sel 15-12 | **Kutu rambut nggak hilang padahal keramas tiga kali sehari** | `episodes/kutu-rambut/` | hewan kecil di rumah | Bukan soal jorok: kutu pegangan di rambut, pindah lewat kepala ketemu kepala; sisir serit tiap tiga hari |
-| 3 | Rab 16-12 | **HP dicabut jam dua malam, biar baterainya nggak kepenuhan** | `episodes/hp-cas/` | alat listrik | HP berhenti ngecas sendiri; yang bikin soak panas (di bawah bantal) |
-| 4 | Kam 17-12 | **Tikus lewat di depan keju, nengok pun nggak** | `episodes/tikus-keju/` | hewan kecil di rumah | Tikus curiga barang baru; jebakan ditaruh dulu tanpa disetel tiga malam |
-| 5 | Jum 18-12 | **Kejatuhan cicak, katanya bakal sial** | `episodes/kejatuhan-cicak/` | hewan kecil di rumah | Kaki cicak licin kalau basah kena uap; sialnya dibikin Budi sendiri |
+| 1 | Sen 14-12 | **Mi instan direbus tiga kali, biar lilinnya hilang** (SUDAH) | `episodes/mi-lilin/` | kebiasaan semua orang | Bukan lilin: mi digoreng dulu, yang mengilap sisa minyak + tepung; cukup rebus sekali |
+| 2 | Sel 15-12 | **Kutu rambut nggak hilang padahal keramas tiga kali sehari** (SUDAH) | `episodes/kutu-rambut/` | hewan kecil di rumah | Bukan soal jorok: kutu pegangan di rambut, pindah lewat kepala ketemu kepala; sisir serit tiap tiga hari |
+| 3 | Rab 16-12 | **HP dicabut jam dua malam, biar baterainya nggak kepenuhan** (SUDAH) | `episodes/hp-cas/` | alat listrik | HP berhenti ngecas sendiri; yang bikin soak panas (di bawah bantal) |
+| 4 | Kam 17-12 | **Tikus lewat di depan keju, nengok pun nggak** (SUDAH) | `episodes/tikus-keju/` | hewan kecil di rumah | Tikus curiga barang baru; jebakan ditaruh dulu tanpa disetel tiga malam |
+| 5 | Jum 18-12 | **Kejatuhan cicak, katanya bakal sial** (SUDAH) | `episodes/kejatuhan-cicak/` | hewan kecil di rumah | Kaki cicak licin kalau basah kena uap; sialnya dibikin Budi sendiri |
 
 Cadangan yang dicek 12-12: serangga kecil bergerombol di atas kepala sore-sore (jantan kumpul pakai benda paling tinggi sebagai penanda, tidak menggigit; Missouri Dept. of Conservation, LiveScience; trik angkat tangan/sapu hanya didukung satu blog), listrik jeglek (bukan jumlah colokan, tapi alat yang memanaskan; 900 VA = ±4 ampere), kupu-kupu masuk rumah tanda ada tamu (kepercayaan; tertarik cahaya, mirip Laron).
 

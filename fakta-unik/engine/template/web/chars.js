@@ -58,7 +58,9 @@ function drawStick(ctx, o) {
   // arms
   const handP = {};
   for (const [k, side] of [['L', -1], ['R', 1]]) {
-    const al = o.armLen || 1;
+    let al = o.armLen || 1;
+    // lengan memanjang sedikit bila sasaran ik di luar jangkauan (maks 2,1x), supaya tangan selalu sampai ke benda (12-12-2026)
+    if (arms[k].ik) { const dd = Math.hypot(arms[k].ik[0] - side * .1, arms[k].ik[1] - shY); if (dd > .268 * al) al = Math.min(Math.max(al, 2.1), dd / .268); }
     let a1, a2;
     if (arms[k].ik) [a1, a2] = ik(side, side * .1, shY, arms[k].ik[0], arms[k].ik[1], .14 * al, .13 * al, arms[k].bend || 1);
     else [a1, a2] = arms[k];

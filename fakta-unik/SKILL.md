@@ -69,6 +69,13 @@ Jika unduhan audio ElevenLabs ditolak proxy (403), host `elevenlabsusercontent.c
 - Contoh episode lengkap v5+v6: `episodes/charger-nyolok/` di repo Duru (shots.js, audio.py, script.json, merge.json, SUMBER.md, metadata).
 - Caption mempertahankan koma desimal ("0,1").
 
+## Alat bersama (12-12-2026, dipakai 5 episode: mi-lilin, kutu-rambut, hp-cas, tikus-keju, kejatuhan-cicak)
+Supaya pembantu yang sama tidak ditulis ulang di tiap `shots.js` / `audio.py`. Contoh paling lengkap: `episodes/kejatuhan-cicak/`.
+- `template/web/shots_base.js`: muat di `web/index.html` **sesudah `warp.js`, sebelum `shots.js`** (index bawaan template belum memuatnya). Di baris pertama `shots.js` panggil `setTokoh(yKaki, tinggi)`. Isi: `SH` (daftar shot), `wt(baris,'kata')`, `ls(baris)`, `ENDT`, `CKS` (kamera), `tokoh`, `armTo` (tangan ke titik dunia), `handDot`, `EM` (ekspresi menurut waktu), `tag`, `sfxS`, `win`, `hitShake` + `shCam`, `gelembung`, `sisipan`, `uap`.
+- `template/sfx_lib.py`: `audio.py` cukup `from sfx_lib import *`, lalu `P(bunyi(), W(baris,'kata'), volume)`, `whooshes([...])`, dan terakhir `selesai([(t0,t1,'p'|'s'),...])`. Kalau rms hasilnya di bawah sekitar -23 dB, biasanya ada satu bunyi terlalu keras (pintu jebakan, tabrakan, gelas) yang menahan volume semuanya: kecilkan bunyi itu.
+- `template/thumb_base.js`: `thumb.js` cukup `require('./thumb_base').run({scene, camS, camL, l1, l2, title, cropY})` untuk dua ukuran cover.
+- `chars.js`: lengan memanjang otomatis (maks 2,1x) bila target di luar jangkauan. `squash` = skala badan (1 = normal). `mixC` hanya menerima hex 6 angka.
+
 ## Properti yang sudah ada (`web/env_home.js`, `web/env_health.js`)
 `kitchenBG` (dapur), `drawFridge` (kulkas berwajah: mood happy/joy/worry/hot/broken, pintu `door` 0-1, `cold`, `temp`), `drawPot` (panci beruap), `drawBox` (wadah+tutup), `drawPlate` (piring, `sick`), `drawBug` (bakteri), `drawThermo` (termometer zona 4°/60°), `drawClock`, `drawStamp` (MITOS), `drawX`, `drawCheck`, `qmark`, `stink`, `popText`, `drawSubBanner` (banner channel YouTube dengan tombol SUBSCRIBE yang bisa "diklik"), `drawChannelAvatar`, `table`.
 `env_health.js`: `drawFan` (kipas angin), `drawWind` (hembusan angin), `drawClipboard` (papan diagnosis + coret), `drawSkin` (irisan kulit + kapiler melebar/pecah), `drawBack` + `drawCoin` (punggung dikerok), `drawStomach`, `drawBattery`, `drawHeart`, `drawECG`, `drawIGD`. `env_sleep.js`: `bedroomBG`, `drawBed`, `drawEye` (mata merah, kelopak turun), `drawHourCounter`, `drawCalendar`, `drawVintageCard`, `drawHallucinations`, `drawGlass`, `drawBook`. `drawBug` menerima warna `c1`/`c2`/`spike` (misal virus flu biru).

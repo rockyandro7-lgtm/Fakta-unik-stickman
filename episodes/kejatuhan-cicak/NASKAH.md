@@ -1,4 +1,4 @@
-# Naskah: Kejatuhan cicak, katanya bakal sial (draf 12-12-2026, menunggu persetujuan pemilik)
+# Naskah: Kejatuhan cicak, katanya bakal sial (SUDAH DIRENDER 12-12-2026, 64,2 dtk, 20 shot)
 
 Mengikuti **resep v8**. Kelompok: hewan kecil di rumah (lanjutan Cicak 1,07 jt dan Cicak nempel 12-12).
 "Penonton yang menonton ini juga mengalami/melakukan: pernah kejatuhan cicak, atau takut kejatuhan, karena katanya bawa sial."
@@ -24,13 +24,21 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Loop: "Besoknya
 12. Besoknya Ibu ngukus lagi. Budi berdiri di tempat yang sama, dan
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. Kejatuhan Cicak, Tanda Bakal Sial? #shorts  (rekomendasi)
 2. Cicak Jatuh di Kepala, Bawa Sial? #shorts
 3. Kenapa Cicak Bisa Jatuh ke Kepala? #shorts
 
-## Set dan aset (rencana)
+## Rencana aset awal
 Dapur + ruang tengah `rumahBG`. Pakai ulang `drawPlafon` + `drawCicakS` (env_cicakn), `hatHelm` (env_ikan), `drawSeta`. Baru: payung, kukusan beruap, plafon berembun, gelas pecah.
 
 ## Catatan produksi
 Tandai sebagai kepercayaan ("katanya"), bukan sains; tidak mengejek yang percaya. Tayang paling cepat 5 hari sesudah Cicak nempel.
+
+## Produksi (12-12-2026)
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Jumat 18-12-2026, 18.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 496 kredit, 69,4 dtk mentah. Timing kata 141/141 cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/kejatuhan-cicak`.
+- Aset: `web/env_jatuh.js` (`drawCicakJ` satu fungsi menempel terbalik/jatuh/di lantai/berperban, `dapurK` dapur dengan plafon + `plafonBasah` + `uapNaik`, `drawKukusan`, `drawPayung`, `drawGelasK` + `pecahan`, `pintuK`, `awanSial`, `papanSial` penghitung 0-3, dunia mikro `mikroK` kering/basah/lepas) + salinan `env_ikan.js` (`hatHelm`), `env_cicakn.js` (`drawSeta`, `drawSendal`), `env_jemur.js`.
+- 20 shot di `web/shots.js` memakai `shots_base.js` (pembantu bersama), efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

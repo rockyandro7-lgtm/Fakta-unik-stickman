@@ -1,6 +1,6 @@
-# Sumber: Kutu rambut dan keramas (12-12-2026, cek awal)
+# Sumber: Kutu rambut dan keramas (12-12-2026)
 
-Dicek lewat WebSearch 12-12-2026 (ringkasan hasil pencarian, teks penuh belum semua dibuka). Yang bertanda **[cek lagi]** dipastikan saat produksi sebelum suara dibuat.
+Dicek lewat WebSearch 12-12-2026 (ringkasan hasil pencarian, teks penuh belum semua dibuka).
 
 | Klaim di naskah | Sumber | Catatan |
 |---|---|---|

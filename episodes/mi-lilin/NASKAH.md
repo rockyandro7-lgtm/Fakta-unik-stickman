@@ -1,4 +1,4 @@
-# Naskah: Mi instan direbus tiga kali, biar lilinnya hilang (draf 12-12-2026, menunggu persetujuan pemilik)
+# Naskah: Mi instan direbus tiga kali, biar lilinnya hilang (SUDAH DIRENDER 12-12-2026, 65,7 dtk, 20 shot)
 
 Mengikuti **resep v8**. Kelompok: kebiasaan yang hampir semua penonton lakukan sendiri (pola Pisang/AC).
 "Penonton yang menonton ini juga mengalami/melakukan: membuang air rebusan pertama mi instan karena katanya ada lilinnya."
@@ -24,13 +24,21 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Loop: "Malamnya
 12. Malamnya, Budi lapar lagi. Tapi dia masih curiga, jadi
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. Air Rebusan Mi Instan Ada Lilinnya? #shorts  (rekomendasi)
 2. Mi Instan Harus Direbus Dua Kali? #shorts
 3. Air Pertama Mi Instan Wajib Dibuang? #shorts
 
-## Set dan aset (rencana)
+## Rencana aset awal
 Dapur (env_telur/env_garam: kompor + `drawPanciAir`). Baru: mangkok mi + mi terangkat garpu, gelas berisi air keruh + lapisan minyak, sumbu + korek, lilin ulang tahun, dunia mikro helai mi digoreng lalu direbus, mangkok bakso.
 
 ## Catatan produksi
 Tanpa menyebut atau menggambar merek. Tidak membahas sehat/tidak sehat. Suara: tulis "mi" biasa; caption "mi-nya".
+
+## Produksi (12-12-2026)
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Senin 14-12-2026, 18.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 518 kredit, 72,3 dtk mentah. Timing kata 141/141 cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/mi-lilin`.
+- Aset: `web/env_mi.js` (mangkok dan mi terangkat sumpit, gelas air rebusan + sumbu, gelas lilin ulang tahun, mi digoreng lalu dibungkus, dunia mikro minyak mengambang + tepung larut, mangkok bakso).
+- 20 shot di `web/shots.js` memakai `shots_base.js` (pembantu bersama), efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

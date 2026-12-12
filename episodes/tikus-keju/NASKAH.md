@@ -1,4 +1,4 @@
-# Naskah: Tikus lewat di depan keju, nengok pun nggak (draf 12-12-2026, menunggu persetujuan pemilik)
+# Naskah: Tikus lewat di depan keju, nengok pun nggak (SUDAH DIRENDER 12-12-2026, 66,4 dtk, 21 shot)
 
 Mengikuti **resep v8**. Kelompok: hewan kecil di rumah.
 "Penonton yang menonton ini juga mengalami/melakukan: pernah ada tikus di rumah, pasang jebakan, tikusnya nggak kena-kena."
@@ -24,13 +24,21 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Loop: "Ikan asi
 12. Minggu depannya, ada tikus baru. Ikan asinnya keburu dihabisin Budi, jadi balik lagi ke keju, dan
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. Tikus Paling Suka Keju? #shorts  (rekomendasi)
 2. Jebakan Tikus Kok Nggak Kena-Kena? #shorts
 3. Kenapa Tikus Nggak Mau Masuk Jebakan? #shorts
 
-## Set dan aset (rencana)
+## Rencana aset awal
 Dapur malam (env_telur + `gelapRuang` env_laron). Baru: `drawTikus` satu fungsi (jalan/curiga/kenyang/ketangkap), jebakan kandang (pintu jatuh), keju, ikan asin, warung baru + papan GRATIS.
 
 ## Catatan produksi
 Jebakan kandang (tikus hidup), bukan jepit. Tidak menyebut judul kartun.
+
+## Produksi (12-12-2026)
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Kamis 17-12-2026, 18.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 523 kredit, 73,7 dtk mentah. Timing kata 145/145 cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/tikus-keju`.
+- Aset: `web/env_tikus.js` (`drawTikus` satu fungsi jalan/duduk/kenyang, `drawKeju`, `drawIkanAsin` utuh/digigit/tulang, `drawKelapaBakar`, `jebakBack`/`jebakFront`, `dapurT` siang/malam, `kulkasT`, `mejaT`, `petaBG`, `warungT`, `tvT` + `kartunT`).
+- 21 shot di `web/shots.js` memakai `shots_base.js` (pembantu bersama), efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.
