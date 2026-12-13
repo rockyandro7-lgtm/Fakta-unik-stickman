@@ -619,3 +619,37 @@ Channel 5.109 subs (4.999 per 11-12). 48 jam terakhir: Kumis 112,1K, Pisang 85,7
 | Kipas | 6-12 | 409,1K | |
 | Ayam | 8-12 | 70,1K | |
 Terjadwal: Kulkas 12-12, Kecoak terbang 13-12.
+
+## Snapshot 14-12-2026, 00.15 WIB (Studio lewat Chrome, data sampai 12-12 waktu Pasifik)
+Lifetime channel: 7.843.483 views, stayed 84,5%, APV 88,4%, +6.547 subs. Kulkas dan Kecoak belum 48 jam, jadi nilainya belum final.
+| Video | Views | Stayed | APV |
+|---|---|---|---|
+| Pisang | 2.085.482 | 86,1% | 91,8% |
+| AC 16 derajat | 1.484.220 | 82,9% | 89,5% |
+| Ekor cicak | 1.072.698 | 84,6% | 85,7% |
+| Semut | 713.039 | 88,1% | 87,2% |
+| Kipas | 411.814 | 82,1% | 85,4% |
+| Telur bopeng | 315.537 | 87,9% | 81,8% |
+| Laron | 257.089 | 82,5% | 89,3% |
+| Nyamuk | 228.041 | 81,0% | 87,3% |
+| Ikan goreng | 180.918 | 83,2% | 86,0% |
+| Ikan amis | 157.175 | 84,8% | 84,2% |
+| Kumis | 137.357 | 84,3% | 87,3% |
+| Telur hijau | 76.569 | 85,7% | 84,8% |
+| Ayam | 70.553 | 81,1% | 85,5% |
+| Lalat | 66.062 | 85,5% | 86,2% |
+| Cicak nempel | 32.701 | 84,5% | 89,4% |
+| Kulkas | 30.998 | 85,1% | 90,7% |
+| Magic com | 30.709 | 83,9% | 92,2% |
+| Kecoak terbang | 28.750 (angka live, < 24 jam) | - | - |
+| Motor | 28.552 | 77,5% | - |
+
+Temuan:
+1. **Hewan kecil di rumah bukan jaminan lagi.** Sesudah 4 dari 4 berhasil (228K-1,07 jt), tiga berikutnya Lalat 66K, Cicak nempel 33K, Kecoak 29K: sekarang 4 dari 7 tembus 100K. Alat listrik 2 dari 4 (Kulkas dan Magic com ±31K). Dapur hasil aneh 4 dari 5. Prosedur dapur/cucian 0 dari 8. Peliharaan/kampung 0 dari 2.
+2. Sejak Telur, 11 dari 28 Short stickman (±39%) tembus 100K. Video terbaru hampir semuanya berhenti di lantai ±30K.
+3. **Stayed, APV, like, share, dan komentar per view TIDAK membedakan yang meledak dari yang tidak:** video baru punya stayed 84-85% dan APV ±90% tapi tetap berhenti di 30K. Stayed < 80% tetap pertanda buruk (Motor, Kunyit, Kucing), tapi stayed tinggi bukan jaminan.
+4. Lanjutan langsung dari video hit tidak menular (Cicak nempel 33K vs Ekor cicak 1,07 jt).
+5. Dugaan saja (sampel kecil): yang meledak sering menampilkan usaha manusia yang gagal, berulang, atau berangka (disapu 3 kali, dicuci 5x, 16 derajat).
+
+Keputusan: batch 14-12 disebar ke kelompok berbeda, tidak menumpuk satu kelompok. Nilai lagi kelima video batch 12-12 sesudah masing-masing 48 jam.
+Guntur (dirender 28-11) tidak ada di daftar video yang sudah diupload.

@@ -39,7 +39,8 @@ Tulis jawaban untuk lima pertanyaan ini di `NASKAH.md`. Lolos bila 1, 2, 3 "ya" 
 4. **Ada rugi nyata yang bisa langsung dihentikan?** Listrik boros (AC, Kipas), makanan dibuang (Pisang), semut balik (Semut).
 5. **Ada tontonan aneh yang ingin dilihat ulang/ditunjukkan ke orang lain?** Ekor cicak joget, sayap laron copot, minyak meletup.
 
-Prioritas kelompok sampai ada data baru: **hewan kecil di rumah** > **alat listrik rumah** > **dapur dengan hasil aneh yang kelihatan**.
+**Koreksi 14-12-2026 (lihat snapshot 14-12 di `PERFORMANCE_NOTES.md`):** hewan kecil di rumah sekarang 4 dari 7 tembus 100K (Lalat 66K, Cicak nempel 33K, Kecoak 29K), alat listrik 2 dari 4 (Kulkas dan Magic com 31K), dapur hasil aneh 4 dari 5. Tidak ada kelompok yang dijamin, jadi **sebar satu batch ke beberapa kelompok**, jangan menumpuk satu kelompok, dan jangan membuat lanjutan langsung dari video hit.
+Urutan lama (11-12): Prioritas kelompok sampai ada data baru: **hewan kecil di rumah** > **alat listrik rumah** > **dapur dengan hasil aneh yang kelihatan**.
 Hindari dapur/cucian prosedur, hewan peliharaan, mitos luar negeri, sejarah.
 
 ## Langkah 2: detik 0-2 (target stayed to watch 83% ke atas)
