@@ -1,4 +1,4 @@
-# Naskah: Ular lewat santai di atas garam (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Ular lewat santai di atas garam (SUDAH DIRENDER 14-12-2026, 64,2 dtk, 24 shot)
 
 Mengikuti **resep v8**. Kelompok: hewan di rumah, pas musim hujan (November-Desember musim telur ular menetas).
 "Penonton yang menonton ini juga mengalami/melakukan: percaya ular takut garam, atau rumahnya pernah ditaburi garam waktu musim hujan."
@@ -23,7 +23,7 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Kalimat terakhi
 11. Dua minggu aman. Sampai Budi numpuk kardus lagi di teras, terus naburin garam biar tenang. Malamnya,
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. Tabur Garam Biar Ular Nggak Masuk Rumah? #shorts  (rekomendasi)
 2. Ular Takut Garam? #shorts
 3. Udah Ditabur Garam, Kok Ularnya Tetap Lewat? #shorts
@@ -34,3 +34,11 @@ Teras malam (`terasBG` env_nyamuk / `terasKC` env_kucing) + hujan (env_jemur). A
 ## Catatan produksi
 Ular digambar lucu, bukan kobra, tidak ada adegan menangkap atau memukul ular. Deskripsi wajib: kalau ular sudah di dalam rumah, jangan ditangkap sendiri, jaga jarak dan hubungi damkar. Jebakan nama: cek `drawUlar`, `drawTikus` sudah dipakai atau belum.
 Jadwal usulan Kamis 17-12-2026, 17.30 WIB.
+
+## Produksi (14-12-2026)
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Kamis 17-12-2026, 17.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 511 kredit, 70,6 dtk mentah. Timing kata dari alignment hasil generate, 100% cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/ular-garam`.
+- Aset: `web/env_ular.js` (ular satu fungsi, garis dan lingkaran garam, teras malam/salju/hujan, kardus, tong sampah, tikus, bekicot, dunia mikro sisik dan kristal garam, pantai + sepatu).
+- 24 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

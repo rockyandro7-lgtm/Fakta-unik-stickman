@@ -1,4 +1,4 @@
-# Naskah: Beras jalan sendiri, padahal toplesnya ditutup rapat (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Beras jalan sendiri, padahal toplesnya ditutup rapat (SUDAH DIRENDER 14-12-2026, 66,6 dtk, 27 shot)
 
 Mengikuti **resep v8**. Kelompok: dapur dengan hasil aneh yang kelihatan (4 dari 5 tembus 100K) sekaligus hewan kecil di rumah.
 "Penonton yang menonton ini juga mengalami/melakukan: pernah buka tempat beras dan isinya kutu semua, padahal wadahnya tertutup."
@@ -24,7 +24,7 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Kalimat terakhi
 12. Bulan depannya, freezer-nya penuh es krim Rani, jadi berasnya langsung masuk toples. Sebulan lewat,
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. Beras Ditutup Rapat Kok Ada Kutunya? #shorts  (rekomendasi)
 2. Kutu Beras Masuk dari Mana? #shorts
 3. Kenapa Beras Baru Bisa Berkutu Sendiri? #shorts
@@ -35,3 +35,11 @@ Dapur set Telur/Bawang goreng. Ada: karung beras (`drawKarung` env_magic), freez
 ## Catatan produksi
 Bedakan bentuknya dari kutu rambut (tayang 14-12): kutu beras bermoncong seperti gajah. Nama berkas aset `env_beras.js`. Deskripsi: beras berkutu yang belum apek atau lembap masih bisa dimakan setelah dibersihkan.
 Jadwal usulan Kamis 17-12-2026, 05.30 WIB.
+
+## Produksi (14-12-2026)
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Kamis 17-12-2026, 05.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 564 kredit, 73,5 dtk mentah. Timing kata dari Scribe (0 kredit), 100% cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/kutu-beras`.
+- Aset: `web/env_beras.js` (kutu beras bermoncong, toples dengan lakban dan gembok, hamparan beras, lensa, butir beras yang dilubangi dan ditambal, freezer, kamar dengan maling di kolong kasur).
+- 27 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

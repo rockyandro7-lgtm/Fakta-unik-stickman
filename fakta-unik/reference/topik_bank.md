@@ -111,15 +111,15 @@ Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-ma
 
 Cadangan yang dicek 12-12: serangga kecil bergerombol di atas kepala sore-sore (jantan kumpul pakai benda paling tinggi sebagai penanda, tidak menggigit; Missouri Dept. of Conservation, LiveScience; trik angkat tangan/sapu hanya didukung satu blog), listrik jeglek (bukan jumlah colokan, tapi alat yang memanaskan; 900 VA = ±4 ampere), kupu-kupu masuk rumah tanda ada tamu (kepercayaan; tertarik cahaya, mirip Laron).
 
-## Batch 14-12-2026 (5 topik, saringan resep v8) - DRAF NASKAH, menunggu persetujuan pemilik
-Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-masing. Belum ada suara atau render. Kelompok sengaja disebar (lihat snapshot 14-12 di `PERFORMANCE_NOTES.md`).
+## Batch 14-12-2026 (5 topik, saringan resep v8) - SUDAH DIRENDER 14-12-2026, menunggu review pemilik
+Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-masing. Kelompok sengaja disebar (lihat snapshot 14-12 di `PERFORMANCE_NOTES.md`).
 | # | Tayang (usulan) | Topik | Folder | Kelompok | Inti jawaban |
 |---|---|---|---|---|---|
-| 1 | Rab 16-12 17.30 | **Listrik jeglek terus, padahal semua lampu udah dimatiin** | `episodes/listrik-jeglek/` | alat listrik | Bukan banyaknya alat tapi rakusnya: setrika + magic com + dispenser lewat batas, 20 alat ringan aman |
-| 2 | Kam 17-12 05.30 | **Beras jalan sendiri, padahal toplesnya ditutup rapat** | `episodes/kutu-beras/` | dapur hasil aneh + hewan kecil | Telurnya sudah di dalam butir beras sejak dibeli; freezer empat hari dulu |
-| 3 | Kam 17-12 17.30 | **Ular lewat santai di atas garam** | `episodes/ular-garam/` | hewan di rumah, musim hujan | Garam cuma ngaruh ke bekicot; ular bersisik, dia ngikutin tikus dan sampah |
-| 4 | Jum 18-12 05.30 | **HP nyebur dikubur di beras tiga hari** | `episodes/hp-beras/` | kebiasaan semua orang + uji banding | Beras tidak menyedot air di dalam; matikan, jangan dicas, kena angin |
-| 5 | Jum 18-12 17.30 | **Digigit tokek, katanya baru lepas kalau ada petir** | `episodes/tokek-petir/` | hewan kecil, tontonan | Tokek takut; ditarik makin kencang, kakinya napak dan diam baru lepas |
+| 1 | Rab 16-12 17.30 | **Listrik jeglek terus, padahal semua lampu udah dimatiin** (SUDAH) | `episodes/listrik-jeglek/` | alat listrik | Bukan banyaknya alat tapi rakusnya: setrika + magic com + dispenser lewat batas, 20 alat ringan aman |
+| 2 | Kam 17-12 05.30 | **Beras jalan sendiri, padahal toplesnya ditutup rapat** (SUDAH) | `episodes/kutu-beras/` | dapur hasil aneh + hewan kecil | Telurnya sudah di dalam butir beras sejak dibeli; freezer empat hari dulu |
+| 3 | Kam 17-12 17.30 | **Ular lewat santai di atas garam** (SUDAH) | `episodes/ular-garam/` | hewan di rumah, musim hujan | Garam cuma ngaruh ke bekicot; ular bersisik, dia ngikutin tikus dan sampah |
+| 4 | Jum 18-12 05.30 | **HP nyebur dikubur di beras tiga hari** (SUDAH) | `episodes/hp-beras/` | kebiasaan semua orang + uji banding | Beras tidak menyedot air di dalam; matikan, jangan dicas, kena angin |
+| 5 | Jum 18-12 17.30 | **Digigit tokek, katanya baru lepas kalau ada petir** (SUDAH) | `episodes/tokek-petir/` | hewan kecil, tontonan | Tokek takut; ditarik makin kencang, kakinya napak dan diam baru lepas |
 
 Cadangan yang ditimbang 14-12 (belum dicek penuh): nyamuk ditepuk tiap malam besoknya ada lagi (jentik di tatakan dispenser; lemah di Q2 karena diajarkan di sekolah), tempe bintik hitam dikira busuk, jambu mulus isinya ulat, nanas bikin lidah perih (mirip Pedas yang cuma 45K).
 

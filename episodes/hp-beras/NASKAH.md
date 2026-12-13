@@ -1,4 +1,4 @@
-# Naskah: HP nyebur dikubur di beras tiga hari (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: HP nyebur dikubur di beras tiga hari (SUDAH DIRENDER 14-12-2026, 66,1 dtk, 24 shot)
 
 Mengikuti **resep v8**. Kelompok: kebiasaan yang hampir semua penonton lakukan sendiri (pola Pisang 2,09 jt dan AC 16 1,48 jt).
 "Penonton yang menonton ini juga mengalami/melakukan: HP-nya pernah kena air, lalu langsung dimasukkan ke beras."
@@ -23,7 +23,7 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Kalimat terakhi
 11. Budi beli HP baru. Seminggu kemudian nyebur lagi, dan Rani lagi nggak di rumah, jadi
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. HP Nyebur, Masukin Beras? #shorts  (rekomendasi)
 2. HP Basah Dikubur di Beras, Sembuh? #shorts
 3. HP Kena Air Obatnya Beras? #shorts
@@ -34,3 +34,11 @@ Kamar/ruang tengah (env_hpcas, env_kipas). Ada: HP berwajah (`env_hpcas`), kipas
 ## Catatan produksi
 "HP" ditulis `hape` di prompt suara, caption tetap `HP`. Jarak dari HP dicas (Sel 15-12) tiga hari. Jangan menjanjikan HP pasti selamat: deskripsi wajib menulis "kalau terendam lama, kena air laut, atau tetap bermasalah, bawa ke tukang servis."
 Jadwal usulan Jumat 18-12-2026, 05.30 WIB.
+
+## Produksi (14-12-2026)
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Jumat 18-12-2026, 05.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 532 kredit, 72,0 dtk mentah. Timing kata dari alignment hasil generate, 100% cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/hp-beras`.
+- Aset: `web/env_hpberas.js` (HP satu fungsi: nyala/kedip/mati/berisi air, baskom + gundukan beras, karung, isi HP dengan air + karat, kolam renang, rumah kebanjiran, dudukan + angin kipas, colokan casan, dus HP).
+- 24 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

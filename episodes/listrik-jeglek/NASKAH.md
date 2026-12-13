@@ -1,4 +1,4 @@
-# Naskah: Listrik jeglek terus, padahal semua lampu udah dimatiin (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Listrik jeglek terus, padahal semua lampu udah dimatiin (SUDAH DIRENDER 14-12-2026, 66,6 dtk, 23 shot)
 
 Mengikuti **resep v8**. Kelompok: alat listrik rumah (AC 16 1,48 jt, Kipas 412K; Kulkas 31K dan Magic com 31K gagal).
 "Penonton yang menonton ini juga mengalami/melakukan: listrik rumahnya pernah turun waktu nyetrika atau masak nasi, lalu disuruh matiin lampu."
@@ -24,7 +24,7 @@ Tanpa taruhan, tanpa tenggat, tokoh inti saja (Budi, Rani, Ibu). Kalimat terakhi
 12. Besoknya Rani buru-buru, semuanya dinyalain bareng lagi. Budi lari matiin lampu, tapi
     (loop ke kalimat 0)
 
-## Judul (draf)
+## Judul
 1. Listrik Jeglek Terus, Kebanyakan Lampu? #shorts  (rekomendasi)
 2. Lampu Udah Dimatiin, Kok Listrik Tetap Turun? #shorts
 3. Listrik Sering Turun, Harus Naik Daya? #shorts
@@ -35,3 +35,11 @@ Rumah potongan dua ruang (`rumahAC` env_ac) malam + `gelapRuang` (env_laron) den
 ## Catatan produksi
 "TV" ditulis `tivi` di prompt suara, caption tetap `TV`. Jangan menyebut angka daya di suara; boleh tag visual "900 VA". Deskripsi wajib: jeglek itu pengaman, jangan diganjal atau diganti MCB yang lebih besar; kalau turun terus walau cuma satu alat, panggil teknisi. Ketiga alat pemanas harus sedang memanas (lampu indikator nyala) di adegan itu, dan beri jeda sebelum MCB turun.
 Jadwal usulan Rabu 16-12-2026, 17.30 WIB.
+
+## Produksi (14-12-2026)
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Rabu 16-12-2026, 17.30 WIB.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 549 kredit, 76,9 dtk mentah. Timing kata dari alignment hasil generate, 100% cocok.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/listrik-jeglek`.
+- Aset: `web/env_jeglek.js` (rumah potongan, MCB berwajah, bohlam, setrika, dispenser, magic com, TV, kulkas, papan jatah listrik, prasmanan rendang dan kerupuk).
+- 23 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

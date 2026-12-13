@@ -46,3 +46,21 @@ function sisipan(ctx, x, y, w, h, k, draw, o = {}) {
 
 // uap lembut tanpa garis tepi (pengganti puff untuk uap panci/mangkok)
 function uap(ctx, x, y, r, a = .6, col = '255,255,255') { if (a <= 0 || r <= 0) return; const g = ctx.createRadialGradient(x, y, r * .1, x, y, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(.6, `rgba(${col},${a * .55})`); g.addColorStop(1, `rgba(${col},0)`); ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fillStyle = g; ctx.fill(); }
+
+// ===== Tambahan 14-12-2026 (dari Listrik jeglek), dipakai bersama =====
+// layar gelap dengan lubang cahaya. o.lights: [[x, y, r, k]] dunia; o.cone: { x, y, tx, ty, r, k } sorot senter
+const _glp = document.createElement('canvas'); _glp.width = W; _glp.height = H;
+function gelapLayar(ctx, cam, dark, o = {}) {
+  if (dark <= 0) return; const c = _glp.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'none'; c.globalCompositeOperation = 'source-over'; c.clearRect(0, 0, W, H); c.fillStyle = `rgba(${o.col || '13,16,58'},${dark})`; c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'destination-out';
+  (o.lights || []).forEach(([x, y, r, k]) => { const [sx, sy] = toScreen(cam, x, y), R = r * cam.z, g = c.createRadialGradient(sx, sy, 0, sx, sy, R); g.addColorStop(0, `rgba(0,0,0,${k})`); g.addColorStop(.55, `rgba(0,0,0,${k * .6})`); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(sx - R, sy - R, R * 2, R * 2); });
+  let L = null; if (o.cone) { const q = o.cone, a = toScreen(cam, q.x, q.y), b = toScreen(cam, q.tx, q.ty), R = q.r * cam.z, an = Math.atan2(b[1] - a[1], b[0] - a[0]), nx = -Math.sin(an), ny = Math.cos(an); L = cc => { cc.beginPath(); cc.moveTo(a[0] + nx * 14, a[1] + ny * 14); cc.lineTo(b[0] + nx * R, b[1] + ny * R); cc.arc(b[0], b[1], R, an + Math.PI / 2, an - Math.PI / 2, true); cc.lineTo(a[0] - nx * 14, a[1] - ny * 14); cc.closePath(); }; c.filter = 'blur(14px)'; L(c); c.fillStyle = `rgba(0,0,0,${q.k == null ? .92 : q.k})`; c.fill(); c.filter = 'none'; }
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(_glp, 0, 0); if (L) { ctx.globalCompositeOperation = 'lighter'; ctx.filter = 'blur(14px)'; L(ctx); ctx.fillStyle = 'rgba(255,225,130,.2)'; ctx.fill(); ctx.filter = 'none'; } ctx.restore();
+}
+// senter di tangan: (x, y) = tangan, rot = arah sorot
+function senterTangan(ctx, x, y, rot) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); rrect(ctx, -44, -17, 76, 34, 9); fillStroke(ctx, '#3f6fd1', 8); path(ctx, [[30, -18], [64, -32], [64, 32], [30, 18]], true); fillStroke(ctx, '#ffd23a', 8); ellipse(ctx, 64, 0, 8, 31); fillStroke(ctx, '#fff8d0', 6); ctx.restore(); }
+// latar polos bersinar (koordinat dunia), pusat (540, 900)
+function bgSinar(ctx, a, b, t = 0) { const g = ctx.createRadialGradient(540, 900, 80, 540, 900, 1250); g.addColorStop(0, a); g.addColorStop(1, b); ctx.fillStyle = g; ctx.fillRect(-1500, -1500, 4200, 5000); ctx.save(); ctx.translate(540, 900); ctx.rotate(t * .06); ctx.fillStyle = 'rgba(255,255,255,.13)'; for (let i = 0; i < 12; i++) { ctx.rotate(TAU / 12); path(ctx, [[0, 0], [-130, -1700], [130, -1700]], true); ctx.fill(); } ctx.restore(); }
+// papan hitungan di layar ("20 ALAT", "HARI 3"). pop 0..1 = denyut
+const hitungan = (ctx, str, k, col = '#ffd23a', pop = 0, o = {}) => { if (k <= 0) return; scr(ctx, c => { c.translate(o.x || 540, o.y || 300); const s = backOut(clamp(k)) * (1 + .18 * pop) * (o.s || 1); c.rotate(o.rot == null ? -.03 : o.rot); c.scale(s, s); c.font = '700 130px Poppins'; const w = c.measureText(str).width + 90; rrect(c, -w / 2, -88, w, 176, 34); fillStroke(c, o.bg || '#241f45', 13); text(c, str, 0, 8, 130, col, INK, 0); }); };
+// garis-garis benturan mengelilingi titik. k 0..1
+const bintangPukul = (c, x, y, k, r = 170, n = 10, col = '#fff') => { if (k <= 0 || k >= 1) return; for (let i = 0; i < n; i++) { const a = i / n * TAU; line(c, x + Math.cos(a) * (r + 80 * k), y + Math.sin(a) * (r + 80 * k), x + Math.cos(a) * (r + 40 + 140 * k), y + Math.sin(a) * (r + 40 + 140 * k), 13 * (1 - k) + .1, col); } };
