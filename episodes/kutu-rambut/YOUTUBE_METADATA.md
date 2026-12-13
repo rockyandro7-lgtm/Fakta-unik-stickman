@@ -13,7 +13,7 @@ Bukan pengganti saran dokter. Kalau kutunya nggak hilang juga atau kulit kepala 
 
 #faktaunik #mitosrumahan #kuturambut #kutuan #mitosataufakta #shorts
 
-**Jadwal upload:** usulan Selasa 15-12-2026, 18.30 WIB.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (13-12-2026): Senin 14-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/8L2QdwdVH_4
 
 ## Tag
 kutu rambut, kutuan, cara menghilangkan kutu rambut, sisir serit, kutu rambut menular, penyebab kutu rambut, keramas tapi masih kutuan, kutu rambut anak sekolah, mitos kutu rambut, fakta unik, mitos rumahan

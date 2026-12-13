@@ -36,7 +36,7 @@ Dapur malam (env_telur + `gelapRuang` env_laron). Baru: `drawTikus` satu fungsi 
 Jebakan kandang (tikus hidup), bukan jepit. Tidak menyebut judul kartun.
 
 ## Produksi (12-12-2026)
-- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Kamis 17-12-2026, 18.30 WIB.
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Terjadwal di Studio (13-12): Selasa 15-12-2026, 17.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 523 kredit, 73,7 dtk mentah. Timing kata 145/145 cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/tikus-keju`.
 - Aset: `web/env_tikus.js` (`drawTikus` satu fungsi jalan/duduk/kenyang, `drawKeju`, `drawIkanAsin` utuh/digigit/tulang, `drawKelapaBakar`, `jebakBack`/`jebakFront`, `dapurT` siang/malam, `kulkasT`, `mejaT`, `petaBG`, `warungT`, `tvT` + `kartunT`).

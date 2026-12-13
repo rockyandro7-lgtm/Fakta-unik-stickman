@@ -37,7 +37,7 @@ Kamar dua sisi (env_ac `rumahAC`/`drawKasur`) malam. Baru: `drawHPb` satu fungsi
 Beda dari episode Charger Nyolok (itu soal tagihan listrik). Suara: "hape", "cas". Deskripsi boleh menambah: HP di bawah bantal saat dicas juga berbahaya.
 
 ## Produksi (12-12-2026)
-- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Rabu 16-12-2026, 18.30 WIB.
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Terjadwal di Studio (13-12): Selasa 15-12-2026, 05.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 503 kredit, 65,8 dtk mentah. Timing kata 138/138 cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/hp-cas`.
 - Aset: `web/env_hpcas.js` (`drawHPb` satu fungsi kenyang/buncit/panas/mati, kabel + adaptor + colokan, kamar Budi dan Rani malam, ranjang + bantal, mata panda, baterai yang menua, wajan, lapangan) + salinan `env_ayam.js` (`drawWeker`) dan `env_ac.js` (selimut).

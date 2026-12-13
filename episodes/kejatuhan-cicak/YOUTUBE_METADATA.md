@@ -13,7 +13,7 @@ Kejatuhan cicak sebagai pertanda adalah kepercayaan turun-temurun di banyak daer
 
 #faktaunik #mitosrumahan #cicak #kejatuhancicak #mitosataufakta #shorts
 
-**Jadwal upload:** usulan Jumat 18-12-2026, 18.30 WIB.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (13-12-2026): Rabu 16-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/_IA5MSnBG-Y
 
 ## Tag
 kejatuhan cicak, kejatuhan cicak di kepala, arti kejatuhan cicak, cicak jatuh, cicak bawa sial, kenapa cicak jatuh, mitos cicak, kaki cicak, cicak nempel di dinding, fakta unik, mitos rumahan

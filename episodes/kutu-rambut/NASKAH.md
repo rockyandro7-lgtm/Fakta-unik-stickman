@@ -36,7 +36,7 @@ Kamar mandi (env_kumis) + ruang tengah `rumahBG`. Baru: `drawKutu` satu fungsi (
 Deskripsi wajib "Bukan pengganti saran dokter." Suara: tulis "hape" untuk HP (caption tetap HP).
 
 ## Produksi (12-12-2026)
-- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Selasa 15-12-2026, 18.30 WIB.
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Terjadwal di Studio (13-12): Senin 14-12-2026, 17.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 547 kredit, 71,2 dtk mentah. Timing kata 142/142 cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/kutu-rambut`.
 - Aset: `web/env_kutu.js` (`drawKutu` satu fungsi berwajah dengan kaki bercapit, hutan rambut, busa sampo, kolam renang, sisir serit, kutu menyeberang dari kepala ke kepala) + salinan `env_kumis.js` (kamar mandi) dan `env_jemur.js` (ruang tengah).

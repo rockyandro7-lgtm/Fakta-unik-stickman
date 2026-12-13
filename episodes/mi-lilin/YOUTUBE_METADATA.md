@@ -11,7 +11,7 @@ Sebelum dibungkus, mi instan digoreng dulu sampai kering, makanya awet dan cepat
 
 #faktaunik #mitosrumahan #miinstan #tipsdapur #mitosataufakta #shorts
 
-**Jadwal upload:** usulan Senin 14-12-2026, 18.30 WIB.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (13-12-2026): Senin 14-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/NS7_SkV6ryg
 
 ## Tag
 mi instan, lilin mi instan, air rebusan mi instan, mi instan ada lilinnya, cara masak mi instan, mi instan direbus dua kali, buang air rebusan mi, mitos mi instan, mitos makanan, fakta unik, mitos rumahan

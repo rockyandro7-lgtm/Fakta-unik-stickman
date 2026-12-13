@@ -12,7 +12,7 @@ Taruh aja di meja, kena udara, terus tidur yang nyenyak. Ngecas di bawah bantal 
 
 #faktaunik #mitosrumahan #handphone #baterai #mitosataufakta #shorts
 
-**Jadwal upload:** usulan Rabu 16-12-2026, 18.30 WIB.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (13-12-2026): Selasa 15-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/RZfUj6_0rmc
 
 ## Tag
 cas hp semalaman, ngecas hp semalaman, baterai hp soak, baterai hp cepat habis, hp dicas sampai pagi, hp di bawah bantal, cara merawat baterai hp, cas hp 100 persen, mitos baterai hp, fakta unik, mitos rumahan

@@ -36,7 +36,7 @@ Dapur + ruang tengah `rumahBG`. Pakai ulang `drawPlafon` + `drawCicakS` (env_cic
 Tandai sebagai kepercayaan ("katanya"), bukan sains; tidak mengejek yang percaya. Tayang paling cepat 5 hari sesudah Cicak nempel.
 
 ## Produksi (12-12-2026)
-- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Jumat 18-12-2026, 18.30 WIB.
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Terjadwal di Studio (13-12): Rabu 16-12-2026, 05.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 496 kredit, 69,4 dtk mentah. Timing kata 141/141 cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/kejatuhan-cicak`.
 - Aset: `web/env_jatuh.js` (`drawCicakJ` satu fungsi menempel terbalik/jatuh/di lantai/berperban, `dapurK` dapur dengan plafon + `plafonBasah` + `uapNaik`, `drawKukusan`, `drawPayung`, `drawGelasK` + `pecahan`, `pintuK`, `awanSial`, `papanSial` penghitung 0-3, dunia mikro `mikroK` kering/basah/lepas) + salinan `env_ikan.js` (`hatHelm`), `env_cicakn.js` (`drawSeta`, `drawSendal`), `env_jemur.js`.

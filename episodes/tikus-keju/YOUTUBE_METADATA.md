@@ -12,7 +12,7 @@ Tikus itu curigaan. Ada barang baru di jalurnya, dia pilih muter. Kayak warung b
 
 #faktaunik #mitosrumahan #tikus #jebakantikus #mitosataufakta #shorts
 
-**Jadwal upload:** usulan Kamis 17-12-2026, 18.30 WIB.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (13-12-2026): Selasa 15-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/PiCr7KFpM8c
 
 ## Tag
 tikus suka keju, jebakan tikus, umpan tikus, tikus nggak mau masuk jebakan, cara menangkap tikus, umpan jebakan tikus paling ampuh, tikus rumah, perangkap tikus, cara mengusir tikus, fakta unik, mitos rumahan

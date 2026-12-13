@@ -36,7 +36,7 @@ Dapur (env_telur/env_garam: kompor + `drawPanciAir`). Baru: mangkok mi + mi tera
 Tanpa menyebut atau menggambar merek. Tidak membahas sehat/tidak sehat. Suara: tulis "mi" biasa; caption "mi-nya".
 
 ## Produksi (12-12-2026)
-- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Jadwal usulan Senin 14-12-2026, 18.30 WIB.
+- Disetujui pemilik 12-12 ("Oke, lanjut semua"). Terjadwal di Studio (13-12): Senin 14-12-2026, 05.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 518 kredit, 72,3 dtk mentah. Timing kata 141/141 cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/mi-lilin`.
 - Aset: `web/env_mi.js` (mangkok dan mi terangkat sumpit, gelas air rebusan + sumbu, gelas lilin ulang tahun, mi digoreng lalu dibungkus, dunia mikro minyak mengambang + tepung larut, mangkok bakso).
