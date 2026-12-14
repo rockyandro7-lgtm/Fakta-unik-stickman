@@ -1,4 +1,4 @@
-# Naskah: Lalat kamar mandi disiram tiga kali, basah aja nggak (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Lalat kamar mandi disiram tiga kali, basah aja nggak (dirender 15-12-2026)
 
 Mengikuti **resep v8**. Kelompok: hewan kecil di rumah (4 dari 7 tembus 100K), pola Semut 713K: diusir berkali-kali, balik terus, pelakunya di tempat yang nggak dilihat.
 "Penonton yang menonton ini juga mengalami/melakukan: tiap pagi lihat lalat kecil berbulu nempel di tembok kamar mandi, disiram, besoknya ada lagi."
@@ -38,3 +38,11 @@ Kamar mandi dari Kumis/Kutu rambut (`kamarMandiBG`, `wastafelFG` env_kumis). Ada
 ## Catatan produksi
 Beda bentuk dari lalat nasi goreng (tayang 11-12): mungil, abu-abu, berbulu seperti ngengat. Twist-nya mirip Kutu beras (17-12, "udah di dalam dari awal"), karena itu diberi jarak empat hari. Lalat limbah tidak menggigit, jangan ditakut-takuti. Deskripsi: sikat lubang air dan sambungan di bawahnya; jangan mencampur pemutih dengan pembersih lain; hati-hati air mendidih.
 Jadwal usulan Senin 21-12-2026, 05.30 WIB.
+
+## Produksi (15-12-2026)
+- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Senin 21-12-2026, 05.30 WIB; belum diupload.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/lalat-kamar-mandi`.
+- Aset: `web/env_lalatkm.js` (lalat satu fungsi berbulu, kamar mandi dengan potongan tanah, saringan, pipa berlendir, pabrik lalat, gayung, sandal, bebek, panci, selotip gulung, sikat).
+- 26 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

@@ -1,4 +1,4 @@
-# Naskah: Micin segunung, besoknya ulangan dapet nol (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Micin segunung, besoknya ulangan dapet nol (dirender 15-12-2026)
 
 Mengikuti **resep v8**. Kelompok: keyakinan semua orang + remaja (Kumis 137K, Nyamuk 228K dengan pola diet konyol).
 "Penonton yang menonton ini juga mengalami/melakukan: pernah dibilangin atau bilang ke temannya "kebanyakan micin, jadi bodoh"."
@@ -37,3 +37,11 @@ Warung bakso malam (`warungBG` + `mejaWarung` env_pedas) dan ruang tengah `rumah
 ## Catatan produksi
 Jangan menyebut merek. "Segunung" = dilebih-lebihkan untuk lucu; deskripsi wajib: "Tetap secukupnya, micin juga mengandung garam natrium. Bukan pengganti saran dokter." ASI ditulis "air susu ibu" supaya tidak jadi masalah pengucapan singkatan. Nilai ditulis skala 100 (90), jangan pakai "sepuluh" karena rancu dengan nilai sempurna.
 Jadwal usulan Sabtu 19-12-2026, 17.30 WIB (pas musim bagi rapor).
+
+## Produksi (15-12-2026)
+- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Sabtu 19-12-2026, 17.30 WIB; belum diupload.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/micin-bodoh`.
+- Aset: `web/env_micin.js` (warung bakso malam, mangkok bakso + gunung micin, kertas ulangan, tas + buku berplastik, gerobak bakso, tetes glutamat berwajah, lidah).
+- 25 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

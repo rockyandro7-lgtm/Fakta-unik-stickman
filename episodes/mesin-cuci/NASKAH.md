@@ -1,4 +1,4 @@
-# Naskah: Mesin cuci jalan sendiri, nyamperin Budi dari belakang (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Mesin cuci jalan sendiri, nyamperin Budi dari belakang (dirender 15-12-2026)
 
 Mengikuti **resep v8**. Kelompok: alat listrik rumah, tipe tontonan (AC 16 1,48 jt, Kipas 412K; Kulkas dan Magic com 31K).
 "Penonton yang menonton ini juga mengalami/melakukan: mesin cuci di rumahnya pernah goyang, gedor-gedor, atau geser sendiri waktu ngeringin, lalu dikira rusak."
@@ -37,3 +37,11 @@ Ruang cuci belakang rumah (turunan `kitchenBG`/`dapurPisangBG`, keramik + pintu 
 ## Catatan produksi
 Urutan aman: Ibu mematikan mesin dulu, baru membuka tutup. Deskripsi wajib: jangan menduduki atau menahan mesin yang sedang berputar; kalau isinya sudah rata tapi masih jalan, cek keempat kakinya menapak, baut pengiriman (mesin baru bukaan depan) sudah dilepas, atau panggil teknisi; jangan melebihi kapasitas. Kata "kesurupan" hanya candaan satu kalimat.
 Jadwal usulan Sabtu 19-12-2026, 05.30 WIB.
+
+## Produksi (15-12-2026)
+- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Sabtu 19-12-2026, 05.30 WIB; belum diupload.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/mesin-cuci`.
+- Aset: `web/env_mesincuci.js` (mesin cuci satu fungsi: getar, jalan, tutup terbuka, isi terlihat; tabung tampak atas; batu bata; selimut basah; ember; ruang cuci).
+- 25 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

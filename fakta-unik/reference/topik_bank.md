@@ -123,7 +123,7 @@ Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-ma
 
 Cadangan yang ditimbang 14-12 (belum dicek penuh): nyamuk ditepuk tiap malam besoknya ada lagi (jentik di tatakan dispenser; lemah di Q2 karena diajarkan di sekolah), tempe bintik hitam dikira busuk, jambu mulus isinya ulat, nanas bikin lidah perih (mirip Pedas yang cuma 45K).
 
-## Batch 19-21 Desember 2026 (6 topik, saringan resep v8) - NASKAH DRAF 14-12-2026, menunggu persetujuan pemilik
+## Batch 19-21 Desember 2026 (6 topik, saringan resep v8) - SUDAH DIRENDER 15-12-2026, belum diupload
 Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-masing. Kelompok disebar; tiga topik badan/makanan (micin, ketindihan, odol) diselang-seling dengan tiga topik rumah.
 | # | Tayang (usulan) | Topik | Folder | Kelompok | Inti jawaban |
 |---|---|---|---|---|---|

@@ -1,4 +1,4 @@
-# Naskah: Ketindihan: mata melek, badan nggak bisa gerak (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Ketindihan: mata melek, badan nggak bisa gerak (dirender 15-12-2026)
 
 Mengikuti **resep v8**. Kelompok: badan/remaja + kepercayaan (kelompok baru, sampel kecil: Kumis 137K).
 "Penonton yang menonton ini juga mengalami/melakukan: pernah kebangun tapi badannya kaku, atau takut mengalaminya karena cerita orang."
@@ -37,3 +37,11 @@ Kamar malam dari HP dicas (`kamarBG`, `ranjangBack`, `selimutHC` env_hpcas) + `g
 ## Catatan produksi
 Ditandai sebagai kepercayaan ("Katanya"), tidak mengejek yang percaya; tidak membahas agama. Seramnya ringan (bayangan berwajah, tanpa jumpscare). "HP" ditulis `hape` di prompt suara. Menggerakkan satu jari = "bisa membantu lebih cepat lepas", bukan cara pasti (tulis di deskripsi). Deskripsi wajib: kalau sering terjadi atau mengganggu, periksa ke dokter. Bukan pengganti saran dokter.
 Jadwal usulan Minggu 20-12-2026, 17.30 WIB.
+
+## Produksi (15-12-2026)
+- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Minggu 20-12-2026, 17.30 WIB; belum diupload.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66.4`, lalu `build.ps1 -Dir episodes/ketindihan`.
+- Aset: `web/env_tindih.js` (kamar malam, ruang tamu, ranjang penuh, bayangan yang ternyata jaket di gantungan, rantai di tangan, otak + saklar otot, HP, sapu lidi).
+- 26 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.

@@ -1,4 +1,4 @@
-# Naskah: Tempe bintik hitam malah mau digoreng Ibu (draf 14-12-2026, menunggu persetujuan pemilik)
+# Naskah: Tempe bintik hitam malah mau digoreng Ibu (dirender 15-12-2026)
 
 Mengikuti **resep v8**. Kelompok: dapur dengan hasil aneh yang kelihatan (4 dari 5 tembus 100K), pola Pisang hitam dan Telur hijau.
 "Penonton yang menonton ini juga mengalami/melakukan: pernah nemu tempe bintik hitam di dapur, dikira busuk, lalu dibuang."
@@ -38,3 +38,11 @@ Dapur set Telur/Bawang goreng + `rumahBG`. Ada: `drawLup` (env_nasi), wajan dan 
 ## Catatan produksi
 Bukan jaminan aman untuk semua tempe berjamur: bintik hitam/abu kering di tempe yang baunya masih normal. Deskripsi wajib: buang kalau berlendir, bau amonia menyengat, atau ada warna pink, hijau, biru, oranye; kalau ragu, buang; masak sampai matang. Tempe di meja semalam = suhu ruang (bukan di kulkas).
 Jadwal usulan Minggu 20-12-2026, 05.30 WIB.
+
+## Produksi (15-12-2026)
+- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Minggu 20-12-2026, 05.30 WIB; belum diupload.
+- Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
+- `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/tempe-hitam`.
+- Aset: `web/env_tempe.js` (dapur tosca, tempe satu fungsi: mulus/berbintik/lendir/berwajah, plastik berlubang yang dicocokkan, wajan, dunia mikro jamur muda dan beruban).
+- 23 shot di `web/shots.js` memakai `shots_base.js`, efek bunyi `audio.py` memakai `sfx_lib.py`, thumbnail `thumb.js` memakai `thumb_base.js`.
+- Loop: shot terakhir memutar hook dengan waktu negatif, frame terakhir = frame 0.
