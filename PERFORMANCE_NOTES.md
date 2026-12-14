@@ -653,3 +653,6 @@ Temuan:
 
 Keputusan: batch 14-12 disebar ke kelompok berbeda, tidak menumpuk satu kelompok. Nilai lagi kelima video batch 12-12 sesudah masing-masing 48 jam.
 Guntur (dirender 28-11) tidak ada di daftar video yang sudah diupload.
+
+## Snapshot singkat 14-12-2026, ±22.05 WIB (daftar Studio lewat Chrome, angka live)
+Mi lilin 40.622 (tayang 05.30, ±16,5 jam), Kutu rambut 31.385 (tayang 17.30, ±4,5 jam), Kecoak 30.284, Kulkas 31.349, Cicak nempel 32.913, Lalat 66.107, Magic com 30.762, Motor 28.708. Kecoak tidak bergerak lagi sesudah ±30K. Kutu rambut dan Mi lilin dinilai sesudah 48 jam.

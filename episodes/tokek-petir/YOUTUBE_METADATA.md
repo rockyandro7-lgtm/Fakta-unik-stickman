@@ -13,7 +13,7 @@ Petir ini kepercayaan yang turun-temurun, bukan sebabnya. Jangan pegang atau gan
 
 #faktaunik #mitosrumahan #tokek #mitosataufakta #hewan #shorts
 
-**Jadwal upload (usulan):** Jumat 18-12-2026, 17.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (14-12-2026): Jumat 18-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/LRGxwCn4yLo
 
 ## Tag
 digigit tokek, gigitan tokek, tokek gigit jari, tokek lepas kalau ada petir, mitos tokek, cara melepas gigitan tokek, suara tokek, tokek rumah, digigit tokek nunggu petir, mitos hewan, fakta unik, mitos rumahan

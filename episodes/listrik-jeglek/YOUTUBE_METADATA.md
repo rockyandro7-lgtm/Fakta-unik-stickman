@@ -13,7 +13,7 @@ Catatan: jeglek itu pengaman. Jangan diganjal dan jangan diganti dengan MCB yang
 
 #faktaunik #mitosrumahan #listrikrumah #hematlistrik #tipsrumah #shorts
 
-**Jadwal upload (usulan):** Rabu 16-12-2026, 17.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (14-12-2026): Rabu 16-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/7NgleUnlX0Y
 
 ## Tag
 listrik jeglek, listrik turun terus, mcb turun terus, listrik sering turun, kenapa listrik jeglek, setrika bikin listrik turun, magic com dan setrika, daya listrik rumah, naik daya listrik, listrik 900 va, fakta unik, mitos rumahan

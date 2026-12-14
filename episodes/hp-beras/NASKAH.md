@@ -36,7 +36,7 @@ Kamar/ruang tengah (env_hpcas, env_kipas). Ada: HP berwajah (`env_hpcas`), kipas
 Jadwal usulan Jumat 18-12-2026, 05.30 WIB.
 
 ## Produksi (14-12-2026)
-- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Jumat 18-12-2026, 05.30 WIB.
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Terjadwal di Studio (14-12): Jumat 18-12-2026, 05.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 532 kredit, 72,0 dtk mentah. Timing kata dari alignment hasil generate, 100% cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/hp-beras`.
 - Aset: `web/env_hpberas.js` (HP satu fungsi: nyala/kedip/mati/berisi air, baskom + gundukan beras, karung, isi HP dengan air + karat, kolam renang, rumah kebanjiran, dudukan + angin kipas, colokan casan, dus HP).

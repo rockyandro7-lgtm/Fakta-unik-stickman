@@ -36,7 +36,7 @@ Ular digambar lucu, bukan kobra, tidak ada adegan menangkap atau memukul ular. D
 Jadwal usulan Kamis 17-12-2026, 17.30 WIB.
 
 ## Produksi (14-12-2026)
-- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Kamis 17-12-2026, 17.30 WIB.
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Terjadwal di Studio (14-12): Kamis 17-12-2026, 17.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 511 kredit, 70,6 dtk mentah. Timing kata dari alignment hasil generate, 100% cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/ular-garam`.
 - Aset: `web/env_ular.js` (ular satu fungsi, garis dan lingkaran garam, teras malam/salju/hujan, kardus, tong sampah, tikus, bekicot, dunia mikro sisik dan kristal garam, pantai + sepatu).

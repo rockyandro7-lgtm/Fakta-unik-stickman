@@ -37,7 +37,7 @@ Rumah potongan dua ruang (`rumahAC` env_ac) malam + `gelapRuang` (env_laron) den
 Jadwal usulan Rabu 16-12-2026, 17.30 WIB.
 
 ## Produksi (14-12-2026)
-- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Rabu 16-12-2026, 17.30 WIB.
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Terjadwal di Studio (14-12): Rabu 16-12-2026, 17.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 549 kredit, 76,9 dtk mentah. Timing kata dari alignment hasil generate, 100% cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/listrik-jeglek`.
 - Aset: `web/env_jeglek.js` (rumah potongan, MCB berwajah, bohlam, setrika, dispenser, magic com, TV, kulkas, papan jatah listrik, prasmanan rendang dan kerupuk).

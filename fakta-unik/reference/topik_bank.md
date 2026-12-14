@@ -111,9 +111,9 @@ Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-ma
 
 Cadangan yang dicek 12-12: serangga kecil bergerombol di atas kepala sore-sore (jantan kumpul pakai benda paling tinggi sebagai penanda, tidak menggigit; Missouri Dept. of Conservation, LiveScience; trik angkat tangan/sapu hanya didukung satu blog), listrik jeglek (bukan jumlah colokan, tapi alat yang memanaskan; 900 VA = ±4 ampere), kupu-kupu masuk rumah tanda ada tamu (kepercayaan; tertarik cahaya, mirip Laron).
 
-## Batch 14-12-2026 (5 topik, saringan resep v8) - SUDAH DIRENDER 14-12-2026, menunggu review pemilik
+## Batch 14-12-2026 (5 topik, saringan resep v8) - SUDAH DIRENDER dan TERJADWAL di Studio (14-12-2026)
 Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-masing. Kelompok sengaja disebar (lihat snapshot 14-12 di `PERFORMANCE_NOTES.md`).
-| # | Tayang (usulan) | Topik | Folder | Kelompok | Inti jawaban |
+| # | Tayang (terjadwal) | Topik | Folder | Kelompok | Inti jawaban |
 |---|---|---|---|---|---|
 | 1 | Rab 16-12 17.30 | **Listrik jeglek terus, padahal semua lampu udah dimatiin** (SUDAH) | `episodes/listrik-jeglek/` | alat listrik | Bukan banyaknya alat tapi rakusnya: setrika + magic com + dispenser lewat batas, 20 alat ringan aman |
 | 2 | Kam 17-12 05.30 | **Beras jalan sendiri, padahal toplesnya ditutup rapat** (SUDAH) | `episodes/kutu-beras/` | dapur hasil aneh + hewan kecil | Telurnya sudah di dalam butir beras sejak dibeli; freezer empat hari dulu |

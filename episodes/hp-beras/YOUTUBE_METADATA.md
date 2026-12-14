@@ -13,7 +13,7 @@ Cara ini tidak menjamin HP pasti selamat. Kalau terendam lama, kena air laut, at
 
 #faktaunik #mitosrumahan #hpkenaair #tipshp #handphone #shorts
 
-**Jadwal upload (usulan):** Jumat 18-12-2026, 05.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (14-12-2026): Jumat 18-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/6J3vko7HDoc
 
 ## Tag
 hp kena air, hp masuk air, hp kecebur, hp basah masukin beras, hp direndam beras, cara mengatasi hp kena air, hp mati kena air, hp masuk beras, pertolongan pertama hp kena air, tips hp, fakta unik, mitos rumahan

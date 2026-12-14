@@ -13,7 +13,7 @@ Beras yang berkutu masih bisa dimakan sesudah dibersihkan, asal belum apek, lemb
 
 #faktaunik #mitosrumahan #kutuberas #tipsdapur #beras #shorts
 
-**Jadwal upload (usulan):** Kamis 17-12-2026, 05.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (14-12-2026): Kamis 17-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/5taw9lM4PsU
 
 ## Tag
 kutu beras, beras berkutu, cara menghilangkan kutu beras, cara menyimpan beras, beras di freezer, kenapa beras ada kutunya, kutu beras dari mana, beras kutuan, tips dapur, toples beras, fakta unik, mitos rumahan

@@ -13,7 +13,7 @@ Kalau ular sudah ada di dalam rumah, jangan ditangkap sendiri. Jaga jarak, awasi
 
 #faktaunik #mitosrumahan #ular #musimhujan #tipsrumah #shorts
 
-**Jadwal upload (usulan):** Kamis 17-12-2026, 17.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (14-12-2026): Kamis 17-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/ya7wZ2xlbsE
 
 ## Tag
 ular takut garam, garam untuk ular, cara mencegah ular masuk rumah, ular masuk rumah, garam pengusir ular, musim ular menetas, ular musim hujan, mitos ular, pengusir ular, tips rumah, fakta unik, mitos rumahan

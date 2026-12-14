@@ -38,7 +38,7 @@ Ditandai sebagai kepercayaan ("katanya"), tidak mengejek yang percaya. "HP" ditu
 Jadwal usulan Jumat 18-12-2026, 17.30 WIB.
 
 ## Produksi (14-12-2026)
-- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Jumat 18-12-2026, 17.30 WIB.
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Terjadwal di Studio (14-12): Jumat 18-12-2026, 17.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 533 kredit, 74,6 dtk mentah. Timing kata dari alignment hasil generate, 100% cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/tokek-petir`.
 - Aset: `web/env_tokek.js` (tokek satu fungsi: menggantung, tegang, napak per kaki, mulut terbuka, mata takut/kedip; ruang tengah + jendela cerah/hujan/malam, lemari, HP speaker, panci, sofa + TV, kamar mandi, kora-kora pasar malam, awan petir).

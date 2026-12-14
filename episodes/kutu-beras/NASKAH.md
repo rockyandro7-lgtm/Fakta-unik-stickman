@@ -37,7 +37,7 @@ Bedakan bentuknya dari kutu rambut (tayang 14-12): kutu beras bermoncong seperti
 Jadwal usulan Kamis 17-12-2026, 05.30 WIB.
 
 ## Produksi (14-12-2026)
-- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Usulan tayang Kamis 17-12-2026, 05.30 WIB.
+- Disetujui pemilik 14-12 ("Oke, lanjut semua"; ejaan suara "Nomor 1 semua"). Terjadwal di Studio (14-12): Kamis 17-12-2026, 05.30 WIB.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate, 564 kredit, 73,5 dtk mentah. Timing kata dari Scribe (0 kredit), 100% cocok.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/kutu-beras`.
 - Aset: `web/env_beras.js` (kutu beras bermoncong, toples dengan lakban dan gembok, hamparan beras, lensa, butir beras yang dilubangi dan ditambal, freezer, kamar dengan maling di kolong kasur).
