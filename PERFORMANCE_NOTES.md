@@ -656,3 +656,10 @@ Guntur (dirender 28-11) tidak ada di daftar video yang sudah diupload.
 
 ## Snapshot singkat 14-12-2026, ±22.05 WIB (daftar Studio lewat Chrome, angka live)
 Mi lilin 40.622 (tayang 05.30, ±16,5 jam), Kutu rambut 31.385 (tayang 17.30, ±4,5 jam), Kecoak 30.284, Kulkas 31.349, Cicak nempel 32.913, Lalat 66.107, Magic com 30.762, Motor 28.708. Kecoak tidak bergerak lagi sesudah ±30K. Kutu rambut dan Mi lilin dinilai sesudah 48 jam.
+
+## Monetisasi 14-12-2026 (tab Earn + Analytics lewat Chrome, data sampai 13-12 waktu Pasifik)
+- **Tab Earn: pendaftaran YPP sudah berjalan.** Langkah 1 (terms) Done, langkah 2 (AdSense for YouTube) In progress (biasanya beberapa hari, bisa 2-3 minggu), langkah 3 (review, biasanya sampai sebulan) mulai otomatis sesudahnya. Hitungan qualified views tidak lagi tampil. 10 juta belum tercapai, jadi ini hampir pasti jalur 3 juta (fan funding), belum bagi hasil iklan.
+- Lifetime 7.938.262 views, **4.268.079 engaged (54%)**. Engaged per hari: 10-12 108K, 11-12 87K, 12-12 91K, 13-12 49K (mungkin belum lengkap); puncak 5-12 351K. Kutu rambut 120,6K views di dasbor, masih naik.
+- **Aturan mulai 1-2-2027** (support.google.com/youtube/answer/12843009): pendaftar baru butuh 20 juta qualified Shorts views/90 hari (dari 10 juta); kumpulan iklan Shorts dibayar hanya bila 10 juta/90 hari terjaga; yang sudah di YPP statusnya tidak berubah. Belum jelas apakah anggota jalur 3 juta butuh 10 atau 20 juta untuk membuka iklan sesudah tanggal itu. Terms baru harus diterima paling lambat 31-1-2027.
+- Perlu ±5,7 juta engaged lagi = ±117K engaged (±217K views) per hari sampai 31-1; laju 10-12 s.d. 12-12 ±95K engaged per hari.
+- Perkiraan pendapatan iklan Shorts (RPM Indonesia ±$0,012 per 1.000 engaged, angka pihak ketiga, kurs ±Rp18.400): ±Rp600 ribu/bulan di laju sekarang, kisaran Rp350 ribu-2 juta.
