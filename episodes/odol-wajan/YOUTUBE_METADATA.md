@@ -13,7 +13,7 @@ Pertolongan pertama: air mengalir suhu biasa selama 20 menit, bukan es atau air 
 
 #faktaunik #mitosrumahan #lukabakar #odol #mitosataufakta #shorts
 
-**Jadwal upload (usulan):** Senin 21-12-2026, 17.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (15-12-2026): Senin 21-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/N52pUUOBfRw
 
 ## Tag
 luka bakar odol, kena wajan panas, luka bakar dioles odol, kena knalpot, obat luka bakar, pertolongan pertama luka bakar, luka bakar kecap, luka bakar mentega, kena minyak panas, mitos odol, fakta unik, mitos rumahan

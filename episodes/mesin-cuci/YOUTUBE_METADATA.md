@@ -13,7 +13,7 @@ Jangan menduduki, menahan, atau membuka mesin yang masih berputar. Matikan dulu,
 
 #faktaunik #mitosrumahan #mesincuci #tipsrumah #rumahtangga #shorts
 
-**Jadwal upload (usulan):** Sabtu 19-12-2026, 05.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (15-12-2026): Sabtu 19-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/0Syy4_UYvio
 
 ## Tag
 mesin cuci jalan sendiri, mesin cuci goyang, mesin cuci geser sendiri, mesin cuci bergetar keras, kenapa mesin cuci goyang saat mengeringkan, mesin cuci bunyi keras, cara mengatasi mesin cuci goyang, mencuci selimut tebal, mesin cuci rusak, tips rumah tangga, fakta unik, mitos rumahan

@@ -123,16 +123,16 @@ Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-ma
 
 Cadangan yang ditimbang 14-12 (belum dicek penuh): nyamuk ditepuk tiap malam besoknya ada lagi (jentik di tatakan dispenser; lemah di Q2 karena diajarkan di sekolah), tempe bintik hitam dikira busuk, jambu mulus isinya ulat, nanas bikin lidah perih (mirip Pedas yang cuma 45K).
 
-## Batch 19-21 Desember 2026 (6 topik, saringan resep v8) - SUDAH DIRENDER 15-12-2026, belum diupload
+## Batch 19-21 Desember 2026 (6 topik, saringan resep v8) - SUDAH DIRENDER dan TERJADWAL di Studio (15-12-2026)
 Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-masing. Kelompok disebar; tiga topik badan/makanan (micin, ketindihan, odol) diselang-seling dengan tiga topik rumah.
-| # | Tayang (usulan) | Topik | Folder | Kelompok | Inti jawaban |
+| # | Tayang (terjadwal) | Topik | Folder | Kelompok | Inti jawaban |
 |---|---|---|---|---|---|
-| 1 | Sab 19-12 05.30 | **Mesin cuci jalan sendiri, nyamperin Budi dari belakang** | `episodes/mesin-cuci/` | alat listrik, tontonan | Bukan rusak: satu selimut basah numpuk di satu sisi; ditambah satu selimut di seberangnya malah diam |
-| 2 | Sab 19-12 17.30 | **Micin segunung, besoknya ulangan dapet nol** | `episodes/micin-bodoh/` | keyakinan semua orang, remaja | Glutamat yang sama ada di tomat, keju, dan ASI; yang bikin nol buku yang nggak pernah dibuka |
-| 3 | Min 20-12 05.30 | **Tempe bintik hitam malah mau digoreng Ibu** | `episodes/tempe-hitam/` | dapur hasil aneh | Tempe memang jamur; bintik hitam = jamurnya menua di dekat lubang plastik, bukan busuk |
-| 4 | Min 20-12 17.30 | **Ketindihan: mata melek, badan nggak bisa gerak** | `episodes/ketindihan/` | badan + kepercayaan, remaja | Sudah bangun tapi ototnya telat "dinyalain"; paling sering karena kurang tidur |
-| 5 | Sen 21-12 05.30 | **Lalat kamar mandi disiram tiga kali, basah aja nggak** | `episodes/lalat-kamar-mandi/` | hewan kecil di rumah | Mereka lahir di lendir dalam pipa; sikat lendirnya, bukan temboknya |
-| 6 | Sen 21-12 17.30 | **Tangan kena wajan, dioles odol** | `episodes/odol-wajan/` | kebiasaan semua orang | Odol cuma dingin di luar dan menahan panas; air mengalir biasa dua puluh menit |
+| 1 | Sab 19-12 05.30 | **Mesin cuci jalan sendiri, nyamperin Budi dari belakang** (SUDAH) | `episodes/mesin-cuci/` | alat listrik, tontonan | Bukan rusak: satu selimut basah numpuk di satu sisi; ditambah satu selimut di seberangnya malah diam |
+| 2 | Sab 19-12 17.30 | **Micin segunung, besoknya ulangan dapet nol** (SUDAH) | `episodes/micin-bodoh/` | keyakinan semua orang, remaja | Glutamat yang sama ada di tomat, keju, dan ASI; yang bikin nol buku yang nggak pernah dibuka |
+| 3 | Min 20-12 05.30 | **Tempe bintik hitam malah mau digoreng Ibu** (SUDAH) | `episodes/tempe-hitam/` | dapur hasil aneh | Tempe memang jamur; bintik hitam = jamurnya menua di dekat lubang plastik, bukan busuk |
+| 4 | Min 20-12 17.30 | **Ketindihan: mata melek, badan nggak bisa gerak** (SUDAH) | `episodes/ketindihan/` | badan + kepercayaan, remaja | Sudah bangun tapi ototnya telat "dinyalain"; paling sering karena kurang tidur |
+| 5 | Sen 21-12 05.30 | **Lalat kamar mandi disiram tiga kali, basah aja nggak** (SUDAH) | `episodes/lalat-kamar-mandi/` | hewan kecil di rumah | Mereka lahir di lendir dalam pipa; sikat lendirnya, bukan temboknya |
+| 6 | Sen 21-12 17.30 | **Tangan kena wajan, dioles odol** (SUDAH) | `episodes/odol-wajan/` | kebiasaan semua orang | Odol cuma dingin di luar dan menahan panas; air mengalir biasa dua puluh menit |
 
 Cadangan yang ditimbang 14-12 (sore): beras dicuci tujuh kali airnya tetap putih (yang putih pati, bukan kotoran; ditunda karena 17-12 dan 18-12 sudah dua video beras; bukti vitamin B1 masih skala skripsi), jari keriput habis main air, suara sendiri aneh di rekaman.
 **Dicoret: telur dicuci sebelum disimpan.** Sumbernya bertentangan: booklet BPOM (dikutip Liputan6) menyarankan dicuci lalu dikeringanginkan, sumber lain melarang, dan studi penyimpanan menunjukkan suhu lebih berpengaruh daripada dicuci atau tidak.

@@ -40,7 +40,7 @@ Beda bentuk dari lalat nasi goreng (tayang 11-12): mungil, abu-abu, berbulu sepe
 Jadwal usulan Senin 21-12-2026, 05.30 WIB.
 
 ## Produksi (15-12-2026)
-- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Senin 21-12-2026, 05.30 WIB; belum diupload.
+- Disetujui pemilik ("Oke, lanjut semua"). Terjadwal di Studio (15-12-2026): Senin 21-12-2026, 05.30 WIB, judul 1.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/lalat-kamar-mandi`.
 - Aset: `web/env_lalatkm.js` (lalat satu fungsi berbulu, kamar mandi dengan potongan tanah, saringan, pipa berlendir, pabrik lalat, gayung, sandal, bebek, panci, selotip gulung, sikat).

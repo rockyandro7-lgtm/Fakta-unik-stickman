@@ -13,7 +13,7 @@ Yang dimaksud di video ini bintik hitam atau abu-abu kering, dan baunya masih no
 
 #faktaunik #mitosrumahan #tempe #dapur #mitosataufakta #shorts
 
-**Jadwal upload (usulan):** Minggu 20-12-2026, 05.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (15-12-2026): Minggu 20-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/i-QBBO45lNs
 
 ## Tag
 tempe bintik hitam, tempe hitam masih bisa dimakan, tempe jamuran, tempe busuk, ciri tempe busuk, tempe bintik hitam aman, kenapa tempe bintik hitam, jamur tempe, menyimpan tempe, tips dapur, fakta unik, mitos rumahan

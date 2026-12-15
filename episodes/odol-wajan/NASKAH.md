@@ -40,7 +40,7 @@ Lukanya digambar ringan (kemerahan, tanpa melepuh, tanpa darah). Jangan menyebut
 Jadwal usulan Senin 21-12-2026, 17.30 WIB.
 
 ## Produksi (15-12-2026)
-- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Senin 21-12-2026, 17.30 WIB; belum diupload.
+- Disetujui pemilik ("Oke, lanjut semua"). Terjadwal di Studio (15-12-2026): Senin 21-12-2026, 17.30 WIB, judul 1.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/odol-wajan`.
 - Aset: `web/env_odol.js` (tangan satu fungsi: merah berdenyut/odol/kecap/mentega/meses/basah, tube odol, botol kecap, keran + bak cuci, penampang kulit + bola panas, panci nasi potong, kotak martabak, lap berwajah).

@@ -13,7 +13,7 @@ Tetap secukupnya, micin juga mengandung garam natrium. Gunung micin di video ini
 
 #faktaunik #mitosrumahan #micin #mitosataufakta #bakso #shorts
 
-**Jadwal upload (usulan):** Sabtu 19-12-2026, 17.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (15-12-2026): Sabtu 19-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/hl_4OGx7QYg
 
 ## Tag
 micin bikin bodoh, kebanyakan micin, generasi micin, micin berbahaya atau tidak, msg bikin bodoh, apakah micin bikin bodoh, mitos micin, bakso micin, glutamat, micin dan otak, fakta unik, mitos rumahan

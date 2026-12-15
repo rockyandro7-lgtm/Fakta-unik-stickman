@@ -39,7 +39,7 @@ Jangan menyebut merek. "Segunung" = dilebih-lebihkan untuk lucu; deskripsi wajib
 Jadwal usulan Sabtu 19-12-2026, 17.30 WIB (pas musim bagi rapor).
 
 ## Produksi (15-12-2026)
-- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Sabtu 19-12-2026, 17.30 WIB; belum diupload.
+- Disetujui pemilik ("Oke, lanjut semua"). Terjadwal di Studio (15-12-2026): Sabtu 19-12-2026, 17.30 WIB, judul 1.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22`, lalu `build.ps1 -Dir episodes/micin-bodoh`.
 - Aset: `web/env_micin.js` (warung bakso malam, mangkok bakso + gunung micin, kertas ulangan, tas + buku berplastik, gerobak bakso, tetes glutamat berwajah, lidah).

@@ -39,7 +39,7 @@ Ditandai sebagai kepercayaan ("Katanya"), tidak mengejek yang percaya; tidak mem
 Jadwal usulan Minggu 20-12-2026, 17.30 WIB.
 
 ## Produksi (15-12-2026)
-- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Minggu 20-12-2026, 17.30 WIB; belum diupload.
+- Disetujui pemilik ("Oke, lanjut semua"). Terjadwal di Studio (15-12-2026): Minggu 20-12-2026, 17.30 WIB, judul 1.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66.4`, lalu `build.ps1 -Dir episodes/ketindihan`.
 - Aset: `web/env_tindih.js` (kamar malam, ruang tamu, ranjang penuh, bayangan yang ternyata jaket di gantungan, rantai di tangan, otak + saklar otot, HP, sapu lidi).

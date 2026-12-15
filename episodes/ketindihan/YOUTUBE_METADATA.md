@@ -13,7 +13,7 @@ Cerita ditindih makhluk halus itu kepercayaan yang turun-temurun. Menggerakkan s
 
 #faktaunik #mitosrumahan #ketindihan #tidur #mitosataufakta #shorts
 
-**Jadwal upload (usulan):** Minggu 20-12-2026, 17.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (15-12-2026): Minggu 20-12-2026, 17.30 WIB, judul 1. Video: https://youtube.com/shorts/qjWCBQHwDpE
 
 ## Tag
 ketindihan, ketindihan saat tidur, ketindihan setan, kenapa ketindihan, cara mengatasi ketindihan, sleep paralysis, erep erep, bangun tidur badan tidak bisa gerak, bayangan hitam saat tidur, mitos ketindihan, fakta unik, mitos rumahan

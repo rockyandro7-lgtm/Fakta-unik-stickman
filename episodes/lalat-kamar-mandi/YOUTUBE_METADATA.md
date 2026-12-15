@@ -13,7 +13,7 @@ Sikat lubang air dan sambungan di bawahnya sampai lendirnya hilang. Jangan menca
 
 #faktaunik #mitosrumahan #kamarmandi #lalat #tipsrumah #shorts
 
-**Jadwal upload (usulan):** Senin 21-12-2026, 05.30 WIB. Belum diupload.
+**Jadwal upload:** SUDAH DIUPLOAD DAN TERJADWAL di Studio (15-12-2026): Senin 21-12-2026, 05.30 WIB, judul 1. Video: https://youtube.com/shorts/KRD6jCvwii4
 
 ## Tag
 lalat kamar mandi, lalat kecil di kamar mandi, lalat limbah, cara menghilangkan lalat kamar mandi, lalat saluran air, serangga kecil di kamar mandi, lalat di tembok kamar mandi, ngengat kamar mandi, membersihkan saluran air, tips rumah, fakta unik, mitos rumahan

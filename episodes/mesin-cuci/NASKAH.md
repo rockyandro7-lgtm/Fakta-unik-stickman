@@ -39,7 +39,7 @@ Urutan aman: Ibu mematikan mesin dulu, baru membuka tutup. Deskripsi wajib: jang
 Jadwal usulan Sabtu 19-12-2026, 05.30 WIB.
 
 ## Produksi (15-12-2026)
-- Disetujui pemilik ("Oke, lanjut semua"). Usulan tayang Sabtu 19-12-2026, 05.30 WIB; belum diupload.
+- Disetujui pemilik ("Oke, lanjut semua"). Terjadwal di Studio (15-12-2026): Sabtu 19-12-2026, 05.30 WIB, judul 1.
 - Suara: ElevenLabs eleven_v4, Jonathan Wiratama, 1 kali generate. Semua kata cocok dengan naskah.
 - `audio/vo.wav` tidak di-commit. Buat ulang: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66`, lalu `build.ps1 -Dir episodes/mesin-cuci`.
 - Aset: `web/env_mesincuci.js` (mesin cuci satu fungsi: getar, jalan, tutup terbuka, isi terlihat; tabung tampak atas; batu bata; selimut basah; ember; ruang cuci).
