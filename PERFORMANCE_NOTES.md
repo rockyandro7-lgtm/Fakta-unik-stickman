@@ -663,3 +663,11 @@ Mi lilin 40.622 (tayang 05.30, ±16,5 jam), Kutu rambut 31.385 (tayang 17.30, ±
 - **Aturan mulai 1-2-2027** (support.google.com/youtube/answer/12843009): pendaftar baru butuh 20 juta qualified Shorts views/90 hari (dari 10 juta); kumpulan iklan Shorts dibayar hanya bila 10 juta/90 hari terjaga; yang sudah di YPP statusnya tidak berubah. Belum jelas apakah anggota jalur 3 juta butuh 10 atau 20 juta untuk membuka iklan sesudah tanggal itu. Terms baru harus diterima paling lambat 31-1-2027.
 - Perlu ±5,7 juta engaged lagi = ±117K engaged (±217K views) per hari sampai 31-1; laju 10-12 s.d. 12-12 ±95K engaged per hari.
 - Perkiraan pendapatan iklan Shorts (RPM Indonesia ±$0,012 per 1.000 engaged, angka pihak ketiga, kurs ±Rp18.400): ±Rp600 ribu/bulan di laju sekarang, kisaran Rp350 ribu-2 juta.
+
+## Snapshot 15-12-2026, 11.11 WIB (screenshot app Studio, pemilik)
+- 28 hari terakhir: **7,8 juta views, 68,3K jam tonton.**
+- **HP dicas semalaman** (tayang 15-12 05.30): **287,1K views dalam 5 jam 41 menit**, APV **95,3% (rekor channel)**, 2,4K like, 23 komentar, ranking 1 dari 10. Start tercepat channel sejauh ini (Cicak: 65,9K dalam 3 jam 20 menit).
+- **Kutu rambut** (tayang 14-12 17.30): **523,4K views dalam 17 jam 41 menit** (31K di jam ke-4,5, jadi meledak sesudah itu), APV 88,8%, 3,3K like, 26 komentar.
+- Dua-duanya cocok dengan resep v8: kebiasaan/pengalaman yang dikenali anak SMP dan ibunya (ngecas HP semalaman, kutuan di sekolah). HP = kelompok "alat listrik rumah" (sebelumnya AC 1,44 jt, Kipas 405K).
+- Pelajaran Kutu rambut: angka jam ke-4 bukan vonis (31K -> 523K). Tetap nilai di 48 jam.
+- Komentar HP: penonton bertanya "kalo iPad gimana?" (topik memancing pertanyaan perangkat sendiri).
