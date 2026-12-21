@@ -3,11 +3,12 @@
 // Koordinat 2D tokoh (satuan s, y ke bawah) dipetakan ke 3D: X = x*s, Y = -y*s, Z = z*s. Tokoh menghadap +Z bila yaw 0.
 // o: { key, x, z, yaw, s, cols, hat 'tuft'|'rani'|'chef', blush, face (objek face/exprTrack), t,
 //      lean, headTilt, headYaw, headPitch, bob, legs {L:[a1,a2],R:[..]} (bidang depan, seperti 2D),
+//      sit: tinggi dudukan (kaki lurus ke depan, pinggul di tinggi itu),
 //      walk {dist, amp, w} (jalan ke depan tokoh, kaki tidak meluncur), arms {L, R}, armLen }
 // spesifikasi lengan: [a1,a2] (sudut 2D bidang depan) | {to:[x,y,z] dunia, pole:[x,y,z] arah siku, max} | {swing, bend}
 // Hasil: { hand: {L:[x,y,z], R:[...]}, head:[x,y,z], B (matriks badan) }
 const SK = 1.5;
-const T3 = { head: '#f6f2ea', hair: '#3a2418', clip: '#ffd23a' };
+const TK3 = { head: '#f6f2ea', hair: '#3a2418', clip: '#ffd23a' };
 const BUDI3 = { key: 'budi', cols: ['#2f9b5a'], hat: 'tuft' };
 const RANI3 = { key: 'rani', cols: ['#f28c38'], hat: 'rani', blush: true };
 const IBU3 = { key: 'ibu', cols: ['#ec5b86'], hat: 'chef', blush: true };
@@ -40,6 +41,7 @@ function stick3d(o) {
     const [a1, a2] = (o.legs || { L: [.1, -.04], R: [.1, -.04] })[k];
     const p = limbPts(side * .055, -.3, side, a1, a2, .155, .155);
     let knee = [p[1][0] * s, -p[1][1] * s, 0], foot = [p[2][0] * s, -p[2][1] * s, 0];
+    if (o.sit != null) { knee = V3.add(hip, [0, -.02 * s, .155 * s]); foot = V3.add(knee, [0, -.07 * s, .135 * s]); }
     if (ww > 0) {
       const amp = wk.amp || .34, q = ph + (side < 0 ? 0 : Math.PI), th = amp * Math.sin(q), sw = Math.max(0, Math.cos(q - .35)), kb = .06 + .78 * sw * sw;
       const kn = V3.add(hip, [0, -l * Math.cos(th), l * Math.sin(th)]), ft = V3.add(kn, [0, -l * Math.cos(th - kb), l * Math.sin(th - kb)]);
@@ -47,7 +49,7 @@ function stick3d(o) {
     }
     leg[k] = { hip, knee, foot };
   }
-  const drop = -Math.min(leg.L.foot[1], leg.R.foot[1]) + .022 * s;
+  const drop = o.sit != null ? o.sit - .3 * s : -Math.min(leg.L.foot[1], leg.R.foot[1]) + .022 * s;
   const B = M4.chain(M4.T(o.x || 0, 0, o.z || 0), M4.RY(o.yaw || 0), M4.RZ(-(o.lean || 0)), M4.T(0, drop - (o.bob || 0) * s, 0));
   const W3 = p => M4.pt(B, p);
   const R3 = v => M4.dir(B, v);
@@ -84,7 +86,7 @@ function stick3d(o) {
   // --- kepala ---
   const hr = .19 * s, HC = [0, .765 * s, 0];
   const HM = M4.chain(B, M4.T(HC), M4.RY(o.headYaw || 0), M4.RX(o.headPitch || 0), M4.RZ(-(o.headTilt || 0)));
-  G3.add({ mesh: G3.mesh.sphere(), M: M4.mul(HM, M4.S(hr * (1 + (o.face && o.face.pop || 0) * .03), hr * (1 - (o.face && o.face.pop || 0) * .04), hr)), col: T3.head, mode: 2, tex: faceTex(o.key || 'x', o.face, o), line, rim: .2 });
+  G3.add({ mesh: G3.mesh.sphere(), M: M4.mul(HM, M4.S(hr * (1 + (o.face && o.face.pop || 0) * .03), hr * (1 - (o.face && o.face.pop || 0) * .04), hr)), col: TK3.head, mode: 2, tex: faceTex(o.key || 'x', o.face, o), line, rim: .2 });
   const hat = o.hat;
   if (hat === 'tuft') {
     // dua lengkung jambul (sama dengan drawTuft), sebagai tabung hitam di atas kepala
@@ -95,9 +97,9 @@ function stick3d(o) {
   } else if (hat === 'rani') {
     // tudung rambut + poni (batas depan tinggi, belakang rendah), kuncir di belakang + jepit kuning
     const capM = G3.mesh.cap('rani', ph => { const b = (1 - Math.cos(ph)) / 2; return 1.02 + .95 * Math.pow(b, 1.25) + .08 * Math.sin(ph * 5) * Math.max(0, Math.cos(ph)); });
-    G3.add({ mesh: capM, M: M4.mul(HM, M4.S(hr * 1.055)), col: T3.hair, line, rim: .15 });
-    G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(HM, M4.T(0, -.2 * hr, -1.28 * hr), M4.RX(.45), M4.S(.3 * hr, .62 * hr, .3 * hr)), col: T3.hair, line, rim: .15 });
-    G3.add({ mesh: G3.mesh.rbox(.36 * hr, .16 * hr, .2 * hr, .05 * hr), M: M4.chain(HM, M4.T(0, .3 * hr, -1.02 * hr), M4.RX(.5)), col: T3.clip, line: line * .8 });
+    G3.add({ mesh: capM, M: M4.mul(HM, M4.S(hr * 1.055)), col: TK3.hair, line, rim: .15 });
+    G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(HM, M4.T(0, -.2 * hr, -1.28 * hr), M4.RX(.45), M4.S(.3 * hr, .62 * hr, .3 * hr)), col: TK3.hair, line, rim: .15 });
+    G3.add({ mesh: G3.mesh.rbox(.36 * hr, .16 * hr, .2 * hr, .05 * hr), M: M4.chain(HM, M4.T(0, .3 * hr, -1.02 * hr), M4.RX(.5)), col: TK3.clip, line: line * .8 });
   } else if (hat === 'chef') {
     G3.add({ mesh: G3.mesh.lathe('chef', [[0, 0], [.75, 0], [.78, .4], [1.05, .55], [1.1, .8], [.8, 1.02], [0, 1.08]]), M: M4.chain(HM, M4.T(0, .62 * hr, 0), M4.S(hr * .78)), col: '#ffffff', line });
   }

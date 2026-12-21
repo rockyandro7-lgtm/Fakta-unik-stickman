@@ -2,6 +2,7 @@
 // Gaya: toon dua nada (sisi gelap diberi warna, bukan hitam), garis hitam tebal (inverted hull, tebal tetap di layar),
 // bayangan matahari (shadow map + PCF lembut). Warna dipakai apa adanya (sRGB) supaya sama dengan palet 2D.
 // Per frame: G3.begin(cam) -> G3.add({...}) berkali-kali -> G3.render() -> ctx.drawImage(G3.canvas, 0, 0).
+// Mesh: sphere, cap, rbox, lathe, tube, plane, path, slab (lempeng sudut bulat).
 // Item: { mesh, M, col:'#hex', tex, mode: 0 polos | 1 tekstur uv | 2 wajah (proyeksi depan bola) | 3 stiker (alpha),
 //         line: tebal garis (0 = tanpa), cast, recv, alpha, rim, flat (1 = tanpa bayangan diri), uvt:[sx,sy,ox,oy] }
 
@@ -180,6 +181,23 @@ precision highp float; void main(){}`;
       return mesh(P, N, U, I);
     });
   }
+  // lempeng sudut bulat (HP, papan, kartu): persegi panjang sudut bulat r di bidang XY, tebal d sepanjang Z, sisi tegak
+  function slab(w, h, d, r, n = 8) {
+    return cached(`sl:${w},${h},${d},${r}`, () => {
+      const O = [], cs = [[w / 2 - r, h / 2 - r, 0], [-(w / 2 - r), h / 2 - r, Math.PI / 2], [-(w / 2 - r), -(h / 2 - r), Math.PI], [w / 2 - r, -(h / 2 - r), 1.5 * Math.PI]];
+      for (const [cx, cy, a0] of cs) for (let i = 0; i <= n; i++) { const a = a0 + i / n * Math.PI / 2; O.push([cx + r * Math.cos(a), cy + r * Math.sin(a), Math.cos(a), Math.sin(a)]); }
+      const P = [], N = [], U = [], I = [], On = [], K = O.length, on = (nx, ny, s) => { const l = Math.hypot(nx, ny, .6); On.push(nx / l, ny / l, s * .6 / l); };
+      for (const s of [1, -1]) {
+        const b = P.length / 3; P.push(0, 0, s * d / 2); N.push(0, 0, s); U.push(.5, .5); On.push(0, 0, s);
+        for (const [x, y, nx, ny] of O) { P.push(x, y, s * d / 2); N.push(0, 0, s); U.push(x / w + .5, y / h + .5); on(nx, ny, s); }
+        for (let i = 0; i < K; i++) I.push(b, b + 1 + i, b + 1 + (i + 1) % K);
+      }
+      const sb = P.length / 3;
+      for (const s of [1, -1]) for (const [x, y, nx, ny] of O) { P.push(x, y, s * d / 2); N.push(nx, ny, 0); U.push(x / w + .5, y / h + .5); on(nx, ny, s); }
+      for (let i = 0; i < K; i++) { const a = sb + i, b = sb + (i + 1) % K, c = sb + K + i, e = sb + K + (i + 1) % K; I.push(a, b, c, b, e, c); }
+      return mesh(P, N, U, I, On);
+    });
+  }
   const plane = () => cached('plane', () => mesh([-.5, -.5, 0, .5, -.5, 0, -.5, .5, 0, .5, .5, 0], [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1], [0, 0, 1, 0, 0, 1, 1, 1], [0, 1, 2, 1, 3, 2]));
 
   // ---------- tekstur dari kanvas 2D ----------
@@ -261,5 +279,5 @@ precision highp float; void main(){}`;
     }
     gl.bindVertexArray(null);
   }
-  return { canvas, gl, info, begin, add, render, project, tex, hex, S, mesh: { sphere, cap, rbox, lathe, tube, plane, path } };
+  return { canvas, gl, info, begin, add, render, project, tex, hex, S, mesh: { sphere, cap, rbox, lathe, tube, plane, path, slab } };
 })();
