@@ -142,6 +142,16 @@ Cadangan yang ditimbang 14-12 (sore): beras dicuci tujuh kali airnya tetap putih
 |---|---|---|---|---|---|
 | 1 | usulan Sel 22-12 05.30 (tunda sampai suara dibuat ulang di paket berbayar) | **Tiap 5 menit nutup semua aplikasi biar baterai HP awet** (SUDAH) | `episodes/tutup-aplikasi/` | kebiasaan semua orang + uji banding | Aplikasi di daftar lagi tidur, hampir nggak makan baterai; ditutup = dibuka dari nol, lebih berat; yang rakus layar terang |
 
+## Usulan 21-12-2026 untuk episode 3D (saringan resep v8; fakta belum dicek, wajib dicek saat produksi)
+Dasar: HP dicas (287K dalam 5,7 jam) dan Kutu rambut (523K dalam 18 jam) = pengalaman yang dikenali anak SMP dan ibunya. Tutup aplikasi 3D (HP) tayang 22-12 05.30, jadi episode 3D berikutnya sebaiknya kelompok lain. Utamakan set 3D yang sudah ada (kamar Budi/Rani, HP 3D, dapur).
+| # | Topik | Q1-Q5 | Kalimat 0 (draf) | Inti jawaban (perlu cek) | Aset 3D |
+|---|---|---|---|---|---|
+| 1 | Nyamuk ngiung di kuping pas mau tidur | ya/ya/ya/ya (tidur terganggu, kipas)/ya | "Nyamuk ini ngiung tepat di kuping Budi, jam satu malam." | Nyamuk ngikutin napas (karbon dioksida) dan hangat muka, jadi muter di kepala; ngiungnya suara sayap yang pelan, baru kedengaran kalau sudah sedekat kuping; kipas angin ke muka bikin nyamuk (penerbang lemah) nggak bisa mendekat | kamar 3D malam, selimut (ada); baru: pose rebahan, kipas angin, nyamuk |
+| 2 | Suara sendiri aneh di voice note | ya/ya/ya/tidak/ya | "Budi dengerin voice note-nya sendiri, terus langsung nutup kuping." | Waktu ngomong kita dengar suara sendiri lewat tulang kepala (lebih berat); rekaman = suara yang orang lain dengar | kamar + HP 3D (ada semua); 2D: gelombang suara, penampang kepala |
+| 3 | Kaleng soda diketuk-ketuk biar nggak muncrat | ya/ya/ya/sedang (baju basah)/ya | "Budi ngetuk tutup kaleng soda tiga kali, terus buka. CROOT." | Ketukan tidak terbukti (studi 2022, kaleng bir); yang ngaruh nunggu gelembung naik sendiri | dapur 3D (ada); baru: kaleng, semburan (2D) |
+| 4 | Baterai HP dihabisin sampai 0% dulu baru dicas | ya/ya/ya/ya/sedang | "HP Budi tinggal 1%, tapi dia belum mau ngecas." | Aturan baterai lama (nikel); baterai litium paling capek justru kalau dikuras habis | kamar + HP 3D (ada semua). Risiko: topik baterai ketiga dalam seminggu, beri jarak dari Tutup aplikasi |
+Cadangan: kecoak mati selalu telentang (bagus untuk fisika 3D, tapi Q2 lemah dan Kecoak terbang hanya 29K).
+
 ## Seri sejarah perang Indonesia (13-11-2026, sudut pandang: taktik)
 Semua [Perlu cek]. Hindari topik sensitif (1965, Timor Timur, konflik Aceh/GAM modern).
 - **Palagan Ambarawa (1945), taktik supit urang Soedirman** (SUDAH DIRENDER 16-11-2026: `episodes/ambarawa/`, 60,6 dtk, jadwal upload 16-11 18.30-19.30 WIB; rencana 15-12 dibatalkan pemilik)
