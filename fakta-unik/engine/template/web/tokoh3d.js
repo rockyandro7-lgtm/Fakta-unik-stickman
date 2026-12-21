@@ -114,8 +114,16 @@ function blob3(x, z, r, a = .3) {
 }
 
 // ---------- pembantu shot 3D ----------
-// mulut bicara selama kata-kata dalam kutipan (a..b); hasil 0..1 untuk face.talk
-function talkAt(t, a, b) { const w = WORDS.find(w => w.s >= a - .01 && w.s < b && t >= w.s && t < w.e - .04); if (!w) return 0; const p = (t - w.s) / Math.max(.12, w.e - w.s); return clamp(.25 + .75 * Math.abs(Math.sin(p * Math.PI * Math.max(1, Math.round((w.e - w.s) / .14))))); }
+// mulut bicara selama kata-kata dalam kutipan (a..b); hasil 0..1 untuk face.talk.
+// Bila web/vo_env.js dimuat (VO_ENV, dibuat tools/sync/mulut.py dari audio/vo.wav), bukaan mulut mengikuti keras-pelan suara asli
+// per suku kata; tanpa itu mulut membuka-menutup dengan irama tetap per kata.
+function talkAt(t, a, b) {
+  if (typeof VO_ENV !== 'undefined') {
+    const w = WORDS.find(w => w.s >= a - .01 && w.s < b && t >= w.s - .05 && t < w.e + .06); if (!w) return 0;
+    const v = VO_ENV.v, x = t * VO_ENV.fps, i = Math.floor(x), q = (v[i] || 0) + ((v[i + 1] || 0) - (v[i] || 0)) * (x - i);
+    return clamp(.1 + q / 100 * .95);
+  }
+  const w = WORDS.find(w => w.s >= a - .01 && w.s < b && t >= w.s && t < w.e - .04); if (!w) return 0; const p = (t - w.s) / Math.max(.12, w.e - w.s); return clamp(.25 + .75 * Math.abs(Math.sin(p * Math.PI * Math.max(1, Math.round((w.e - w.s) / .14))))); }
 // fase langkah dari jarak tempuh (kaki tidak meluncur)
 const walkPh = (dist, amp = .34, s = SK) => dist / (4 * .31 * Math.sin(amp) * s) * TAU;
 const ease3 = x => x * x * (3 - 2 * x);

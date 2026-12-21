@@ -8,6 +8,7 @@ $engine = Split-Path (Split-Path $tools)
 Set-Location $Dir; $name = Split-Path $Dir -Leaf
 Write-Host '== aligning words (Scribe)'; python (Join-Path $engine 'tools\align_scribe.py') scribe_words.json; if ($LASTEXITCODE) { throw 'align gagal' }
 Write-Host '== music + sfx mix'; python audio.py; if ($LASTEXITCODE) { throw 'audio.py gagal' }
+if ((Get-Content web/index.html -Raw) -match 'vo_env\.js') { Write-Host '== gerak mulut'; python (Join-Path (Split-Path $engine) 'tools\sync\mulut.py'); if ($LASTEXITCODE) { throw 'mulut.py gagal' } }
 if (-not $AudioOnly -or -not (Test-Path silent.mp4)) {
   $n = [int](node (Join-Path $tools 'render_win.js') count | Select-Object -Last 1)
   Write-Host "== rendering $n shots with $Workers workers"
