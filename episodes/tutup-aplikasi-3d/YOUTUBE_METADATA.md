@@ -1,7 +1,7 @@
 # Metadata YouTube Shorts: Tutup semua aplikasi biar baterai HP awet? VERSI 3D (dirender 21-12-2026, 64,0 dtk)
 
 > **Catatan lisensi (21-12-2026):** suara episode ini dibuat dengan paket GRATIS ElevenLabs (tanpa lisensi komersial, wajib atribusi).
-> Jangan diupload ke channel yang sedang mengajukan YPP sebelum suaranya dibuat ulang di paket berbayar. Lihat `NASKAH.md` bagian Produksi.
+> Pemilik memutuskan 21-12-2026: "tidak apa-apa kita pakai suara free ElevenLabs-nya". Karena itu baris atribusi wajib ada di deskripsi (sudah dimasukkan di bawah).
 
 > **Versi 3D (21-12-2026):** isi, suara, dan judul sama dengan `episodes/tutup-aplikasi` (versi 2D). Upload **salah satu saja**, jangan dua-duanya (video kembar).
 
@@ -15,9 +15,11 @@ Tiap 5 menit, Budi nutup semua aplikasi di HP-nya biar baterainya awet. HP Rani?
 Ternyata aplikasi yang numpuk di belakang itu lagi tidur, hampir nggak makan baterai. Kalau ditutup, nanti dibukanya dari nol, kerjanya malah lebih berat. Yang paling rakus di HP Budi justru layarnya, terangnya mentok dari pagi.
 Aplikasi yang macet, atau yang memang lagi jalan di belakang (navigasi, musik, berbagi lokasi), boleh ditutup. Sisanya biarin aja, redupin layarnya.
 
+Suara narator: ElevenLabs (elevenlabs.io)
+
 #faktaunik #mitosrumahan #handphone #baterai #mitosataufakta #shorts
 
-**Jadwal upload:** slot kosong berikutnya Selasa 22-12-2026, 05.30 WIB (atau 17.30 WIB), judul 1. **Tunda sampai suara dibuat ulang di paket berbayar** (lihat catatan lisensi).
+**Jadwal upload:** Selasa 22-12-2026, 05.30 WIB (slot kosong berikutnya), judul 1. Upload versi 3D ini saja, bukan versi 2D.
 
 ## Tag
 tutup aplikasi hp, menutup aplikasi latar belakang, aplikasi background, baterai hp cepat habis, baterai hp boros, cara hemat baterai hp, kecerahan layar hp, mitos baterai hp, tips hp, fakta unik, mitos rumahan
@@ -29,9 +31,9 @@ tutup aplikasi hp, menutup aplikasi latar belakang, aplikasi background, baterai
 ## Thumbnail
 - `thumbnail_shorts_1080x1920.jpg`: "TUTUP SEMUA APLIKASI" + "BIAR AWET?", Budi ngeden menyapu kartu aplikasi di HP yang silau, baterai 9% kaget di pojok.
 - `thumbnail_1280x720.jpg`: versi landscape dengan judul.
-- Dibuat dari aset video yang sama: `node thumb.js`.
+- Dibuat dari adegan 3D video (Budi di kamar, HP silau, baterai 9%): `node thumb.js` (pakai GPU otomatis; di Windows set `NODE_PATH` ke `fakta-unik/engine/tools/win/node_modules`).
 
 ## Data pendukung
-- Durasi 64,0 dtk, 1080x1920, 30 fps, 18 shot. Render: `tutup-aplikasi.mp4` (**upload yang ini**) + `tutup-aplikasi_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
+- Durasi 64,0 dtk, 1080x1920, 30 fps, 18 shot. Render: `tutup-aplikasi-3d.mp4` (**upload yang ini**) + `tutup-aplikasi-3d_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
 - Suara: ElevenLabs "Jonathan Wiratama", eleven_v4, paket gratis (966 kredit), timing kata dari alignment hasil generate.
 - Tanpa CTA, tanpa taruhan. Sumber fakta: `SUMBER.md`. Jangan bilang "nutup aplikasi bikin boros banget": tambahan bebannya biasanya kecil; yang jelas rakus itu layar terang. Suara: `hape`, caption `HP`.
