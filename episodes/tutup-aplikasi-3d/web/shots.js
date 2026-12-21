@@ -23,7 +23,7 @@ function kamarA(ctx, t, cam, o = {}) {
 const H0 = { li: wt(0, '5'), nu: wt(0, 'nutup'), se: wt(0, 'semua'), ap: wt(0, 'aplikasi'), hp: wt(0, 'hpnya'), bi: wt(0, 'biar'), ba: wt(0, 'baterainya'), aw: wt(0, 'awet') };
 const SW0 = [-.15, .62, H0.nu, H0.se, H0.ap + .12, H0.hp + .2, H0.bi + .05];
 // ----- 3D: Budi duduk di ranjang, HP besar di depannya menghadap kamera -----
-const HP3H = .62;                                            // tinggi HP 3D (dibesarkan seperti versi 2D)
+const HP3H = .54;                                            // tinggi HP 3D (tetap lebih besar dari HP asli supaya layar terbaca)
 const BUDI_K = [KM3.sitX, KM3.sitZ];                          // tempat duduk di ranjang
 // kamera [eye xyz, at xyz, fov]; sudut dasar adegan kamar (dekat = didorong ke HP)
 const camK = (q, dx = 0) => [lerp(.7, .5, q) + dx, lerp(1.42, 1.3, q), lerp(3.9, 3.0, q), lerp(-.02, .06, q) + dx * .5, lerp(1.0, .98, q), -.5, 40];
@@ -34,20 +34,40 @@ const RANI_K = [-.5, -.72];                 // Rani duduk di ranjang (kamarnya)
 const locW = (x, z, yaw, lx, ly, lz) => [x + lx * Math.cos(yaw) + lz * Math.sin(yaw), ly, z - lx * Math.sin(yaw) + lz * Math.cos(yaw)];
 const bicara = (f, t, a, b) => Object.assign({}, f, { talk: talkAt(t, a, b) });
 const hpScr = (h, lx, ly, lz = 20) => { const a = G3.project(h.pt(lx, ly, lz)), b = G3.project(h.pt(lx + 100, ly, lz)); return [a[0], a[1], Math.hypot(b[0] - a[0], b[1] - a[1]) / 100]; };
-const hpPos = (x, z, off = [.66, 1.0, .6]) => [x + off[0], off[1], z + off[2]];
-// kamera dekat ke layar HP di titik P (jarak d), arah pandang = arah HP menghadap
-const camHP = (P, d, fov = 40) => { const n = V3.norm(V3.sub(AIMK, P)), e = V3.add(P, V3.mul(n, d)); return [e[0], e[1], e[2], P[0], P[1], P[2], fov]; };
+// ----- HP dipegang alami (revisi 21-12, masukan pemilik): HP di depan dada, condong ke mata tokoh dan sedikit "dicurangi" ke kamera
+// supaya layar tetap terbaca. Tangan jauh (R) menyangga HP dari belakang sisi kiri; tangan dekat (L) memegang sisi kanan,
+// atau (o.swipe) menyapu layar dengan telunjuk: nempel saat menyapu ke atas, terangkat saat kembali ke bawah.
+function poseHP(o = {}) {
+  const X = o.x == null ? KM3.sitX : o.x, Z = o.z == null ? KM3.sitZ : o.z, yaw = o.yaw == null ? .55 : o.yaw, t = o.t || 0, off = o.off || [.46, .93, .2];
+  const P = [X + off[0] + Math.sin(t * 1.3) * .003, off[1] + Math.sin(t * 1.7) * .004, Z + off[2]];
+  const hy = yaw + (o.headYaw == null ? .05 : o.headYaw), eye = [X + Math.sin(hy) * .25, 1.22, Z + Math.cos(hy) * .25];
+  const dC = V3.norm(V3.sub(AIMK, P)), dE = V3.norm(V3.sub(eye, P)), n = V3.norm(V3.lerp(dE, dC, o.cheat == null ? .78 : o.cheat));
+  return { P, n, nc: V3.norm(V3.lerp(n, dC, .6)), M: hpHadap(P, V3.add(P, n), { pk: 1, roll: o.roll || 0 }), X, Z, yaw };
+}
+// kamera dekat ke layar HP (arah = arah layar menghadap), Q dari poseHP
+const camHP = (Q, d, fov = 40) => { const e = V3.add(Q.P, V3.mul(Q.nc, d)); return [e[0], e[1], e[2], Q.P[0], Q.P[1], Q.P[2], fov]; };
 // kamera dua tokoh (Rani duduk kiri, satu tokoh berdiri kanan)
 const camW = q => [lerp(.3, .24, q), lerp(1.45, 1.36, q), lerp(4.5, 3.8, q), lerp(.04, .08, q), lerp(1.0, .98, q), -.5, 40];
-// tokoh duduk di ranjang memegang HP. o: { P, x, z, key, t, face, hp, tip, yaw, headYaw, lean, off }
+// gerak telunjuk menyapu kartu ke atas, sinkron dengan swPh(lt, times, d): nempel dan ikut kartu naik (60% pertama),
+// lalu terangkat dan turun lagi sebelum sapuan berikutnya
+function usapT(lt, times, d = .3, x0 = 30, y0 = 165, y1 = -175) {
+  let i = -1; for (let j = 0; j < times.length; j++) if (lt >= times[j]) i = j;
+  if (i < 0) return { x: x0, y: y0, lift: .1 };
+  const s0 = times[i], c = s0 + d * .6, nx = i + 1 < times.length ? times[i + 1] : s0 + 1.5;
+  if (lt < c) { const q = easeInOut(inv(s0, s0 + d, lt)), y = Math.max(y1, y0 - easeIn(q) * 760); return { x: lerp(x0, x0 - 25, inv(y0, y1, y)), y, lift: 0 }; }
+  const r = easeInOut(inv(c, Math.max(c + .1, nx - .02), lt));
+  return { x: lerp(x0 - 25, x0, r), y: lerp(y1, y0, r), lift: Math.sin(r * Math.PI) * .75 + .1 * r };
+}
+const FINGER = { dx: -62, dy: 100, dz: 58 };           // posisi pangkal tangan relatif ujung telunjuk (lokal HP)
 function dudukHP(o) {
-  const X = o.x == null ? KM3.sitX : o.x, Z = o.z == null ? KM3.sitZ : o.z, P = hpPos(X, Z, o.off);
-  const h = hp3d(hpHadap(P, AIMK, { yaw: -.22, pk: .6 }), Object.assign({ h: HP3H, key: o.key || 'budi', col: APP.caseB, t: o.t }, o.hp));
-  const g = pegangHP(h);
-  const B = stick3d(Object.assign({}, o.P || BUDI3, { x: X, z: Z, sit: KM3.seat, yaw: o.yaw == null ? .5 : o.yaw, headYaw: o.headYaw == null ? -.05 : o.headYaw, headPitch: .06, lean: o.lean || 0, t: o.t, face: o.face,
-    arms: { L: { to: g.L, poleL: [-.2, -1, -.6], max: 1.9 }, R: { to: g.R, poleL: [.3, -1, -.4], max: 1.9 } } }));
-  if (o.tip) jempol3(h, g.R, o.tip[0], o.tip[1]);
-  return { h, B };
+  const Q = o.pose || poseHP(o);
+  const h = hp3d(Q.M, Object.assign({ h: HP3H, key: o.key || 'budi', col: APP.caseB, t: o.t }, o.hp));
+  const zb = -HP_D * .5 - 20, s = o.swipe, lz = s ? HP_D / 2 + 5 + (s.lift || 0) * 75 : 0;
+  const rest = s ? clamp(s.rest || 0) : 1, hold = h.pt(-40, 270, -50), tip = s && rest < .55 ? h.pt(s.x, s.y, lz) : null, hd = s ? V3.lerp(h.pt(s.x + FINGER.dx, s.y + FINGER.dy, lz + FINGER.dz), hold, easeInOut(rest)) : hold;
+  const B = stick3d(Object.assign({}, o.P || BUDI3, { x: Q.X, z: Q.Z, sit: KM3.seat, yaw: Q.yaw, headYaw: o.headYaw == null ? .05 : o.headYaw, armLen: o.armLen || 1.6, headPitch: o.headPitch == null ? .1 : o.headPitch, lean: o.lean || 0, t: o.t, face: o.face,
+    arms: { R: { to: h.pt(-172, 150, -50), poleL: [.5, -1, -.3], max: 1.35 }, L: { to: hd, poleL: [.7, -1, .1], max: 1.35 } } }));
+  if (tip) { const tp = rest > 0 ? V3.lerp(tip, B.hand.L, rest / .55) : tip; G3.add({ mesh: G3.mesh.tube(), M: M4.seg(B.hand.L, tp, .018), col: INK, recv: false }); G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(M4.T(tp), M4.S(.02)), col: INK, recv: false }); }
+  return { h, B, Q };
 }
 const budiHP = o => dudukHP(o);
 // jari menunjuk / jempol: tabung pendek dari tangan ke arah d
@@ -58,16 +78,17 @@ function hookScene(ctx, lt, t) {
   const te = lt + 50;
   const ph = swPh(lt, SW0), f = ph % 1, up = easeOut(inv(0, .55, f)) * (1 - easeInOut(inv(.6, 1, f)));
   const cer = lt < -1.75 ? .15 : lerp(.15, 1, easeInOut(inv(-1.75, -1.1, lt))), terang = inv(.5, 1, cer), home = lt < -.8, op = easeOut(inv(-.8, -.45, lt));
-  let tl = [lerp(80, 30, up), lerp(170, -20, up)];
-  if (lt < -1.05) tl = lt < -1.75 ? [70 + Math.sin(te * 11) * 16, 170 - Math.abs(Math.sin(te * 7)) * 20] : [lerp(-80, 90, easeInOut(inv(-1.75, -1.1, lt))), 150];
-  else if (lt < -.5) { const q = easeInOut(inv(-1.05, -.55, lt)); tl = [lerp(90, 80, q), lerp(150, 170, q)]; }
+  // telunjuk: geser kecerahan (lt -1.75..-1.1), lalu sapuan ke atas tiap SW0
+  let tl = usapT(lt, SW0);
+  if (lt < -1.05) tl = lt < -1.75 ? { x: -77 + Math.sin(te * 2.3) * 8, y: 152, lift: .5 + .25 * Math.sin(te * 3.1) } : { x: -110 + 220 * cer, y: 150, lift: .5 * (1 - easeOut(inv(-1.75, -1.6, lt))) };
+  else if (lt < SW0[0]) { const q = easeInOut(inv(-1.05, -.55, lt)); tl = { x: lerp(110, 30, q), y: lerp(150, 165, q), lift: Math.sin(q * Math.PI) * .9 + q * .1 }; }
   const fB = EM(lt, [[-9, 'datar', { look: [.9, .2] }], [-1.75, 'licik', { look: [.9, .1] }], [-.7, 'ngeden', { eyes: 'squint', look: [.9, 0] }], [H0.bi - .1, 'sombong', { look: [.9, 0] }], [H0.aw, 'bangga']], 1);
   const cam = kamK(lt, [[-2.8, camK(0)], [-1.2, camK(.3), ease], [0, camK(.45), ease], [H0.nu, camK(.6), ease], [H0.bi, camK(.4), ease], [ls(1), camK(.58), ease]]);
   const hs = shake(te * .3, .004, 1, 3); cam.eye = V3.add(cam.eye, [hs[0], hs[1], 0]);
   let S;
   draw3d(ctx, cam, () => {
     kamar3d(te, { who: 'B' });
-    S = budiHP({ t: te, face: fB, tip: tl, hp: { terang, glowR: 640, pct: 88, jam: '10.05', redup: home ? 1 - terang : 0,
+    S = budiHP({ t: te, face: fB, swipe: tl, hp: { terang, glowR: 640, pct: 88, jam: '10.05', redup: home ? 1 - terang : 0,
       isi: cc => { if (home) isiHome(cc, { cerah: lt > -1.85 ? cer : null }); else { cc.save(); cc.translate(0, (1 - op) * 600); isiSwitcher(cc, ph, { n: 7 }); cc.restore(); } } } });
   });
   if (!home && f > .08 && f < .8) { const p = G3.project(S.h.pt(-20, -250 - easeIn(f) * 300)); sfxS(ctx, 'WUSH', p[0] + 60, p[1], 84, Math.sin(f * Math.PI), '#fff', -.12); }
@@ -79,10 +100,10 @@ SH(0, ls(1), { tr: 'whip' }, (ctx, lt, t) => hookScene(ctx, lt, t));
 // ===== 1 HP Rani? Ada 40 aplikasi kebuka dari kemarin, nggak pernah ditutup. =====
 const T1 = { ad: wt(1, 'ada'), em: wt(1, '40'), ke: wt(1, 'kebuka'), km: wt(1, 'kemarin'), ng: wt(1, 'nggak'), di: wt(1, 'ditutup') };
 SH(ls(1), ls(2), { tr: 'whip' }, (ctx, lt, t) => {
-  const P = hpPos(RANI_K[0], RANI_K[1]), m = inv(T1.ad - .3, T1.km, t);
-  const cam = kamK(t, [[ls(1), camHP(P, 1.75)], [T1.em, camHP(P, 1.6), ease], [T1.km, camK(.5, -.1), ease], [ls(2), camK(.56, -.1), ease]]);
+  const Q = poseHP({ x: RANI_K[0], z: RANI_K[1], t }), m = inv(T1.ad - .3, T1.km, t);
+  const cam = kamK(t, [[ls(1), camHP(Q, 1.4)], [T1.em, camHP(Q, 1.28), ease], [T1.km, camK(.5, -.1), ease], [ls(2), camK(.56, -.1), ease]]);
   const f = EM(t, [[ls(1), 'netral', { look: [.9, .1] }], [T1.km, 'lega'], [T1.di, 'datar', { look: [.9, .1] }]], 2); let S;
-  draw3d(ctx, cam, () => { kamar3d(t, { who: 'R', sit: RANI_K }); S = dudukHP({ P: RANI3, x: RANI_K[0], z: RANI_K[1], key: 'rani', t, face: f, hp: { col: APP.caseR, pct: 100, jam: '07.00', isi: cc => isiTumpuk(cc, m) } }); });
+  draw3d(ctx, cam, () => { kamar3d(t, { who: 'R', sit: RANI_K }); S = dudukHP({ P: RANI3, pose: Q, key: 'rani', t, face: f, hp: { col: APP.caseR, pct: 100, jam: '07.00', isi: cc => isiTumpuk(cc, m) } }); });
   const bk = backOut(inv(T1.em - .05, T1.em + .25, t)); if (bk > 0) { const [bx, by, k] = hpScr(S.h, 150, -300); scr(ctx, c => { circle(c, bx, by, 46 * bk * k); fillStroke(c, '#ff4a3a', 7); text(c, '40', bx, by + 2, 44 * bk * k, '#fff', INK, 0); }); }
   tag(ctx, '40 APLIKASI', win(t, T1.em - .05, T1.ng), '#ffb45e', 540, 300, 112);
   tag(ctx, 'NGGAK PERNAH DITUTUP', win(t, T1.ng - .05, ls(2) + .2), '#fff', 540, 300, 80, .04);
@@ -96,7 +117,7 @@ const BB3 = [.64, -.12], BYAW = -.72;      // Budi berdiri di kamar Rani
 function budiBerdiri(t, o) {
   const x = o.x == null ? BB3[0] : o.x, z = BB3[1], yaw = o.yaw == null ? BYAW : o.yaw;
   const Pb = locW(x, z, yaw, .3, .78, .28), bp = hp3d(hpHadap(Pb, AIMK, { pk: .5, yaw: -.3 }), { h: .3, key: 'budi2', col: APP.caseB, t, terang: o.terang == null ? 1 : o.terang, glowR: 480, isi: o.isi || (cc => isiSwitcher(cc, 7, { n: 7 })) });
-  const ptT = o.target ? V3.lerp(locW(x, z, yaw, -.15, 1.0, .3), o.target, .42) : null, rest = [.3, -.12];
+  const ptT = o.target ? V3.lerp(locW(x, z, yaw, -.15, 1.0, .3), o.target, o.ptK || .42) : null, rest = [.3, -.12];
   const B = stick3d(Object.assign({}, BUDI3, { x, z, yaw, t, face: o.face, headYaw: o.headYaw || 0, walk: o.walk,
     arms: { R: { to: bp.pt(0, 255, -10), poleL: [.4, -1, -.3], max: 1.9 }, L: ptT && o.pt > 0 ? { mix: [rest, { to: ptT, poleL: [-.3, -1, -.2], max: 1.8 }, o.pt] } : (o.armL || rest) } }));
   if (ptT && o.pt > .6) jari3(B.hand.L, V3.sub(o.target, B.hand.L));
@@ -107,8 +128,8 @@ SH(ls(2), ls(3), { tr: 'whip' }, (ctx, lt, t) => {
   const pt = easeOut(inv(T2.ng, T2.tu, t)), jb = t > T2.hp ? Math.abs(Math.sin((t - T2.hp) * 8)) * .04 : 0;
   const fR = EM(t, [[ls(2), 'netral', { look: [.8, .1] }], [T2.ma, 'datar', { look: [.8, 0] }]], 3), fB = bicara(EM(t, [[ls(2), 'sombong', { look: [-.5, .1] }], [T2.du, 'bangga']], 4), t, T2.tu, ls(3) + .1);
   let R, B;
-  draw3d(ctx, cam, () => { kamar3d(t, { who: 'R', sit: RANI_K }); R = dudukHP({ P: RANI3, x: RANI_K[0], z: RANI_K[1], key: 'rani', t, face: fR, off: [.58, .95, .52], hp: { h: .5, col: APP.caseR, pct: 100, isi: cc => isiTumpuk(cc, 1) } });
-    B = budiBerdiri(t, { face: fB, pt, target: V3.add(R.B.head, [0, jb, 0]) }); });
+  draw3d(ctx, cam, () => { kamar3d(t, { who: 'R', sit: RANI_K }); R = dudukHP({ P: RANI3, x: RANI_K[0], z: RANI_K[1], key: 'rani', t, face: fR, hp: { col: APP.caseR, pct: 100, isi: cc => isiTumpuk(cc, 1) } });
+    B = budiBerdiri(t, { face: fB, pt, target: V3.add(R.h.pt(0, -60), [0, jb, 0]), ptK: .3 }); });
   pikir(ctx, B.head, win(t, T2.hp - .1, ls(3) + .2, .2), gg => { gg.fillStyle = '#e6e9f2'; gg.fillRect(400, 540, 400, 400); drawHPL(gg, 600, 750, .3, { col: APP.caseR, mati: true, rot: .2 }); }, -150, -320);
   sfxS(ctx, 'MATI!', 720, 470, 140, win(t, T2.ma - .03, ls(3) + .2), '#ff5a3c', .07);
 });
@@ -152,7 +173,7 @@ SH(ls(5), T5.sa - .05, { tr: 'whip' }, (ctx, lt, t) => {
   const cam = kamK(t, [[ls(5), camK(.5)], [T5.se, camK(.75), ease], [T5.sa, camK(.9), ease]]); const hs = shake(t * 2, .012, 1, 3); cam.eye = V3.add(cam.eye, [hs[0], hs[1], 0]);
   const ph = swPh(t, SW5, .22), f = ph % 1, up = easeOut(inv(0, .55, f)) * (1 - easeInOut(inv(.6, 1, f)));
   const fB = EM(t, [[ls(5), 'ngeden', { eyes: 'squint', look: [.9, 0] }], [T5.se, 'ngeden', { look: [.9, 0], sweat: 1 }]], 9);
-  draw3d(ctx, cam, () => { kamar3d(t, { who: 'B' }); budiHP({ t, face: fB, tip: [lerp(80, 30, up), lerp(170, -20, up)], hp: { terang: 1, glowR: 640, pct: 48, jam: '13.10', isi: cc => isiSwitcher(cc, ph % 5, { n: 6, i0: Math.floor(ph / 5) * 2 }) } }); });
+  draw3d(ctx, cam, () => { kamar3d(t, { who: 'B' }); budiHP({ t, face: fB, swipe: usapT(t, SW5, .22), hp: { terang: 1, glowR: 640, pct: 48, jam: '13.10', isi: cc => isiSwitcher(cc, ph % 5, { n: 6, i0: Math.floor(ph / 5) * 2 }) } }); });
   const kj = win(t, T5.ti - .1, T5.sa + .2); if (kj > 0) scr(ctx, c => { c.save(); c.translate(870, 330); const q = backOut(kj); c.scale(q, q); jamCepat(c, 0, 0, .85, (t * 2.2) % 1, { area: false }); c.restore(); });
   tag(ctx, 'MAKIN RAJIN', win(t, T5.ma - .05, T5.ti - .05), '#ffd23a', 540, 300, 110);
   tag(ctx, 'TIAP MENIT', win(t, T5.ti - .05, T5.sa + .2), '#ff9a6a', 430, 300, 106);
@@ -179,7 +200,7 @@ SH(ls(7), ls(8), { tr: 'whip' }, (ctx, lt, t) => {
   const q = easeInOut(inv(ls(7), T7.cu + .3, t)), bx = lerp(1.35, BB3[0], q), walking = q < 1;
   const fR = EM(t, [[ls(7), 'netral', { look: [.8, 0] }], [T7.ng, 'datar', { look: [.8, 0] }]], 12), fB = bicara(EM(t, [[ls(7), 'curiga', { look: [-.7, .4] }]], 13), t, T7.ka, ls(8) + .1);
   let B;
-  draw3d(ctx, cam, () => { kamar3d(t, { who: 'R', sit: RANI_K }); dudukHP({ P: RANI3, x: RANI_K[0], z: RANI_K[1], key: 'rani', t, face: fR, off: [.58, .95, .52], hp: { h: .5, col: APP.caseR, pct: 41, jam: '16.00', isi: cc => isiTumpuk(cc, 1) } });
+  draw3d(ctx, cam, () => { kamar3d(t, { who: 'R', sit: RANI_K }); dudukHP({ P: RANI3, x: RANI_K[0], z: RANI_K[1], key: 'rani', t, face: fR, hp: { col: APP.caseR, pct: 41, jam: '16.00', isi: cc => isiTumpuk(cc, 1) } });
     B = budiBerdiri(t, { x: bx, yaw: lerp(-1.45, BYAW, ease3(inv(.6, 1, q))), face: fB, walk: { dist: (1.35 - bx), w: 1 - inv(.85, 1, q) }, terang: .6, isi: cc => isiPersen(cc, 9) }); });
   pikir(ctx, B.head, win(t, T7.di - .1, ls(8) + .2, .2), gg => { gg.fillStyle = '#e6e9f2'; gg.fillRect(400, 520, 400, 400); drawHPL(gg, 545, 720, .3, { col: APP.caseR, t, isi: cc => isiPersen(cc, 100) }); kabel(gg, [545, 812], [700, 800], [545, 900, 690, 900]); colokan(gg, 700, 790, .9, 0); }, -150, -320);
   tag(ctx, 'DICAS?', win(t, T7.ng - .05, ls(8) + .2), '#ffd23a', 540, 300, 140);
@@ -207,10 +228,10 @@ SH(ls(9), T9.te - .05, { tr: 'whip' }, (ctx, lt, t) => {
   tag(ctx, 'LAYAR', win(t, T9.la - .05, T9.te), '#ff9a6a', 540, 300, 150);
 });
 SH(T9.te - .05, ls(10), { tr: 'whip' }, (ctx, lt, t) => {
-  const P = hpPos(KM3.sitX, KM3.sitZ), cam = kamK(t, [[T9.te - .05, camHP(P, 1.6)], [T9.me + .25, camHP(P, 1.45), ease], [T9.ka, camK(.55), ease], [ls(10), camK(.62), ease]]);
+  const Q = poseHP({ t }), cam = kamK(t, [[T9.te - .05, camHP(Q, 1.28)], [T9.me + .25, camHP(Q, 1.16), ease], [T9.ka, camK(.55), ease], [ls(10), camK(.62), ease]]);
   const sen = easeOut(inv(T9.ka - .05, T9.se + .2, t)), v = lerp(.72, 1, easeOut(inv(T9.te, T9.me + .1, t)));
   const fB = EM(t, [[T9.te - .05, 'licik', { eyes: 'squint', look: [.9, 0] }], [T9.se, 'kaget', { look: [.9, -.2] }]], 15); let S;
-  draw3d(ctx, cam, () => { kamar3d(t, { who: 'B' }); S = budiHP({ t, face: fB, tip: [t < T9.ka ? -110 + 220 * v : 80, t < T9.ka ? 150 : 170], hp: { terang: 1, glowR: 640, pct: 9, isi: cc => isiHome(cc, { cerah: v }) } }); });
+  draw3d(ctx, cam, () => { kamar3d(t, { who: 'B' }); S = budiHP({ t, pose: Q, face: fB, swipe: { x: -110 + 220 * v, y: 150, lift: easeOut(inv(T9.me, T9.me + .3, t)) * .6, rest: inv(T9.ka - .2, T9.ka + .25, t) }, hp: { terang: 1, glowR: 640, pct: 9, isi: cc => isiHome(cc, { cerah: v }) } }); });
   if (sen > 0) { const [px, py] = hpScr(S.h, 0, 0); gelapLayar(ctx, ID2, .8 * sen, { lights: [[px, py, 280, .9]], cone: { x: px + 40, y: py - 120, tx: 1000, ty: 520, r: 260 * sen, k: .95 } }); }
   tag(ctx, 'MENTOK', win(t, T9.me - .05, T9.ka), '#ffd23a', 540, 300, 140); tag(ctx, 'KAYAK SENTER', win(t, T9.se - .05, ls(10) + .2), '#fff', 540, 300, 104);
 });
@@ -283,7 +304,7 @@ const T13 = { la: wt(13, 'layar'), re: wt(13, 'redup'), ta: wt(13, 'tapi') };
 SH(ls(13), T13.ta - .05, { tr: 'whip' }, (ctx, lt, t) => {
   const cS = q => camW(q).map((v, i) => i === 0 || i === 3 ? v + .2 : v), cam = kamK(t, [[ls(13), cS(.05)], [T13.re, cS(.3), ease], [T13.ta, cS(.38), ease]]), th = easeOut(inv(T13.re - .1, T13.re + .25, t));
   const fB = EM(t, [[ls(13), 'lega', { look: [.9, 0] }]], 22), fR = EM(t, [[ls(13), 'netral', { look: [-.6, .2] }], [T13.re, 'bangga']], 23);
-  draw3d(ctx, cam, () => { kamar3d(t, { who: 'B' }); budiHP({ t, face: fB, tip: [80, 170], hp: { pct: 100, jam: '07.00', redup: .85, isi: cc => isiHome(cc) } });
+  draw3d(ctx, cam, () => { kamar3d(t, { who: 'B' }); budiHP({ t, face: fB, hp: { pct: 100, jam: '07.00', redup: .85, isi: cc => isiHome(cc) } });
     const x = 1.0, z = -.22, yaw = -.95, hand = locW(x, z, yaw, .42, lerp(.75, 1.12, th), .22);
     const R = stick3d(Object.assign({}, RANI3, { x, z, yaw, t, face: fR, arms: { R: { mix: [[.3, -.12], { to: hand, poleL: [.4, -1, -.2] }, th] }, L: [.3, -.12] } }));
     if (th > .5) jari3(R.hand.R, [0, 1, 0], .07, .018); });
