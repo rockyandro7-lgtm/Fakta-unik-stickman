@@ -7,7 +7,10 @@ const fs = require('fs'), path = require('path');
 const CHROME = process.env.CHROME || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 (async () => {
   const mode = process.argv[2];
-  const browser = await chromium.launch({ executablePath: CHROME, args: ['--allow-file-access-from-files'] });
+  // episode 3D (web/index.html memuat gl3d.js): WebGL2 lewat GPU (ANGLE D3D11); episode 2D tetap seperti dulu
+  const is3d = fs.readFileSync(path.join(process.cwd(), 'web', 'index.html'), 'utf8').includes('gl3d.js');
+  const args = ['--allow-file-access-from-files'].concat(is3d ? ['--enable-gpu', '--ignore-gpu-blocklist', '--use-angle=d3d11', '--enable-webgl'] : []);
+  const browser = await chromium.launch({ executablePath: CHROME, args });
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   page.on('console', m => console.log('[page]', m.text()));
   page.on('pageerror', e => console.log('[err]', e.message));
