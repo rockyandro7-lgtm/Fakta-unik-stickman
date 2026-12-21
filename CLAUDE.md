@@ -131,7 +131,8 @@ Sebelum mengusulkan topik, tulis kalimat "Penonton yang menonton ini juga melaku
 - Tokoh inti Budi, Rani, Ibu. Tanpa tokoh tambahan dan tanpa tenggat buatan.
 - Penjelasan "Jadi begini" 2-4 kalimat, satu "kenapa", satu perbandingan sehari-hari (apel digigit, ojek kebablasan, jalan tol).
 - Taruhan boleh bila pas (Pisang, Laron); humor natural.
-- **Durasi 55-67 dtk, 120-155 kata** (Garam/Kucing/Kumis hanya 44-53 dtk, 101-111 kata = cerita terlalu tipis). Efek bunyi padat (Pisang 40, AC 47, Nyamuk 43, Semut 45).
+- **Durasi 55-67 dtk, 120-155 kata** (Garam/Kucing/Kumis hanya 44-53 dtk, 101-111 kata = cerita terlalu tipis).
+- **Efek bunyi (pemilik 21-12-2026: "jangan terlalu keras sampai menutupi narator, dan terkadang terlalu sering"):** maksimal 10 bunyi per 10 dtk (±50-65 per video, satu momen = satu bunyi), whoosh hanya di pergantian adegan besar. Mesin (`audio_lib.finish` + `sfx_lib.P`) otomatis menekan SFX ≥10 dB di bawah narator dan melewati bunyi yang < 0,45 dtk dari bunyi lain; cek dengan `fakta-unik/tools/sync/cek_sfx.py` sebelum render. Detail di `fakta-unik/SKILL.md` (bagian `sfx_lib.py`). Episode lama yang sudah dirender tidak diubah.
 - Tanpa CTA, loop kalimat terakhir ke kalimat 0.
 - **Judul: pertanyaan yang mengulang keyakinan umum, tanpa membocorkan jawaban** ("AC Diset 16 Derajat Biar Cepat Dingin?", "Pisang Masuk Kulkas Jadi Hitam, Busuk?", "Udah Disapu, Kok Semutnya Balik Lagi?"). Jangan "...Malah Kebalikannya" / "...Malah Mencret".
 Aturan sesudah 27-11 yang bertentangan dengan ini (penjelasan maksimal 2 kalimat, "tanpa taruhan", tekanan tenggat dtk 6-15, tokoh baru tiap episode) **tidak dipakai lagi**.

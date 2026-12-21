@@ -166,6 +166,39 @@ def sneak(t0, t1, g=1.0):
         t += BEAT * (1 if i % 2 == 0 else 1); i += 1
 music = np.zeros(N)
 
+# SFX tidak boleh menutupi narator (pemilik 21-12-2026). Dua lapis:
+# 1) ducking: SFX turun SFX_DUCK_DB selama narator bicara;
+# 2) pembatas: kekerasan SFX (RMS 30 ms) tidak boleh melewati narator - SFX_UNDER_DB saat bicara,
+#    dan tidak lewat narator - SFX_GAP_UNDER_DB di jeda panjang (supaya satu KLEK tidak menahan normalisasi
+#    dan membuat narator pelan). Jeda antarkata < 0,3 dtk dihitung sebagai bicara.
+SFX_DUCK_DB = 6.0
+SFX_UNDER_DB = 10.0
+SFX_GAP_UNDER_DB = 3.0
+LAST_SFX_BUS = None
+def _smooth_gain(g, blk, rel=.15):
+    g = np.minimum(g, np.r_[g[1:], 1.0])            # lihat satu blok ke depan: turun sebelum bunyi datang
+    r1 = np.exp(-blk / (rel * SR)); out = np.empty_like(g); y = 1.0
+    for i, v in enumerate(g):                       # turun langsung, naik pelan
+        y = v if v < y else r1 * y + (1 - r1) * v; out[i] = y
+    return out
+def sfx_bus(S, VO, vtrack):
+    global LAST_SFX_BUS
+    S = S * 10 ** (-SFX_DUCK_DB * vtrack / 20)
+    w = int(.03 * SR); k = len(S) // w + 1
+    pad = lambda a: np.pad(a, (0, k * w - len(a)))
+    rs = np.sqrt(np.mean(pad(S).reshape(k, w) ** 2, 1) + 1e-12) * 1.41
+    rv = np.sqrt(np.mean(pad(VO).reshape(k, w) ** 2, 1) + 1e-12) * 1.41
+    talk = rv > .02
+    ref = np.median(rv[talk]) if talk.any() else .3           # kekerasan bicara biasa
+    from scipy.ndimage import maximum_filter1d
+    vt = np.clip(vtrack[:k * w:w], 0, 1); vt = np.pad(vt, (0, k - len(vt)))
+    vt = maximum_filter1d(vt, int(.3 / .03) * 2 + 1)            # tahan jeda antarkata
+    tgt = ref * 10 ** (-(vt * SFX_UNDER_DB + (1 - vt) * SFX_GAP_UNDER_DB) / 20)
+    g = _smooth_gain(np.minimum(1, tgt / rs), w)
+    g = np.interp(np.arange(len(S)), np.arange(k) * w + w / 2, g)
+    LAST_SFX_BUS = S * g
+    return LAST_SFX_BUS
+
 def finish(music, sfx, music_gain=.22, sfx_gain=.7):
     global N
     vo, vsr = sf.read('audio/vo.wav')
@@ -180,7 +213,8 @@ def finish(music, sfx, music_gain=.22, sfx_gain=.7):
     # duck music under VO
     venv = lp(np.abs(VO), 6); vtrack = np.clip(venv / .05, 0, 1)
     duck = 1 - .55 * vtrack
-    mixL = VO * 1.0 + music * music_gain * duck + sfx * sfx_gain
+    S = sfx_bus(sfx * sfx_gain, VO, vtrack)
+    mixL = VO * 1.0 + music * music_gain * duck + S
     mixR = mixL.copy()
     out = np.stack([mixL, mixR], 1)
     fade = np.ones(N); fl = int(.5 * SR); fade[-fl:] = np.linspace(1, 0, fl); out *= fade[:, None]

@@ -8,7 +8,19 @@ LS = lambda i: next(w['s'] for w in WD if w['line'] == i)
 NL = WD[-1]['line'] + 1
 B = [0] + [LS(i) for i in range(1, NL)]
 END = WD[-1]['e'] + .6
-def P(x, at, g=1.0): place(sfx, x, at, g)
+# Kepadatan SFX (pemilik 21-12-2026: "terkadang suaranya terlalu sering"). Satu bunyi tiap SFX_GAP detik paling rapat;
+# bunyi yang jatuh lebih dekat ke bunyi yang sudah dipasang dilewati (yang dipasang duluan di audio.py menang,
+# jadi tulis bunyi penting dulu, whooshes() paling akhir). Lapisan satu bunyi gabungkan dengan fit(), bukan P() bertumpuk.
+# Ritme rapat (jam berdetak, langkah) buat jadi SATU bunyi: ticks(), langkah(), bukan for-loop P().
+# force=True hanya untuk bunyi yang memang harus ada (punchline). Target: <= SFX_PER10 bunyi per 10 detik.
+SFX_GAP = .45
+SFX_PER10 = 10
+EVENTS, SKIPPED = [], []
+def P(x, at, g=1.0, force=False):
+    if g <= 0: return
+    t = toNew(at)
+    if not force and any(abs(t - e) < SFX_GAP for e in EVENTS): SKIPPED.append(at); return
+    EVENTS.append(t); place(sfx, x, at, g)
 def fit(*xs):
     out = np.zeros(max(len(x) for x in xs))
     for x in xs: out[:len(x)] += x
@@ -91,10 +103,14 @@ def alarm_bunyi(dur=1.0, g=1.0):
     out = np.zeros(int(dur * SR))
     for k in range(int(dur / .12)): n = int(.08 * SR); t = T(n); place(out, np.sign(np.sin(2 * np.pi * (1760 if k % 4 < 2 else 1480) * t)) * env(n, .003, .2, 3) * .16, k * .12)
     return lp(out, 5000) * g
-def whooshes(times, g=.3):
+def whooshes(times, g=.18):                      # hanya di pergantian adegan besar, bukan tiap kalimat
     for tt in times: P(whoosh(.36), tt - .22, g)
 def selesai(segs, mg=.2, sg=.75):                # segs: [(t0, t1, 'p'|'s')]
     import audio_lib as AL
     m = np.zeros(N); AL.music = m
     for a, b, k in segs: (playful(a, b, DM, .8) if k == 'p' else sneak(a, b, .8))
+    dur = N / SR; ev = sorted(EVENTS)
+    puncak = max((sum(1 for e in ev if a <= e < a + 10) for a in np.arange(0, max(dur - 10, .1), .5)), default=0)
+    print(f'SFX: {len(ev)} bunyi ({len(ev) / dur * 10:.1f} per 10 dtk, puncak {puncak}), {len(SKIPPED)} dilewati karena terlalu rapat')
+    if len(ev) / dur * 10 > SFX_PER10: print(f'PERINGATAN: lebih dari {SFX_PER10} bunyi per 10 dtk; kurangi di audio.py')
     finish(lp(m, 6000), sfx, music_gain=mg, sfx_gain=sg)
