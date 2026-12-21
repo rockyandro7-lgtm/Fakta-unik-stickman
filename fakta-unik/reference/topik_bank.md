@@ -137,6 +137,11 @@ Naskah, saringan Q1-Q5, rencana aset, dan sumber ada di folder episode masing-ma
 Cadangan yang ditimbang 14-12 (sore): beras dicuci tujuh kali airnya tetap putih (yang putih pati, bukan kotoran; ditunda karena 17-12 dan 18-12 sudah dua video beras; bukti vitamin B1 masih skala skripsi), jari keriput habis main air, suara sendiri aneh di rekaman.
 **Dicoret: telur dicuci sebelum disimpan.** Sumbernya bertentangan: booklet BPOM (dikutip Liputan6) menyarankan dicuci lalu dikeringanginkan, sumber lain melarang, dan studi penyimpanan menunjukkan suhu lebih berpengaruh daripada dicuci atau tidak.
 
+## Uji paket gratis ElevenLabs (21-12-2026) - SUDAH DIRENDER, belum diupload
+| # | Tayang | Topik | Folder | Kelompok | Inti jawaban |
+|---|---|---|---|---|---|
+| 1 | usulan Sel 22-12 05.30 (tunda sampai suara dibuat ulang di paket berbayar) | **Tiap 5 menit nutup semua aplikasi biar baterai HP awet** (SUDAH) | `episodes/tutup-aplikasi/` | kebiasaan semua orang + uji banding | Aplikasi di daftar lagi tidur, hampir nggak makan baterai; ditutup = dibuka dari nol, lebih berat; yang rakus layar terang |
+
 ## Seri sejarah perang Indonesia (13-11-2026, sudut pandang: taktik)
 Semua [Perlu cek]. Hindari topik sensitif (1965, Timor Timur, konflik Aceh/GAM modern).
 - **Palagan Ambarawa (1945), taktik supit urang Soedirman** (SUDAH DIRENDER 16-11-2026: `episodes/ambarawa/`, 60,6 dtk, jadwal upload 16-11 18.30-19.30 WIB; rencana 15-12 dibatalkan pemilik)
