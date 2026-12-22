@@ -50,7 +50,8 @@ function stick3d(o) {
     leg[k] = { hip, knee, foot };
   }
   const drop = o.sit != null ? o.sit - .3 * s : -Math.min(leg.L.foot[1], leg.R.foot[1]) + .022 * s;
-  const B = M4.chain(M4.T(o.x || 0, 0, o.z || 0), M4.RY(o.yaw || 0), M4.RZ(-(o.lean || 0)), M4.T(0, drop - (o.bob || 0) * s, 0));
+  // o.y = tinggi alas tokoh (mis. kasur); o.rot = matriks putar tambahan di titik kaki (rebahan: lihat ROT_TELENTANG)
+  const B = M4.chain(M4.T(o.x || 0, o.y || 0, o.z || 0), o.rot || M4.I(), M4.RY(o.yaw || 0), M4.RZ(-(o.lean || 0)), M4.T(0, drop - (o.bob || 0) * s, 0));
   const W3 = p => M4.pt(B, p);
   const R3 = v => M4.dir(B, v);
   const limb = (a, b, r) => { G3.add({ mesh: G3.mesh.tube(), M: M4.seg(a, b, r), col: ink, recv: false }); G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(M4.T(b), M4.S(r)), col: ink, recv: false }); };
@@ -105,6 +106,8 @@ function stick3d(o) {
   }
   return { hand, head: M4.pt(HM, [0, 0, 0]), B };
 }
+// rebahan telentang: kepala ke arah -X, wajah menghadap ke atas (+Y), sisi kanan tokoh ke arah -Z (22-12-2026, Nyamuk ngiung)
+const ROT_TELENTANG = M4.mul(M4.RY(Math.PI / 2), M4.RX(-Math.PI / 2));
 // tokoh melirik ke titik dunia p (yaw kepala relatif badan, dibatasi)
 function lookYaw(o, p) { const dx = p[0] - (o.x || 0), dz = p[2] - (o.z || 0); return clamp(Math.atan2(dx, dz) - (o.yaw || 0), -.9, .9); }
 // bayangan lembut di lantai di bawah benda (tambahan selain bayangan matahari, supaya terasa menapak)
