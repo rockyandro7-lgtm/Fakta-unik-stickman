@@ -152,6 +152,14 @@ Dasar: HP dicas (287K dalam 5,7 jam) dan Kutu rambut (523K dalam 18 jam) = penga
 | 4 | Baterai HP dihabisin sampai 0% dulu baru dicas | ya/ya/ya/ya/sedang | "HP Budi tinggal 1%, tapi dia belum mau ngecas." | Aturan baterai lama (nikel); baterai litium paling capek justru kalau dikuras habis | kamar + HP 3D (ada semua). Risiko: topik baterai ketiga dalam seminggu, beri jarak dari Tutup aplikasi |
 Cadangan: kecoak mati selalu telentang (bagus untuk fisika 3D, tapi Q2 lemah dan Kecoak terbang hanya 29K).
 
+### Usulan 22-12-2026 (episode 3D kelima dan seterusnya; saringan v8)
+| # | Topik | Kalimat 0 | Jawaban singkat | Catatan |
+|---|---|---|---|---|
+| 1 | Cegukan harus dikagetin biar hilang (**SUDAH 22-12-2026**, `episodes/cegukan/`, 3D) | "Budi cegukan, dikagetin Rani 3 kali, tetap nggak berhenti." | Otot di bawah paru-paru kejang, pintu tenggorokan nutup; biasanya berhenti sendiri, cara terakhir yang kelihatan manjur | fakta: `episodes/cegukan/SUMBER.md` |
+| 2 | Sakit mata nular lewat tatapan [Perlu cek] | belum ditulis | Nularnya lewat tangan/handuk, bukan tatapan | kandidat kuat; deskripsi wajib "Bukan pengganti saran dokter" |
+| 3 | Jari keriput kelamaan di air [Perlu cek] | belum ditulis | Bukan karena kulit menyerap air; diatur saraf | cadangan |
+| 4 | Baterai HP dihabisin sampai 0% (lihat tabel di atas) | | | cadangan, beri jarak dari topik HP |
+
 ## Seri sejarah perang Indonesia (13-11-2026, sudut pandang: taktik)
 Semua [Perlu cek]. Hindari topik sensitif (1965, Timor Timur, konflik Aceh/GAM modern).
 - **Palagan Ambarawa (1945), taktik supit urang Soedirman** (SUDAH DIRENDER 16-11-2026: `episodes/ambarawa/`, 60,6 dtk, jadwal upload 16-11 18.30-19.30 WIB; rencana 15-12 dibatalkan pemilik)

@@ -52,19 +52,22 @@ function stick3d(o) {
   const drop = o.sit != null ? o.sit - .3 * s : -Math.min(leg.L.foot[1], leg.R.foot[1]) + .022 * s;
   // o.y = tinggi alas tokoh (mis. kasur); o.rot = matriks putar tambahan di titik kaki (rebahan: lihat ROT_TELENTANG)
   const B = M4.chain(M4.T(o.x || 0, o.y || 0, o.z || 0), o.rot || M4.I(), M4.RY(o.yaw || 0), M4.RZ(-(o.lean || 0)), M4.T(0, drop - (o.bob || 0) * s, 0));
-  const W3 = p => M4.pt(B, p);
-  const R3 = v => M4.dir(B, v);
+  const BK = B, WK = p => M4.pt(BK, p);
+  // o.pitch = badan membungkuk ke depan di pinggul (kaki tetap tegak); 0 = tegak, 1,9 = nungging (22-12-2026, Cegukan)
+  const BA = o.pitch ? M4.chain(B, M4.T(0, .31 * s, 0), M4.RX(o.pitch), M4.T(0, -.31 * s, 0)) : B;
+  const W3 = p => M4.pt(BA, p);
+  const R3 = v => M4.dir(BA, v);
   const limb = (a, b, r) => { G3.add({ mesh: G3.mesh.tube(), M: M4.seg(a, b, r), col: ink, recv: false }); G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(M4.T(b), M4.S(r)), col: ink, recv: false }); };
   for (const k of ['L', 'R']) {
-    const g = leg[k], hp = W3(g.hip), kn = W3(g.knee), ft = W3(g.foot);
+    const g = leg[k], hp = WK(g.hip), kn = WK(g.knee), ft = WK(g.foot);
     limb(hp, kn, LW); limb(kn, ft, LW);
     // telapak: lonjong ke depan tokoh
-    const fd = o.footDir || 0, fp = W3(V3.add(g.foot, [fd * .02 * s, .0, .022 * s]));
+    const fd = o.footDir || 0, fp = WK(V3.add(g.foot, [fd * .02 * s, .0, .022 * s]));
     G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(M4.T(fp), M4.RY(o.yaw || 0), M4.S(.046 * s, .026 * s, .066 * s)), col: ink, line: .006, recv: false });
   }
   // --- badan ---
   const cols = o.cols || ['#2f9b5a'];
-  G3.add({ mesh: G3.mesh.rbox(.25 * s, .35 * s, .21 * s, .1 * s), M: M4.mul(B, M4.T(0, .445 * s, 0)), col: cols[0], line, rim: .25 });
+  G3.add({ mesh: G3.mesh.rbox(.25 * s, .35 * s, .21 * s, .1 * s), M: M4.mul(BA, M4.T(0, .445 * s, 0)), col: cols[0], line, rim: .25 });
   // --- lengan ---
   const hand = {};
   for (const [k, side] of [['L', -1], ['R', 1]]) {
@@ -86,7 +89,7 @@ function stick3d(o) {
   }
   // --- kepala ---
   const hr = .19 * s, HC = [0, .765 * s, 0];
-  const HM = M4.chain(B, M4.T(HC), M4.RY(o.headYaw || 0), M4.RX(o.headPitch || 0), M4.RZ(-(o.headTilt || 0)));
+  const HM = M4.chain(BA, M4.T(HC), M4.RY(o.headYaw || 0), M4.RX(o.headPitch || 0), M4.RZ(-(o.headTilt || 0)));
   G3.add({ mesh: G3.mesh.sphere(), M: M4.mul(HM, M4.S(hr * (1 + (o.face && o.face.pop || 0) * .03), hr * (1 - (o.face && o.face.pop || 0) * .04), hr)), col: TK3.head, mode: 2, tex: faceTex(o.key || 'x', o.face, o), line, rim: .2 });
   const hat = o.hat;
   if (hat === 'tuft') {
@@ -104,7 +107,7 @@ function stick3d(o) {
   } else if (hat === 'chef') {
     G3.add({ mesh: G3.mesh.lathe('chef', [[0, 0], [.75, 0], [.78, .4], [1.05, .55], [1.1, .8], [.8, 1.02], [0, 1.08]]), M: M4.chain(HM, M4.T(0, .62 * hr, 0), M4.S(hr * .78)), col: '#ffffff', line });
   }
-  return { hand, head: M4.pt(HM, [0, 0, 0]), B };
+  return { hand, head: M4.pt(HM, [0, 0, 0]), B: BA, HM };
 }
 // rebahan telentang: kepala ke arah -X, wajah menghadap ke atas (+Y), sisi kanan tokoh ke arah -Z (22-12-2026, Nyamuk ngiung)
 const ROT_TELENTANG = M4.mul(M4.RY(Math.PI / 2), M4.RX(-Math.PI / 2));
