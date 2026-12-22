@@ -671,3 +671,17 @@ Mi lilin 40.622 (tayang 05.30, ±16,5 jam), Kutu rambut 31.385 (tayang 17.30, ±
 - Dua-duanya cocok dengan resep v8: kebiasaan/pengalaman yang dikenali anak SMP dan ibunya (ngecas HP semalaman, kutuan di sekolah). HP = kelompok "alat listrik rumah" (sebelumnya AC 1,44 jt, Kipas 405K).
 - Pelajaran Kutu rambut: angka jam ke-4 bukan vonis (31K -> 523K). Tetap nilai di 48 jam.
 - Komentar HP: penonton bertanya "kalo iPad gimana?" (topik memancing pertanyaan perangkat sendiri).
+
+## Snapshot 22-12-2026, 18.50 WIB (Studio lewat Chrome): dubbing Inggris + pembuka Nyamuk ngiung
+**Nyamuk ngiung (3D, tayang 22-12 17.30), 1 jam 19 menit:** 31,1K views, stayed **72,1%** (terendah di antara video cerita Budi; berikutnya Kunyit 73,2%, Ketindihan 76,1%. Yang lebih rendah hanya video lama: Ambarawa 63%, Freon Habis 17%), +40 subs, ±445 like, Shorts feed 96%. Penayangan per menit turun hampir nol sejak ±18.15. Nilai lagi sesudah 48 jam.
+
+**Dubbing Inggris otomatis (fitur YouTube, bukan pilihan saat upload):**
+- Setelan channel "Allow automatic dubbing" tercentang (nyala bawaan untuk channel yang memenuhi syarat). Bahasa video belum diisi di tiga video yang dicek ("Set language"), tetapi YouTube mengenali suara aslinya sebagai "Indonesian original".
+- Semua 13 video yang dicek sejak Kulkas (12-12) punya trek English (US); Lalat (11-12) dan Magic com (10-12) tidak.
+- Yang menentukan suara = bahasa YouTube penonton: diuji tanpa akun, bahasa Indonesia -> default "Indonesia asli"; bahasa Inggris -> default dubbing Inggris. Akun pemilik berbahasa Inggris, jadi pemilik mendengar versi Inggris.
+- Analytics, rincian `dimension=AUDIO_TRACK_LANGUAGE` (lifetime, data terpecah sampai 20-12): Indonesia 10,9 jt, tidak disebut 8,4 jt (sebelum fitur nyala), **Inggris 3.095 views** (±330-540 per hari sejak 14-12, ±0,03%), rata-rata ditonton 32 dtk vs 57 dtk versi Indonesia. Jadi dubbing BUKAN penyebab stayed rendah, dan juga tidak menambah penonton.
+
+**Stayed lifetime terbaru:** HP dicas 85,0% (4,63 jt views), Pisang 86,0%, Ular 85,5% (2,09 jt), AC 82,8%, Kutu rambut 81,0% (1,18 jt), Kutu beras 82,8% (1,05 jt), HP beras 84,9% (976K), Tempe 81,2% (407K), Lalat kamar mandi 84,9% (327K), Jeglek 80,2% (301K), Odol 82,2% (169K), Tutup aplikasi 3D 80,5% (139K), Tokek 82,0%, Mesin cuci 80,1%, Micin 81,3%, Ketindihan 76,1% (46K).
+
+**Dugaan penyebab stayed rendah (perbandingan gambar detik 0-3, sampel kecil):** Ketindihan dan Nyamuk ngiung sama-sama dibuka dengan Budi **rebahan diam** di kamar gelap, muka datar. Di Nyamuk ngiung aksi pertama (tepok kuping) baru di detik 4,5 dan kalimat 0 dimulai dengan keterangan waktu ("Jam 1 malam,"). HP dicas juga malam dan gelap tetapi Budi sedang mencabut kabel di frame 0 (stayed 85%), jadi masalahnya diam, bukan gelap.
+**Aturan baru:** frame 0 = tokoh SEDANG melakukan sesuatu (tangan/benda bergerak), bukan rebahan atau menatap; aksi terkuat dari kalimat 1 ditarik ke detik 0; jangan buka dengan keterangan waktu.
