@@ -681,6 +681,8 @@ Mi lilin 40.622 (tayang 05.30, ±16,5 jam), Kutu rambut 31.385 (tayang 17.30, ±
 - Yang menentukan suara = bahasa YouTube penonton: diuji tanpa akun, bahasa Indonesia -> default "Indonesia asli"; bahasa Inggris -> default dubbing Inggris. Akun pemilik berbahasa Inggris, jadi pemilik mendengar versi Inggris.
 - Analytics, rincian `dimension=AUDIO_TRACK_LANGUAGE` (lifetime, data terpecah sampai 20-12): Indonesia 10,9 jt, tidak disebut 8,4 jt (sebelum fitur nyala), **Inggris 3.095 views** (±330-540 per hari sejak 14-12, ±0,03%), rata-rata ditonton 32 dtk vs 57 dtk versi Indonesia. Jadi dubbing BUKAN penyebab stayed rendah, dan juga tidak menambah penonton.
 
+- **Dimatikan 22-12 ±19.00 WIB** (persetujuan pemilik): setelan channel + ditarik dari Nyamuk ngiung, Voice note, Soda, Cegukan. Nyamuk ngiung dicek dengan akun berbahasa Inggris: hanya "Indonesian original".
+
 **Stayed lifetime terbaru:** HP dicas 85,0% (4,63 jt views), Pisang 86,0%, Ular 85,5% (2,09 jt), AC 82,8%, Kutu rambut 81,0% (1,18 jt), Kutu beras 82,8% (1,05 jt), HP beras 84,9% (976K), Tempe 81,2% (407K), Lalat kamar mandi 84,9% (327K), Jeglek 80,2% (301K), Odol 82,2% (169K), Tutup aplikasi 3D 80,5% (139K), Tokek 82,0%, Mesin cuci 80,1%, Micin 81,3%, Ketindihan 76,1% (46K).
 
 **Dugaan penyebab stayed rendah (perbandingan gambar detik 0-3, sampel kecil):** Ketindihan dan Nyamuk ngiung sama-sama dibuka dengan Budi **rebahan diam** di kamar gelap, muka datar. Di Nyamuk ngiung aksi pertama (tepok kuping) baru di detik 4,5 dan kalimat 0 dimulai dengan keterangan waktu ("Jam 1 malam,"). HP dicas juga malam dan gelap tetapi Budi sedang mencabut kabel di frame 0 (stayed 85%), jadi masalahnya diam, bukan gelap.
