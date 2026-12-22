@@ -19,7 +19,7 @@ Suara narator: ElevenLabs (elevenlabs.io)
 
 #faktaunik #mitosrumahan #handphone #baterai #mitosataufakta #shorts
 
-**Jadwal upload:** SUDAH DIUPLOAD dan TERJADWAL 21-12-2026: tayang publik Selasa 22-12-2026 05.30 WIB (GMT+07.00), judul 1, sampul `thumbnail_shorts_1080x1920.jpg`, not Made for Kids, 11 tag. Link: https://youtube.com/shorts/IAXaJOaRSXo . Versi 2D (`episodes/tutup-aplikasi`) TIDAK diupload. Komentar pin belum dipasang.
+**Jadwal upload:** SUDAH DIUPLOAD dan TERJADWAL 21-12-2026: tayang publik Selasa 22-12-2026 05.30 WIB (GMT+07.00), judul 1, sampul `thumbnail_shorts_1080x1920.jpg`, not Made for Kids, 11 tag. Link: https://youtube.com/shorts/lAXaJOaRSXo . Versi 2D (`episodes/tutup-aplikasi`) TIDAK diupload. Komentar pin belum dipasang.
 
 ## Tag
 tutup aplikasi hp, menutup aplikasi latar belakang, aplikasi background, baterai hp cepat habis, baterai hp boros, cara hemat baterai hp, kecerahan layar hp, mitos baterai hp, tips hp, fakta unik, mitos rumahan

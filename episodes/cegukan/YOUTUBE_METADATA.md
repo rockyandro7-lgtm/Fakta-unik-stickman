@@ -18,7 +18,9 @@ Suara narator: ElevenLabs (elevenlabs.io)
 
 #faktaunik #mitosrumahan #cegukan #tubuhmanusia #mitosataufakta #shorts
 
-**Jadwal upload:** usulan Kamis 24-12-2026 05.30 WIB (slot kosong berikutnya, sesudah Soda 23-12 17.30). Pilih "not Made for Kids". Upload **`cegukan.mp4`** (asli), bukan `_kecil`.
+**SUDAH DIUPLOAD dan TERJADWAL Kamis 24-12-2026 05.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/iifLJr6ef1U
+
+**Jadwal upload:** Kamis 24-12-2026 05.30 WIB (sesudah Soda 23-12 17.30). Pilih "not Made for Kids". Upload **`cegukan.mp4`** (asli), bukan `_kecil`.
 
 ## Tag
 cegukan, cara menghilangkan cegukan, cegukan dikagetin, kenapa cegukan, cegukan tidak berhenti, obat cegukan, diafragma, minum air cegukan, fakta tubuh manusia, fakta unik, mitos rumahan
