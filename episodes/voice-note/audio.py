@@ -1,7 +1,7 @@
 # Mitos Rumahan: suara sendiri aneh di voice note? (kita dengar suara sendiri lewat udara + getaran tulang kepala; rekaman cuma udara), tanpa CTA.
 # Semua cue dari waktu kata (audio/words_new.json), aturan v6 + aturan SFX 21-12-2026 (pelan, jarang, satu momen = satu bunyi).
 # Suara (audio/vo_raw.mp3): ElevenLabs eleven_v4, voice Jonathan Wiratama (QC3gSHMyKh8m20lGyUNZ), generations_count 1, prompt = audio/prompt.txt
-#   (22-12-2026, PAKET GRATIS, 68,7 dtk mentah, 974 kredit). Timing kata dari alignment hasil generate (146/146 kata).
+#   (v2 22-12-2026, paket Starter berlisensi komersial, 68,9 dtk mentah, 487 kredit; v1 paket gratis ada di riwayat git). Timing kata dari alignment hasil generate (146/146 kata).
 # Sinkron: tools/sync/tighten.py audio/vo_raw.mp3 --keep .22 --target 66 -> mapwords.py -> snaponset.py -> align_scribe.py.
 from sfx_lib import *
 

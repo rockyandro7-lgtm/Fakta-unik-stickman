@@ -11,7 +11,7 @@ Bentuk cerita ke-47 "dua kamar, satu rahasia + usaha naik level": Budi diganggu 
 Pagi: Budi bentol 7, Rani 0. Rahasianya kipas angin yang ngadep ke muka. Tanpa taruhan, tanpa tenggat, tokoh Budi dan Rani.
 Loop: "Malamnya, Budi ikut pasang kipas. Tapi kipasnya ngadep ke kaki. Jadi," -> kalimat 0 (kipas Budi kelihatan di ujung kaki ranjang saat kamera mundur).
 
-## Naskah (`script.json`, 143 kata, 64,0 dtk sesudah tighten)
+## Naskah (`script.json`, 143 kata, 63,2 dtk sesudah tighten)
 0. Jam 1 malam, nyamuk ini ngiung tepat di kuping Budi.
 1. Budi nepok kupingnya sendiri. Kupingnya kena, nyamuknya nggak.
 2. Budi ngomel: "Pasti sengaja. Nyamuk tuh hobinya ngiung di kuping orang."
@@ -36,8 +36,8 @@ Prompt suara: angka ditulis dengan huruf (satu, lima, tujuh); `merge.json` menge
 3. Selimutan Sampai Kepala Biar Nggak Digigit Nyamuk? #shorts
 
 ## Produksi versi 3D (22-12-2026)
-- Suara: ElevenLabs `eleven_v4`, voice Jonathan Wiratama (`QC3gSHMyKh8m20lGyUNZ`), `generations_count: 1`, **paket gratis** (boleh dipakai, keputusan pemilik 21-12; deskripsi wajib memuat atribusi). 73,4 dtk mentah, 961 kredit. Timing kata dari alignment hasil generate (143/143 kata).
-- Sinkron: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66` (64,04 dtk, 42 potongan) -> `mapwords.py scribe_raw.json merge.json` -> `snaponset.py scribe_words.json` (0 geser) -> `align_scribe.py scribe_words.json` (143/143). `audio/vo.wav` tidak di-commit: buat ulang dengan perintah tighten di atas.
+- Suara: ElevenLabs `eleven_v4`, voice Jonathan Wiratama (`QC3gSHMyKh8m20lGyUNZ`), `generations_count: 1`, **paket Starter (berlisensi komersial), v2 22-12-2026** (71,2 dtk mentah, 480 kredit; v1 memakai paket gratis, ada di riwayat git, naskah sama persis). Timing kata dari alignment hasil generate (143/143 kata).
+- Sinkron: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66` (63,2 dtk) -> `mapwords.py scribe_raw.json merge.json` -> `snaponset.py scribe_words.json` -> `align_scribe.py scribe_words.json` (143/143). `audio/vo.wav` tidak di-commit: buat ulang dengan perintah tighten di atas.
 - SFX: `audio.py` 44 bunyi, 6,7 per 10 dtk (puncak 10), `cek_sfx.py`: p95 SFX-narator -12 dB, tutup 0%. Dengung nyamuk dibuat sendiri (`ngiung`: ±480 Hz + harmonik + goyang nada, bentuk naik/lewat/pergi), `plak`, `rentet` (7 bentol = satu bunyi), `kipas`, `hembus`, `angin`.
 - **Mesin (perubahan bersama):** `fakta-unik/engine/template/web/tokoh3d.js`: `stick3d` menerima `o.y` (tinggi alas) dan `o.rot` (matriks putar di titik kaki); konstanta `ROT_TELENTANG` untuk tokoh rebahan telentang (kepala ke -X, wajah ke atas, sisi kanan tokoh ke -Z/dinding, jadi lengan **L** ada di sisi kamera). Kompatibel dengan episode lama.
 - **Aset episode:** `web/kamar3d.js` (salinan tutup-aplikasi-3d + tekstur langit malam `skyN`, opsi `night`), `web/nyamuk3d.js`: `NG` (posisi kepala/kuping/mulut tokoh rebahan), `rebah3d` (tokoh telentang + selimut tebal, `tutup` 0..1 selimut sampai kepala, `kosong` ranjang tanpa tokoh), `kipas3d` (kipas berdiri, baling-baling berputar, `nyala`, `face`, mengembalikan `pusat`/`arah`/`F`), `saklar3d`, `lampuTidur3d`, `nyamuk3` (nyamuk 2D `drawNyamuk` di titik 3D), `orbit3`, `ngiungGel` (gelombang bunyi), `malam` (lapisan malam biru + cahaya hangat), `jejakNapas` (pita napas yang bisa buyar ditiup angin), `bentol`, `jalan3d` (jalan kampung malam), `gerobak3d` (gerobak SATE AYAM dengan asap dan petromaks). Dipakai ulang: `props3d.js` (`latar3d`, `bayang3`), `env_nyamuk.js` (`drawNyamuk`), `env_listrik.js` (`drawZzz`), `env_health.js` (`drawWind`).

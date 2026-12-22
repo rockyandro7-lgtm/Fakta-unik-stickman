@@ -1,7 +1,6 @@
 # Metadata YouTube Shorts: Cegukan harus dikagetin biar hilang? VERSI 3D (dirender 22-12-2026, ±66,6 dtk)
 
-> **Catatan lisensi:** suara dibuat dengan paket GRATIS ElevenLabs (tanpa lisensi komersial, wajib atribusi).
-> Keputusan pemilik 21-12-2026: suara paket gratis boleh dipakai. Baris atribusi wajib ada di deskripsi (sudah dimasukkan di bawah).
+> **Catatan lisensi (v2, 22-12-2026):** suara dibuat ulang dengan paket Starter ElevenLabs (berlisensi komersial), jadi baris atribusi tidak wajib.
 
 **Judul (pilih satu):**
 1. Cegukan Harus Dikagetin Biar Hilang? #shorts  (rekomendasi)
@@ -14,11 +13,9 @@ Cegukan itu otot di bawah paru-paru yang tiba-tiba kejang. Napas ketarik mendada
 
 Bukan pengganti saran dokter. Kalau cegukan lebih dari 2 hari, periksa ke dokter.
 
-Suara narator: ElevenLabs (elevenlabs.io)
-
 #faktaunik #mitosrumahan #cegukan #tubuhmanusia #mitosataufakta #shorts
 
-**SUDAH DIUPLOAD dan TERJADWAL Kamis 24-12-2026 05.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/iifLJr6ef1U
+**SUDAH DIUPLOAD dan TERJADWAL Kamis 24-12-2026 05.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/2fgC57bOY6g (v2, suara berlisensi; versi pertama dihapus dari YouTube sebelum tayang)
 
 **Jadwal upload:** Kamis 24-12-2026 05.30 WIB (sesudah Soda 23-12 17.30). Pilih "not Made for Kids". Upload **`cegukan.mp4`** (asli), bukan `_kecil`.
 
@@ -36,5 +33,5 @@ cegukan, cara menghilangkan cegukan, cegukan dikagetin, kenapa cegukan, cegukan 
 
 ## Data pendukung
 - Durasi ±66,6 dtk, 1080x1920, 30 fps, 15 shot. Render: `cegukan.mp4` (**upload yang ini**) + `cegukan_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
-- Suara: ElevenLabs "Jonathan Wiratama", eleven_v4, paket gratis (1004 kredit), timing kata dari alignment hasil generate.
+- Suara: ElevenLabs "Jonathan Wiratama", eleven_v4, paket Starter (502 kredit), timing kata dari alignment hasil generate.
 - Tanpa CTA, tanpa taruhan. Sumber fakta: `SUMBER.md`.

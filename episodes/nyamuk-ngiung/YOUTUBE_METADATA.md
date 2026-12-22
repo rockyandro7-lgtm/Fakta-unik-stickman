@@ -1,7 +1,6 @@
-# Metadata YouTube Shorts: Nyamuk sengaja ngiung di kuping? VERSI 3D (dirender 22-12-2026, 64,6 dtk)
+# Metadata YouTube Shorts: Nyamuk sengaja ngiung di kuping? VERSI 3D (dirender 22-12-2026, 63,8 dtk)
 
-> **Catatan lisensi:** suara dibuat dengan paket GRATIS ElevenLabs (tanpa lisensi komersial, wajib atribusi).
-> Keputusan pemilik 21-12-2026: suara paket gratis boleh dipakai. Baris atribusi wajib ada di deskripsi (sudah dimasukkan di bawah).
+> **Catatan lisensi (v2, 22-12-2026):** suara dibuat ulang dengan paket Starter ElevenLabs (berlisensi komersial), jadi baris atribusi tidak wajib.
 
 **Judul (pilih satu):**
 1. Nyamuk Sengaja Ngiung di Kuping? #shorts  (rekomendasi)
@@ -13,11 +12,9 @@ Jam 1 malam, nyamuk ngiung tepat di kuping Budi. Ditepok, meleset. Selimutan sam
 Rahasianya cuma kipas angin yang ngadep ke muka. Nyamuk nyari kita dari napas, dan napas keluarnya dari muka. Ngiungnya itu suara sayap yang pelan, baru kedengaran kalau udah sedekat kuping. Angin kipas bikin jejak napas buyar, nyamuknya kehilangan arah.
 Kipas membantu, tapi bukan jaminan. Tetap pakai kelambu atau lotion antinyamuk, dan lakukan 3M Plus di rumah untuk mencegah DBD.
 
-Suara narator: ElevenLabs (elevenlabs.io)
-
 #faktaunik #mitosrumahan #nyamuk #kipasangin #mitosataufakta #shorts
 
-**SUDAH DIUPLOAD dan TERJADWAL Selasa 22-12-2026 17.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/sUz0PzvoRS4
+**SUDAH DIUPLOAD dan TERJADWAL Selasa 22-12-2026 17.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/oEieh6NQMQc (v2, suara berlisensi; versi pertama dihapus dari YouTube sebelum tayang)
 
 **Jadwal upload:** usulan Selasa 22-12-2026 17.30 WIB (slot kosong sesudah Tutup aplikasi 3D 05.30). Pilih "not Made for Kids". Upload **`nyamuk-ngiung.mp4`** (asli), bukan `_kecil`.
 
@@ -34,6 +31,6 @@ nyamuk ngiung di kuping, kenapa nyamuk berbunyi di telinga, suara nyamuk, nyamuk
 - Dibuat dari adegan 3D video: `node thumb.js` (pakai GPU otomatis; di Windows set `NODE_PATH` ke `fakta-unik/engine/tools/win/node_modules`).
 
 ## Data pendukung
-- Durasi 64,6 dtk, 1080x1920, 30 fps, 15 shot. Render: `nyamuk-ngiung.mp4` (**upload yang ini**) + `nyamuk-ngiung_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
-- Suara: ElevenLabs "Jonathan Wiratama", eleven_v4, paket gratis (961 kredit), timing kata dari alignment hasil generate.
+- Durasi 63,8 dtk, 1080x1920, 30 fps, 15 shot. Render: `nyamuk-ngiung.mp4` (**upload yang ini**) + `nyamuk-ngiung_kecil.mp4` (hanya untuk dilihat). Tidak di-commit.
+- Suara: ElevenLabs "Jonathan Wiratama", eleven_v4, paket Starter (480 kredit), timing kata dari alignment hasil generate.
 - Tanpa CTA, tanpa taruhan. Sumber fakta: `SUMBER.md`. Jangan bilang "nyamuk nggak bisa terbang lawan angin kipas": angin terutama membuyarkan jejak napas. Jangan bilang nyamuk selalu mengincar kepala (beda per jenis nyamuk).

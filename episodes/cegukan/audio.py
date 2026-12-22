@@ -1,7 +1,7 @@
 # Mitos Rumahan: cegukan harus dikagetin biar hilang? (otot di bawah paru-paru kejang; biasanya berhenti sendiri; cara terakhir yang dapat nama), tanpa CTA.
 # Semua cue dari waktu kata (audio/words_new.json), aturan v6 + aturan SFX 21-12-2026 (pelan, jarang, satu momen = satu bunyi).
 # Suara (audio/vo_raw.mp3): ElevenLabs eleven_v4, voice Jonathan Wiratama (QC3gSHMyKh8m20lGyUNZ), generations_count 1, prompt = audio/prompt.txt
-#   (22-12-2026, PAKET GRATIS, 75,8 dtk mentah, 1004 kredit). Timing kata dari alignment hasil generate (148/148 kata).
+#   (v2 22-12-2026, paket Starter berlisensi komersial, 73,6 dtk mentah, 502 kredit; v1 paket gratis ada di riwayat git). Timing kata dari alignment hasil generate (148/148 kata).
 # Sinkron: tools/sync/tighten.py audio/vo_raw.mp3 --keep .22 --target 66 -> mapwords.py -> snaponset.py -> align_scribe.py.
 from sfx_lib import *
 

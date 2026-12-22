@@ -37,7 +37,7 @@ Prompt suara (`audio/prompt.txt`): angka ditulis dengan huruf (tiga, lima); `mer
 3. Kenapa Kita Bisa Cegukan? #shorts
 
 ## Produksi versi 3D (22-12-2026)
-- Suara: ElevenLabs `eleven_v4`, voice Jonathan Wiratama (`QC3gSHMyKh8m20lGyUNZ`), `generations_count: 1`, **paket gratis** (deskripsi wajib memuat atribusi). 75,8 dtk mentah, 1004 kredit. Timing kata dari alignment hasil generate (148/148 kata).
+- Suara: ElevenLabs `eleven_v4`, voice Jonathan Wiratama (`QC3gSHMyKh8m20lGyUNZ`), `generations_count: 1`, **paket Starter (berlisensi komersial), v2 22-12-2026** (73,6 dtk mentah, 502 kredit; v1 memakai paket gratis, ada di riwayat git, naskah sama persis). Timing kata dari alignment hasil generate (148/148 kata).
 - Sinkron: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66` -> `mapwords.py scribe_raw.json merge.json` -> `snaponset.py scribe_words.json` -> `align_scribe.py scribe_words.json`. `audio/vo.wav` tidak di-commit: buat ulang dengan perintah tighten di atas.
 - SFX: `audio.py` ±61 bunyi, 9,1 per 10 dtk (puncak 11), `cek_sfx.py`: p95 SFX-narator -11 dB, tutup 0%. Bunyi buatan sendiri: `hik` (nada naik cepat lalu berhenti mendadak; nada `R` untuk Rani), `panci`, `tin` (klakson), `huu` (hantu), `seri` (beberapa bunyi berurutan = satu momen).
 - **Aset episode:** `web/cegukan3d.js`: `hikJ`/`hopJ` (sentakan cegukan / lonjakan kaget), `ayunSendok`, `panci3d`, `sendok3d`, `gelas3d`, `hantu3d` (Rani pakai sprei, opsi `face` di lubang mata), `meja3d`, `bangku3d`, `bakso3d` (opsi `loncat`), `jalanSiang3d`, `lampuMerah3d`, `motor3d`, `helm3d`, dan 2D `drawDada` (penampang dada: `kej`, `udara`, `pintu`), `drawGrafik`, `ikonUsaha`, `medali`, `muncratHidung`. Dapur + kulkas berwajah dari `dapur3d.js` + `env_kulkas.js`.

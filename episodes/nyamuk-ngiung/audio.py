@@ -1,7 +1,7 @@
 # Mitos Rumahan: nyamuk sengaja ngiung di kuping? (nyamuk nyari napas dari muka; ngiung = suara sayap yang pelan; angin kipas membuyarkan jejak napas), tanpa CTA.
 # Semua cue dari waktu kata (audio/words_new.json), aturan v6 + aturan SFX 21-12-2026 (pelan, jarang, satu momen = satu bunyi).
 # Suara (audio/vo_raw.mp3): ElevenLabs eleven_v4, voice Jonathan Wiratama (QC3gSHMyKh8m20lGyUNZ), generations_count 1, prompt = script.json digabung
-#   (angka ditulis huruf) (22-12-2026, PAKET GRATIS, 73,4 dtk mentah, 961 kredit). Timing kata dari alignment hasil generate (143/143 kata).
+#   (angka ditulis huruf) (v2 22-12-2026, paket Starter berlisensi komersial, 71,2 dtk mentah, 480 kredit; v1 paket gratis ada di riwayat git). Timing kata dari alignment hasil generate (143/143 kata).
 # Sinkron: tools/sync/tighten.py audio/vo_raw.mp3 --keep .22 --target 66 -> mapwords.py -> snaponset.py -> align_scribe.py.
 from sfx_lib import *
 

@@ -11,7 +11,7 @@ Pembalikan: Rani rekam suaranya sendiri dan ikut nutup kuping, padahal buat Budi
 Tanpa taruhan, tanpa tenggat, tokoh Budi, Rani, Ibu.
 Loop: "Besoknya, sebelum kirim voice note lagi, tetap aja," -> kalimat 0 (frame terakhir = Budi selesai merekam, frame 0 = voice note diputar).
 
-## Naskah (`script.json`, 146 kata, 62,7 dtk sesudah tighten)
+## Naskah (`script.json`, 146 kata, 63,2 dtk sesudah tighten)
 0. Budi dengerin voice note-nya sendiri, terus langsung nutup kuping.
 1. Budi ngomel: "Ini pasti mikrofon HP-nya rusak. Suaraku nggak secempreng ini."
 2. Padahal kata Rani: "Lho, itu kan suaramu. Persis."
@@ -36,8 +36,8 @@ Prompt suara (`audio/prompt.txt`): "HP" ditulis `hape`; `merge.json` mengembalik
 3. Mikrofon HP Bikin Suara Jadi Cempreng? #shorts
 
 ## Produksi versi 3D (22-12-2026)
-- Suara: ElevenLabs `eleven_v4`, voice Jonathan Wiratama (`QC3gSHMyKh8m20lGyUNZ`), `generations_count: 1`, **paket gratis** (boleh dipakai, keputusan pemilik 21-12; deskripsi wajib memuat atribusi). 68,7 dtk mentah, 974 kredit. Timing kata dari alignment hasil generate (146/146 kata).
-- Sinkron: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66` (62,68 dtk, 33 potongan) -> `mapwords.py scribe_raw.json merge.json` -> `snaponset.py scribe_words.json` -> `align_scribe.py scribe_words.json` (146/146). `audio/vo.wav` tidak di-commit: buat ulang dengan perintah tighten di atas.
+- Suara: ElevenLabs `eleven_v4`, voice Jonathan Wiratama (`QC3gSHMyKh8m20lGyUNZ`), `generations_count: 1`, **paket Starter (berlisensi komersial), v2 22-12-2026** (68,9 dtk mentah, 487 kredit; v1 memakai paket gratis, ada di riwayat git, naskah sama persis). Timing kata dari alignment hasil generate (146/146 kata).
+- Sinkron: `tighten.py audio/vo_raw.mp3 --keep .22 --target 66` (63,2 dtk) -> `mapwords.py scribe_raw.json merge.json` -> `snaponset.py scribe_words.json` -> `align_scribe.py scribe_words.json` (146/146). `audio/vo.wav` tidak di-commit: buat ulang dengan perintah tighten di atas.
 - SFX: `audio.py` 38 bunyi, 5,9 per 10 dtk (puncak 9), `cek_sfx.py`: p95 SFX-narator -13 dB, tutup 0%. Bunyi buatan sendiri: `celoteh` (suara ngomong tanpa kata; `cempreng` = pita sempit seperti speaker HP, `False` = berat di kepala), `gema` (HALOOO bergema), `tutupKuping`, `getar` (getaran tulang), `hembus`, `rentetKres`.
 - **Aset episode:** `web/vn3d.js`: `VN` (palet), `isiVN` (layar chat dengan gelembung voice note, mode rekam, tombol kirim), `drawMik`, `gelSuara` (gelombang bunyi `cempreng`/`berat`/`udara`), `drawKepalaP` (penampang kepala 2D: kuping, rumah siput, jalur udara biru putus-putus, jalur tulang oranye), `kerupuk3d`, `KUPING_ARM`. Dipakai ulang: `hp3d.js` + `env_apps.js` (HP 3D dari Tutup aplikasi), `kamar3d.js`, `props3d.js`, `env_kerupuk.js` (`drawKerupuk`).
 - **Shot (13):** kamar 3D (Budi duduk di ranjang dengan HP), lingkaran MIC + pita "DI KEPALA BUDI / DI HP" (1), Rani masuk (2), HP Rani (3), HP Ibu + suara berat (4), Rani rekam lalu nutup kuping (5), Budi mengangguk "PERSIS!" (6), Ibu masuk (7), Budi tutup kuping + gema HALOOO (8), diagram kepala 2D (9-11a), "YANG DIDENGAR ORANG LAIN" (11b), kerupuk KRES vs kres (12), loop (13).
