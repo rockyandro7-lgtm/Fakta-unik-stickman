@@ -17,6 +17,8 @@ Suara narator: ElevenLabs (elevenlabs.io)
 
 #faktaunik #mitosrumahan #nyamuk #kipasangin #mitosataufakta #shorts
 
+**SUDAH DIUPLOAD dan TERJADWAL Selasa 22-12-2026 17.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/sUz0PzvoRS4
+
 **Jadwal upload:** usulan Selasa 22-12-2026 17.30 WIB (slot kosong sesudah Tutup aplikasi 3D 05.30). Pilih "not Made for Kids". Upload **`nyamuk-ngiung.mp4`** (asli), bukan `_kecil`.
 
 ## Tag

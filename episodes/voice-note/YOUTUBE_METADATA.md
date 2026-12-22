@@ -17,6 +17,8 @@ Suara narator: ElevenLabs (elevenlabs.io)
 
 #faktaunik #mitosrumahan #voicenote #suara #mitosataufakta #shorts
 
+**SUDAH DIUPLOAD dan TERJADWAL Rabu 23-12-2026 05.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/YOFZDtCmllM
+
 **Jadwal upload:** usulan Rabu 23-12-2026 05.30 WIB (sesudah Nyamuk ngiung 22-12 17.30). Pilih "not Made for Kids". Upload **`voice-note.mp4`** (asli), bukan `_kecil`.
 
 ## Tag

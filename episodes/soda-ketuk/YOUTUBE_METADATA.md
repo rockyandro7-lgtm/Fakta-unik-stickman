@@ -16,6 +16,8 @@ Suara narator: ElevenLabs (elevenlabs.io)
 
 #faktaunik #mitosrumahan #soda #minuman #mitosataufakta #shorts
 
+**SUDAH DIUPLOAD dan TERJADWAL Rabu 23-12-2026 17.30 WIB** (22-12-2026, judul 1, sampul 9:16, tag, not Made for Kids; komentar pin belum): https://youtube.com/shorts/xXL4ieBxwaE
+
 **Jadwal upload:** usulan Rabu 23-12-2026 17.30 WIB (sesudah Voice note 05.30). Pilih "not Made for Kids". Upload **`soda-ketuk.mp4`** (asli), bukan `_kecil`.
 
 ## Tag
