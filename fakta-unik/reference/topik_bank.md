@@ -160,7 +160,7 @@ Cadangan: kecoak mati selalu telentang (bagus untuk fisika 3D, tapi Q2 lemah dan
 | 3 | Jari keriput kelamaan di air [Perlu cek] | belum ditulis | Bukan karena kulit menyerap air; diatur saraf | cadangan |
 | 4 | Baterai HP dihabisin sampai 0% (lihat tabel di atas) | | | cadangan, beri jarak dari topik HP |
 
-### Rencana 24-12-2026 s.d. 1-1-2027 (17 slot, 2 per hari, 05.30 dan 17.30 WIB; disusun 23-12) - nomor 1-5 SUDAH DIUPLOAD dan TERJADWAL 23-12 (pemilik: "sisanya menyusul per batch"), nomor 6-10 SUDAH DIUPLOAD dan TERJADWAL 23-12, nomor 11-17 SUDAH DIUPLOAD dan TERJADWAL 23-12 23-12 dengan irama gambar v9 (belum diupload)
+### Rencana 24-12-2026 s.d. 1-1-2027 (17 slot, 2 per hari, 05.30 dan 17.30 WIB; disusun 23-12) - nomor 1-5 SUDAH DIUPLOAD dan TERJADWAL 23-12 (pemilik: "sisanya menyusul per batch"), nomor 6-10 SUDAH DIUPLOAD dan TERJADWAL 23-12, nomor 11-17 SUDAH DIUPLOAD dan TERJADWAL 23-12 (irama gambar v9)
 Fakta dicek awal lewat WebSearch 23-12 (cuplikan hasil pencarian); sumber primer tetap dibaca saat produksi. Kelompok diselang-seling. Pembuka mengikuti aturan 22-12: tokoh sedang bergerak di frame 0, tanpa keterangan waktu. Judul dan kalimat 0 masih draf.
 | # | Tayang | Judul (draf) | Kelompok | Kalimat 0 (draf) | Inti jawaban | Catatan fakta |
 |---|---|---|---|---|---|---|
