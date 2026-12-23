@@ -15,7 +15,7 @@ Cara Rani: copot solnya kalau bisa, isi koran bekas yang diremas, ganti tiap kor
 
 #faktaunik #mitosrumahan #sepatubasah #musimhujan #tipsrumah #shorts
 
-**Jadwal upload:** Minggu 3-1-2027 17.30 WIB. Pilih "not Made for Kids". Upload **`sepatu-basah.mp4`** (asli), bukan `_kecil`. Status: **BELUM diupload** (24-12-2026).
+**Jadwal upload:** Minggu 3-1-2027 17.30 WIB. Pilih "not Made for Kids". Upload **`sepatu-basah.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Minggu 3-1-2027 17.30 WIB (24-12-2026, judul 1): https://youtube.com/shorts/GXrsrEXz2YI . Komentar pin tidak dipasang.
 
 ## Tag
 cara mengeringkan sepatu basah, sepatu basah di belakang kulkas, sepatu sekolah basah, keringkan sepatu dengan koran, sepatu bau, sepatu lembap, mengeringkan sepatu tanpa matahari, musim hujan, tips sepatu, fakta unik, mitos rumahan

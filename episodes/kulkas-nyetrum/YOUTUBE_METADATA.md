@@ -15,7 +15,7 @@ Kalau kulkas di rumah nyetrum: berhenti dipegang, cabut colokannya, dan panggil 
 
 #faktaunik #mitosrumahan #kulkas #listrikrumah #tipsrumah #shorts
 
-**Jadwal upload:** Sabtu 2-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`kulkas-nyetrum.mp4`** (asli), bukan `_kecil`. Status: **BELUM diupload** (24-12-2026).
+**Jadwal upload:** Sabtu 2-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`kulkas-nyetrum.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Sabtu 2-1-2027 05.30 WIB (24-12-2026, judul 1): https://youtube.com/shorts/hx8jo_ySGvg . Komentar pin tidak dipasang.
 
 ## Tag
 kulkas nyetrum, kenapa kulkas nyetrum, kulkas nyetrum dikit, kulkas nyetrum saat dipegang, cara mengatasi kulkas nyetrum, kabel arde, grounding listrik, mesin cuci nyetrum, listrik bocor, elcb, bahaya listrik, fakta unik, mitos rumahan

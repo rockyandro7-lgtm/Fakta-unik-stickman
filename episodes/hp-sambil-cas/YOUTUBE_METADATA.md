@@ -15,7 +15,7 @@ Main sambil dicas tetap ada ruginya: panas terus bikin baterai cepat soak, jadi 
 
 #faktaunik #mitosrumahan #hpdicas #casanhp #mitosataufakta #shorts
 
-**Jadwal upload:** Senin 4-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`hp-sambil-cas.mp4`** (asli), bukan `_kecil`. Status: **BELUM diupload** (24-12-2026).
+**Jadwal upload:** Senin 4-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`hp-sambil-cas.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Senin 4-1-2027 05.30 WIB (24-12-2026, judul 1): https://youtube.com/shorts/PNK0PZ92hzI . Komentar pin tidak dipasang.
 
 ## Tag
 main hp sambil dicas, hp dicas sambil dimainin bahaya, hp meledak saat dicas, casan abal abal, charger palsu, casan meleleh, kabel charger rusak, baterai kembung, hp panas saat dicas, baterai cepat soak, fakta unik, mitos rumahan

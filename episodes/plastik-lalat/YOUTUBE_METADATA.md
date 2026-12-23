@@ -15,7 +15,7 @@ Yang bisa langsung dicoba: makanan ditutup tudung saji, sampah diikat dan dibuan
 
 #faktaunik #mitosrumahan #lalat #tipsrumah #mitosataufakta #shorts
 
-**Jadwal upload:** Sabtu 2-1-2027 17.30 WIB. Pilih "not Made for Kids". Upload **`plastik-lalat.mp4`** (asli), bukan `_kecil`. Status: **BELUM diupload** (24-12-2026).
+**Jadwal upload:** Sabtu 2-1-2027 17.30 WIB. Pilih "not Made for Kids". Upload **`plastik-lalat.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Sabtu 2-1-2027 17.30 WIB (24-12-2026, judul 1): https://youtube.com/shorts/GgPZ0E8Z_pU . Komentar pin tidak dipasang.
 
 ## Tag
 plastik isi air usir lalat, cara mengusir lalat, kantong air lalat, lalat di meja makan, kenapa banyak lalat di rumah, lalat takut air, usir lalat alami, tudung saji, lalat di warung, fakta unik, mitos rumahan

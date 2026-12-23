@@ -15,7 +15,7 @@ Tipsnya: isi dulu baru nyalain kompor, api sedang, dapurnya kena angin, pakai su
 
 #faktaunik #mitosrumahan #teflon #dapur #mitosataufakta #shorts
 
-**Jadwal upload:** Minggu 3-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`teflon-baret.mp4`** (asli), bukan `_kecil`. Status: **BELUM diupload** (24-12-2026).
+**Jadwal upload:** Minggu 3-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`teflon-baret.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Minggu 3-1-2027 05.30 WIB (24-12-2026, judul 1): https://youtube.com/shorts/CtJzF3EihIY . Komentar pin tidak dipasang.
 
 ## Tag
 teflon baret, teflon tergores bahaya, teflon baret racun, serpihan teflon tertelan, wajan anti lengket rusak, teflon mengelupas, kapan ganti teflon, bahaya teflon kosong dipanaskan, cara merawat teflon, fakta unik, mitos rumahan
