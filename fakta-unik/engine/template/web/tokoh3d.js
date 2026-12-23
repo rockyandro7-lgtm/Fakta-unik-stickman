@@ -107,7 +107,7 @@ function stick3d(o) {
   } else if (hat === 'chef') {
     G3.add({ mesh: G3.mesh.lathe('chef', [[0, 0], [.75, 0], [.78, .4], [1.05, .55], [1.1, .8], [.8, 1.02], [0, 1.08]]), M: M4.chain(HM, M4.T(0, .62 * hr, 0), M4.S(hr * .78)), col: '#ffffff', line });
   }
-  return { hand, head: M4.pt(HM, [0, 0, 0]), B: BA, HM };
+  return { hand, head: M4.pt(HM, [0, 0, 0]), B: BA, HM, foot: { L: WK(leg.L.foot), R: WK(leg.R.foot) } };
 }
 // rebahan telentang: kepala ke arah -X, wajah menghadap ke atas (+Y), sisi kanan tokoh ke arah -Z (22-12-2026, Nyamuk ngiung)
 const ROT_TELENTANG = M4.mul(M4.RY(Math.PI / 2), M4.RX(-Math.PI / 2));
