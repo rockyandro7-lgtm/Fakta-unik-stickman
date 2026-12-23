@@ -160,6 +160,17 @@ Cadangan: kecoak mati selalu telentang (bagus untuk fisika 3D, tapi Q2 lemah dan
 | 3 | Jari keriput kelamaan di air [Perlu cek] | belum ditulis | Bukan karena kulit menyerap air; diatur saraf | cadangan |
 | 4 | Baterai HP dihabisin sampai 0% (lihat tabel di atas) | | | cadangan, beri jarak dari topik HP |
 
+### Usulan 23-12-2026 (batch sesudah Cegukan, slot kosong mulai Kamis 24-12 17.30; saringan v8) - MENUNGGU PILIHAN PEMILIK
+Fakta dicek awal lewat WebSearch 23-12 (cuplikan hasil pencarian); sumber primer tetap dibaca saat produksi. Pembuka mengikuti aturan 22-12: tokoh sedang bergerak di frame 0, tanpa keterangan waktu.
+| # | Topik | Q1-Q5 | Kalimat 0 (draf) | Inti jawaban | Catatan fakta |
+|---|---|---|---|---|---|
+| 1 | **Ada petir, HP harus dimatiin** (HP/listrik, musim hujan) | ya/ya/ya/sedang/ya | "Budi ngelempar HP-nya jauh-jauh, soalnya di luar ada petir." | Di dalam rumah, HP yang jalan pakai baterai aman; yang bahaya kabelnya. Pembalikan: HP Budi mati tapi masih dicas (bahaya), HP Rani nyala tanpa kabel (aman) | Kuat: CDC + NWS. Hanya berlaku di dalam rumah |
+| 2 | **Kuping dikorek cotton bud tiap hari, malah makin budek** (kebiasaan semua orang) | ya/ya/ya/ya/sedang | "Budi ngorek kuping pakai cotton bud kelima, malah makin budek." | Kotoran kuping terdorong makin dalam; kuping membersihkan diri sendiri keluar | Kuat: panduan AAO-HNS 2017, Harvard Health. "Bukan pengganti saran dokter". Ejaan suara "cotton bud" wajib diuji |
+| 3 | **Tomcat ditepok, besoknya kulit melepuh** (hewan kecil) | ya/ya/ya/ya/ya | "Budi nepok tomcat di lehernya, besoknya lehernya melepuh." | Tomcat tidak menggigit; racunnya di dalam badan, keluar waktu gepeng. Tiup atau pindahkan pakai kertas, cuci sabun | Kuat: Kemenkes, Alodokter. Musim: sumber menyebut pancaroba/panen, jangan klaim "musim hujan" |
+| 4 | **Telur dipecahin ada darahnya, dikira calon anak ayam** (dapur hasil aneh, sejenis Tempe) | ya/ya/ya/ya/sedang | "Budi mecahin telur, eh di dalamnya ada darah." | Pembuluh darah kecil induknya pecah waktu telur dibentuk, bukan calon anak ayam | Kuat: Poultry Extension, K-State. Bercaknya disingkirkan dulu lalu dimasak matang (hindari urusan halal/najis) |
+| 5 | **Jari dikretekin, nanti jarinya gede dan rematik** (uji banding dua tangan) | ya/ya/sedang/tidak/ya | "Jari Budi bunyi KREK sepuluh kali, Ibu langsung teriak." | Seorang dokter mengretek satu tangan saja 50-60 tahun, dua tangannya sama. Studi 2011: radang sendi 18% vs 21% | Sedang: satu studi 1990 menemukan tangan bengkak dan genggaman lemah. Asal bunyi (gelembung gas sendi) BELUM dicek |
+Cadangan: HP panas dimasukin kulkas (mengembun di dalam; Apple + media; kuat, tapi beri jarak dari topik HP lain), uban dicabut satu tumbuh dua (satu akar satu rambut; kuat, Q4 lemah), mimisan malah ndongak (NHS: nunduk, pencet hidung 10-15 menit; kuat, ada gambar darah), duri ikan ditelan pakai nasi kepal (**sumber bertentangan**, jangan dibuat sebelum ada panduan THT).
+
 ## Seri sejarah perang Indonesia (13-11-2026, sudut pandang: taktik)
 Semua [Perlu cek]. Hindari topik sensitif (1965, Timor Timur, konflik Aceh/GAM modern).
 - **Palagan Ambarawa (1945), taktik supit urang Soedirman** (SUDAH DIRENDER 16-11-2026: `episodes/ambarawa/`, 60,6 dtk, jadwal upload 16-11 18.30-19.30 WIB; rencana 15-12 dibatalkan pemilik)
