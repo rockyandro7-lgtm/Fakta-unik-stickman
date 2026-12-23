@@ -183,7 +183,7 @@ Fakta dicek awal lewat WebSearch 23-12 (cuplikan hasil pencarian); sumber primer
 | 17 | Jum 1-1 17.30 | TERJADWAL (`episodes/begadang-lunas/`) **Habis Begadang Dibayar Tidur Seharian, Lunas?** | kebiasaan, musim (tahun baru) | "Budi nabrak pintu, padahal baru bangun tidur 10 jam." | Jam badannya jadi geser; mending bangun nggak jauh dari jam biasa | Sedang: istilah social jet lag dari media; cari sumber primer. "Pusing" BELUM ada sumber |
 Cadangan: mimisan malah ndongak (NHS: nunduk, pencet hidung 10-15 menit; kuat, tapi kesehatan + gambar darah), duri ikan ditelan pakai nasi kepal (**sumber bertentangan**), baterai HP dihabisin sampai 0%, sakit mata nular lewat tatapan.
 
-### Usulan Januari 2027 (disusun 23-12-2026, slot 2-1 s.d. 6-1, 2 per hari) - nomor 1-5 SUDAH DIUPLOAD dan TERJADWAL 24-12 (3D), nomor 6-10 menunggu permintaan pemilik
+### Usulan Januari 2027 (disusun 23-12-2026, slot 2-1 s.d. 6-1, 2 per hari) - nomor 1-5 SUDAH DIUPLOAD dan TERJADWAL 24-12 (3D), nomor 6-10 DITAHAN sampai data 28-12 dibaca (keputusan pemilik 24-12)
 Dasar: snapshot 23-12 di `PERFORMANCE_NOTES.md`. Sejak 14-12, topik "masalah/kerugian nyata di rumah" median 473K, topik "penasaran/kepercayaan" median 47K. Semua usulan dari kelompok pertama. Fakta dicek awal lewat WebSearch 23-12; sumber primer dibaca saat produksi. Slot 7-1 dst. diisi sesudah data 24-12 s.d. 1-1 ada. Format 3D atau 2D diputuskan 28-12 (naskah dan suara sama untuk keduanya).
 | # | Tayang | Judul (draf) | Kelompok | Kalimat 0 (draf) | Inti jawaban | Catatan fakta |
 |---|---|---|---|---|---|---|
