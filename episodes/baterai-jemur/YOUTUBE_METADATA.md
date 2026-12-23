@@ -15,7 +15,7 @@ Jangan jemur, panasin, atau bakar baterai, karena bisa bocor atau pecah. Kalau u
 
 #faktaunik #mitosrumahan #baterai #remotetv #mitosataufakta #shorts
 
-**Jadwal upload:** Minggu 27-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`baterai-jemur.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Minggu 27-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`baterai-jemur.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Minggu 27-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/F5fa7XrOdW4 . Komentar pin tidak dipasang.
 
 ## Tag
 baterai dijemur, baterai remote habis, baterai dijemur bisa nyala lagi, cara baterai awet, baterai bocor, remote tv, baterai AA, baterai jam dinding, mitos baterai, fakta unik, mitos rumahan

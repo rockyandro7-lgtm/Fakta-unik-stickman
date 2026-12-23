@@ -15,7 +15,7 @@ Bagian buah yang ada ulatnya dibuang aja. Kalau sakit perut habis makan buah yan
 
 #faktaunik #mitosrumahan #jambu #lalatbuah #mitosataufakta #shorts
 
-**Jadwal upload:** Minggu 27-12-2026 05.30 WIB (sesudah Kretek jari 26-12 17.30). Pilih "not Made for Kids". Upload **`jambu-ulat.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Minggu 27-12-2026 05.30 WIB (sesudah Kretek jari 26-12 17.30). Pilih "not Made for Kids". Upload **`jambu-ulat.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Minggu 27-12-2026 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/TLgZ8hcSrX0 . Komentar pin tidak dipasang.
 
 ## Tag
 jambu ada ulatnya, ulat jambu biji, jambu mulus isinya ulat, lalat buah, ulat buah loncat, kenapa buah ada ulatnya, bungkus jambu plastik, belatung buah, jambu biji, fakta unik, mitos rumahan

@@ -15,7 +15,7 @@ Bukan pengganti saran dokter. Kalau rambut rontok banyak atau kulit kepalanya lu
 
 #faktaunik #mitosrumahan #uban #rambut #mitosataufakta #shorts
 
-**Jadwal upload:** Selasa 29-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`uban-cabut.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Selasa 29-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`uban-cabut.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Selasa 29-12-2026 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/LrMfOL3_4LQ . Komentar pin tidak dipasang.
 
 ## Tag
 uban dicabut, uban dicabut tumbuh banyak, cabut uban, kenapa rambut beruban, uban tumbuh dua, bahaya cabut uban, uban di usia muda, rambut putih, semir rambut, fakta unik, mitos rumahan

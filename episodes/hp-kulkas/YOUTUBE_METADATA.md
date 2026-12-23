@@ -15,7 +15,7 @@ Kalau HP-nya udah telanjur berembun, matiin, jangan dicas dulu, terus bawa ke te
 
 #faktaunik #mitosrumahan #hp #hppanas #kulkas #mitosataufakta #shorts
 
-**Jadwal upload:** Senin 28-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`hp-kulkas.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Senin 28-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`hp-kulkas.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Senin 28-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/OixX0WqFhSw . Komentar pin tidak dipasang.
 
 ## Tag
 hp panas, hp panas dimasukin kulkas, cara mendinginkan hp, hp cepat panas, hp masuk freezer, kamera hp berembun, kamera hp buram, hp panas saat main game, hp konslet, fakta unik, mitos rumahan

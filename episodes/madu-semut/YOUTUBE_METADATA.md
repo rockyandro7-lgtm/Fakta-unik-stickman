@@ -15,7 +15,7 @@ Madu jangan dikasih ke bayi di bawah 1 tahun.
 
 #faktaunik #mitosrumahan #madu #semut #mitosataufakta #shorts
 
-**Jadwal upload:** Senin 28-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`madu-semut.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Senin 28-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`madu-semut.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Senin 28-12-2026 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/w3M_oGnk3MU . Komentar pin tidak dipasang.
 
 ## Tag
 madu asli disemutin, madu palsu, ciri madu asli, madu dikerubungi semut, cara bedain madu asli dan palsu, semut madu, izin edar madu, madu asli atau palsu, fakta madu, fakta unik, mitos rumahan
