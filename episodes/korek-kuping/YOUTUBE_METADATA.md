@@ -15,7 +15,7 @@ Bukan pengganti saran dokter. Kalau kuping mampet, nyeri, atau keluar cairan, pe
 
 #faktaunik #mitosrumahan #telinga #korekkuping #mitosataufakta #shorts
 
-**Jadwal upload:** Jumat 25-12-2026 05.30 WIB (sesudah Petir 24-12 17.30). Pilih "not Made for Kids". Upload **`korek-kuping.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload.
+**Jadwal upload:** Jumat 25-12-2026 05.30 WIB (sesudah Petir 24-12 17.30). Pilih "not Made for Kids". Upload **`korek-kuping.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Jumat 25-12-2026 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/xyJAY2JE-Ws . Komentar pin belum.
 
 ## Tag
 korek kuping, cotton bud, kotoran telinga, telinga mampet, cara membersihkan telinga, kuping budek, bahaya korek kuping, telinga gatal, fakta tubuh manusia, fakta unik, mitos rumahan

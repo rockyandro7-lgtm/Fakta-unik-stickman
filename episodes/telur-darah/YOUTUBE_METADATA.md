@@ -15,7 +15,7 @@ Kalau telurnya bau busuk atau warnanya aneh, jangan dimakan.
 
 #faktaunik #mitosrumahan #telur #dapur #mitosataufakta #shorts
 
-**Jadwal upload:** Sabtu 26-12-2026 05.30 WIB (sesudah Tomcat 25-12 17.30). Pilih "not Made for Kids". Upload **`telur-darah.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload.
+**Jadwal upload:** Sabtu 26-12-2026 05.30 WIB (sesudah Tomcat 25-12 17.30). Pilih "not Made for Kids". Upload **`telur-darah.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Sabtu 26-12-2026 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/pBZHHS6a9Ns . Komentar pin belum.
 
 ## Tag
 telur ada darahnya, bercak darah di telur, telur berdarah, telur ayam negeri, calon anak ayam, telur dibuahi, ayam bertelur tanpa jago, telur aman dimakan, fakta telur, fakta unik, mitos rumahan

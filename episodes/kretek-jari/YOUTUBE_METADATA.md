@@ -15,7 +15,7 @@ Bukan pengganti saran dokter. Kalau jarinya sakit, bengkak, atau kaku, jangan di
 
 #faktaunik #mitosrumahan #kretekjari #tubuhmanusia #mitosataufakta #shorts
 
-**Jadwal upload:** Sabtu 26-12-2026 17.30 WIB (sesudah Telur berdarah 26-12 05.30). Pilih "not Made for Kids". Upload **`kretek-jari.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload.
+**Jadwal upload:** Sabtu 26-12-2026 17.30 WIB (sesudah Telur berdarah 26-12 05.30). Pilih "not Made for Kids". Upload **`kretek-jari.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Sabtu 26-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/yCg9XfOwuuk . Komentar pin belum.
 
 ## Tag
 kretek jari, bunyi jari krek, jari dikretekin, rematik, kretek jari bahaya, kenapa jari bunyi, sendi jari, bunyi sendi, fakta tubuh manusia, fakta unik, mitos rumahan

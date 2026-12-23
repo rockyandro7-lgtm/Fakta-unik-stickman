@@ -12,3 +12,6 @@ episodes/*/audio/*.wav
 node_modules/
 .tools/
 episodes/*/build.log
+
+# Salinan video untuk dipilih saat upload (hard link), tidak pernah di-commit
+episodes/_upload/
