@@ -15,7 +15,7 @@ Bukan pengganti saran dokter. Kalau batuknya lama, demam, atau sesak napas, sege
 
 #faktaunik #mitosrumahan #kipasangin #parubasah #mitosataufakta #shorts
 
-**Jadwal upload:** Jumat 1-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`kipas-paru.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Jumat 1-1-2027 05.30 WIB. Pilih "not Made for Kids". Upload **`kipas-paru.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Jumat 1-1-2027 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/cnbZF64IRS8 . Komentar pin tidak dipasang.
 
 ## Tag
 tidur pakai kipas angin, paru-paru basah, kipas angin bikin paru-paru basah, penyebab paru-paru basah, bahaya kipas angin, bersihin kipas angin, debu kipas, batuk habis tidur pakai kipas, angin malam, fakta unik, mitos rumahan

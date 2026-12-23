@@ -15,7 +15,7 @@ Yang paling ngaruh itu 3M Plus: kuras, tutup, daur ulang, plus cegah gigitan. Wa
 
 #faktaunik #mitosrumahan #nyamuk #fogging #mitosataufakta #shorts
 
-**Jadwal upload:** Kamis 31-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`fogging-nyamuk.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Kamis 31-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`fogging-nyamuk.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Kamis 31-12-2026 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/Tc9W_n8FZpw . Komentar pin tidak dipasang.
 
 ## Tag
 fogging nyamuk, habis fogging nyamuk masih banyak, jentik nyamuk, cara basmi jentik, 3M plus, nyamuk demam berdarah, bak mandi jentik, nyamuk balik lagi, DBD, fakta unik, mitos rumahan

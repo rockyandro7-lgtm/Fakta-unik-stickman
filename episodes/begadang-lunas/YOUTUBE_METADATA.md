@@ -15,7 +15,7 @@ Bukan pengganti saran dokter. Kalau susah tidurnya berminggu-minggu, periksa ke 
 
 #faktaunik #mitosrumahan #begadang #tahunbaru #mitosataufakta #shorts
 
-**Jadwal upload:** Jumat 1-1-2027 17.30 WIB (hari sesudah begadang tahun baru). Pilih "not Made for Kids". Upload **`begadang-lunas.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Jumat 1-1-2027 17.30 WIB (hari sesudah begadang tahun baru). Pilih "not Made for Kids". Upload **`begadang-lunas.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Jumat 1-1-2027 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/ZHMzCglWCIM . Komentar pin tidak dipasang.
 
 ## Tag
 habis begadang, begadang dibayar tidur, tidur seharian setelah begadang, susah tidur malam, jam tidur berantakan, cara balikin jam tidur, jam badan, utang tidur, begadang tahun baru, fakta unik, mitos rumahan

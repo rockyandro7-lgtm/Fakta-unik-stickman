@@ -15,7 +15,7 @@ Umpan rayap butuh waktu berminggu-minggu sampai berbulan-bulan. Ikuti petunjuk d
 
 #faktaunik #mitosrumahan #rayap #antirayap #mitosataufakta #shorts
 
-**Jadwal upload:** Selasa 29-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`rayap-semprot.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Selasa 29-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`rayap-semprot.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Selasa 29-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/2C_cb_0CAgc . Komentar pin tidak dipasang.
 
 ## Tag
 rayap, cara basmi rayap, rayap balik lagi, umpan rayap, sarang rayap, ratu rayap, kayu dimakan rayap, pintu kropos, anti rayap, fakta unik, mitos rumahan

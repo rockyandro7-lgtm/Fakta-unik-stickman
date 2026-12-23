@@ -15,7 +15,7 @@ Yang perlu dikurangin itu gorengannya. Kalau perut sering sakit habis makan yang
 
 #faktaunik #mitosrumahan #gorengan #esteh #mitosataufakta #shorts
 
-**Jadwal upload:** Rabu 30-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`gorengan-es.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Rabu 30-12-2026 05.30 WIB. Pilih "not Made for Kids". Upload **`gorengan-es.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Rabu 30-12-2026 05.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/FuV2JFzvvm0 . Komentar pin tidak dipasang.
 
 ## Tag
 gorengan minum es, lemak beku di perut, minum es setelah makan gorengan, es teh gorengan, mitos minum es, minyak goreng beku, lemak membeku, makan berlemak minum es, fakta unik, mitos rumahan

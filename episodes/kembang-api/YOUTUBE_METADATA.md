@@ -15,7 +15,7 @@ Kalau mati: jangan ditengok, jangan disulut lagi. Mundur, tunggu 20 menit, baru 
 
 #faktaunik #mitosrumahan #kembangapi #tahunbaru #mitosataufakta #shorts
 
-**Jadwal upload:** Kamis 31-12-2026 17.30 WIB (WAJIB tanggal ini, malam tahun baru). Pilih "not Made for Kids". Upload **`kembang-api.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Kamis 31-12-2026 17.30 WIB (WAJIB tanggal ini, malam tahun baru). Pilih "not Made for Kids". Upload **`kembang-api.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Kamis 31-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/aTeP2iIelvw . Komentar pin tidak dipasang.
 
 ## Tag
 kembang api tidak menyala, kembang api gagal meledak, bahaya kembang api, kembang api tahun baru, malam tahun baru, tips aman kembang api, sumbu kembang api, petasan mati, fakta unik, mitos rumahan

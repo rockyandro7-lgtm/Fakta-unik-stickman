@@ -15,7 +15,7 @@ Nonton kedeketan tetap bisa bikin mata capek. Kalau anak maju terus atau sering 
 
 #faktaunik #mitosrumahan #mataminus #nontontv #mitosataufakta #shorts
 
-**Jadwal upload:** Rabu 30-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`tv-dekat.mp4`** (asli), bukan `_kecil`. Status: BELUM diupload (23-12-2026).
+**Jadwal upload:** Rabu 30-12-2026 17.30 WIB. Pilih "not Made for Kids". Upload **`tv-dekat.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Rabu 30-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/ODD9-kLnpus . Komentar pin tidak dipasang.
 
 ## Tag
 nonton tv terlalu dekat, tv dekat bikin mata rusak, mata minus, ciri mata minus anak, anak nonton tv dekat, kenapa mata burem, mata capek, periksa mata anak, kacamata, fakta unik, mitos rumahan
