@@ -687,3 +687,31 @@ Mi lilin 40.622 (tayang 05.30, ±16,5 jam), Kutu rambut 31.385 (tayang 17.30, ±
 
 **Dugaan penyebab stayed rendah (perbandingan gambar detik 0-3, sampel kecil):** Ketindihan dan Nyamuk ngiung sama-sama dibuka dengan Budi **rebahan diam** di kamar gelap, muka datar. Di Nyamuk ngiung aksi pertama (tepok kuping) baru di detik 4,5 dan kalimat 0 dimulai dengan keterangan waktu ("Jam 1 malam,"). HP dicas juga malam dan gelap tetapi Budi sedang mencabut kabel di frame 0 (stayed 85%), jadi masalahnya diam, bukan gelap.
 **Aturan baru:** frame 0 = tokoh SEDANG melakukan sesuatu (tangan/benda bergerak), bukan rebahan atau menatap; aksi terkuat dari kalimat 1 ditarik ke detik 0; jangan buka dengan keterangan waktu.
+
+## Snapshot 23-12-2026, 23.20 WIB (Studio lewat Chrome): empat video 3D pertama + pola topik
+Lifetime channel (data sampai 22-12 waktu Pasifik): **20.849.080 views, 10.910.178 engaged, stayed 84,1%, APV 89,3%, +17.028 subs.** Views per hari turun dari 2,1 juta (17-18 Des) ke 1,3 juta (19-20), 960K (21), 613K (22).
+
+**Video 3D yang sudah tayang (angka live):**
+| Video | Tayang | Umur | Views | Stayed | APV | Like |
+|---|---|---|---|---|---|---|
+| Tutup aplikasi | 22-12 05.30 | 42 jam | 176,9K | 80,7% | 91,4% | 1,6K |
+| Nyamuk ngiung | 22-12 17.30 | 30 jam | 38,3K | 71,8% | 80,6% | 446 |
+| Voice note | 23-12 05.30 | 18 jam | 31,3K | 81,2% | 90,2% | 787 |
+| Soda diketuk | 23-12 17.30 | 6 jam | 28,4K (60 menit terakhir 323) | 81,0% | - | 591 |
+
+**Dibandingkan dengan 2D pada umur yang sama** (hari Studio berganti 15.00 WIB, jadi video 05.30 dibaca di jam ke-9,5 dan video 17.30 di jam ke-21,5):
+| Slot | 2D (8 video, 14-21 Des) | Median 2D | 3D |
+|---|---|---|---|
+| 05.30, jam ke-9,5 | Mi lilin 30K, Kejatuhan cicak 49K, Mesin cuci 82K, Tempe 155K, Lalat kamar mandi 162K, Kutu beras 321K, HP beras 326K, HP dicas 1.061K | 158K | Tutup aplikasi 139K, Voice note 27K |
+| 17.30, jam ke-21,5 | Tikus 32K, Ketindihan 42K, Micin 63K, Ular 97K, Tokek 101K, Odol 169K, Jeglek 184K, Kutu rambut 793K | 99K | Nyamuk ngiung 38K |
+Belum ada video 3D di atas median 2D. **Belum bisa disimpulkan 3D penyebabnya**: tiga yang sepi juga bertopik "penasaran" (lihat bawah). Retensi 3D tidak bermasalah: Tutup aplikasi 99/91/82% di 25/50/75% durasi, HP beras (2D, 1,09 jt) 90/83/76%. Komentar soal 3D hanya dua dan netral ("Pertama 3D", "3d").
+
+**Pola topik sejak 14-12 (20 video; dikelompokkan SESUDAH melihat hasil, jadi masih dugaan):**
+- **Masalah/kerugian nyata di rumah penonton** (HP dicas 4,93 jt, Ular 2,11 jt, Kutu rambut 1,19 jt, Kutu beras 1,10 jt, HP beras 1,09 jt, Lalat kamar mandi 473K, Tempe 459K, Jeglek 304K, Odol 218K, Tutup aplikasi 175K, Mesin cuci 128K): median 473K, terendah 128K.
+- **Rasa penasaran/kepercayaan** (Tokek 135K, Micin 90K, Mi lilin 87K, Kejatuhan cicak 79K, Ketindihan 47K, Tikus 43K, Nyamuk ngiung 38K, Voice note 31K, Soda 28K): median 47K, tertinggi 135K.
+- Bukan jaminan: sebelum 14-12 Ekor cicak (penasaran) 1,08 jt, sedangkan Kulkas, Magic com, Motor (kebiasaan) hanya 31-35K.
+- **Uji dugaan:** dari 17 video terjadwal, menurut pola ini Cegukan, Kretek jari, Uban, dan Begadang akan di bawah yang lain. Cek sesudah masing-masing 48 jam.
+
+**Aturan keputusan 3D vs 2D (usulan, cek 28-12):** lihat video 3D bertopik "masalah nyata" (Petir, Korek kuping, Tomcat, Telur berdarah, Jambu, Baterai). Kalau mayoritas masih di bawah 158K (jam ke-9,5, slot 05.30) atau 99K (jam ke-21,5, slot 17.30), kembali ke 2D untuk Januari atau bagi dua. Kalau di atas, teruskan 3D.
+
+**Monetisasi (tab Earn, dibaca 23-12):** 13.869 subs, **8,8 juta qualified Shorts views (data 18-12)** dari 10 juta. Angka engaged lifetime sampai 18-12 = 8,80 juta, jadi qualified hampir sama dengan engaged. Engaged sesudahnya: 19-12 660K, 20-12 659K, 21-12 479K, 22-12 308K, jadi **10 juta kemungkinan sudah lewat pada 20-12** dan baru tampil di tab Earn sekitar 25-12 (data tertinggal ±5 hari). Sesudah itu YouTube masih meninjau channel.

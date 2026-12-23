@@ -40,6 +40,7 @@ Tulis jawaban untuk lima pertanyaan ini di `NASKAH.md`. Lolos bila 1, 2, 3 "ya" 
 5. **Ada tontonan aneh yang ingin dilihat ulang/ditunjukkan ke orang lain?** Ekor cicak joget, sayap laron copot, minyak meletup.
 
 **Koreksi 14-12-2026 (lihat snapshot 14-12 di `PERFORMANCE_NOTES.md`):** hewan kecil di rumah sekarang 4 dari 7 tembus 100K (Lalat 66K, Cicak nempel 33K, Kecoak 29K), alat listrik 2 dari 4 (Kulkas dan Magic com 31K), dapur hasil aneh 4 dari 5. Tidak ada kelompok yang dijamin, jadi **sebar satu batch ke beberapa kelompok**, jangan menumpuk satu kelompok, dan jangan membuat lanjutan langsung dari video hit.
+**Tambahan 23-12-2026 (dugaan dari 20 video sejak 14-12, dikelompokkan sesudah melihat hasil):** topik "masalah/kerugian nyata di rumah penonton" (HP rusak, ular masuk, kutuan, beras berkutu, listrik jeglek) median 473K dan tidak ada yang di bawah 128K; topik "penasaran/kepercayaan" (voice note, soda, ketindihan, tikus keju) median 47K dan tidak ada yang di atas 135K. Jadi pertanyaan 4 (rugi nyata) sebaiknya "ya", bukan pilihan. Bukan jaminan (Kulkas, Magic com, Motor tetap ±31-35K; Ekor cicak 1,08 jt). Lihat snapshot 23-12 di `PERFORMANCE_NOTES.md`.
 Urutan lama (11-12): Prioritas kelompok sampai ada data baru: **hewan kecil di rumah** > **alat listrik rumah** > **dapur dengan hasil aneh yang kelihatan**.
 Hindari dapur/cucian prosedur, hewan peliharaan, mitos luar negeri, sejarah.
 
