@@ -97,12 +97,12 @@ function stick3d(o) {
     const top = -.19, q = (a, c, b, n = 9) => { const r = []; for (let i = 0; i <= n; i++) { const u = i / n; r.push([(1 - u) * (1 - u) * a[0] + 2 * (1 - u) * u * c[0] + u * u * b[0], (1 - u) * (1 - u) * a[1] + 2 * (1 - u) * u * c[1] + u * u * b[1]]); } return r; };
     const c1 = q([-.05, top + .012], [-.06, top - .09], [0, top - .1]).concat(q([0, top - .1], [.02, top - .04], [.02, top + .01]).slice(1));
     const c2 = q([0, top + .008], [.06, top - .08], [.1, top - .06]).concat(q([.1, top - .06], [.07, top - .02], [.05, top + .02]).slice(1));
-    [[c1, .012], [c2, -.012]].forEach(([c, z], i) => G3.add({ mesh: G3.mesh.path('tuft' + i, c.map(([x, y]) => [x * s, -y * s, z * s]), .0085 * s), M: HM, col: ink, recv: false }));
+    [[c1, .012], [c2, -.012]].forEach(([c, z], i) => G3.add({ mesh: G3.mesh.path('tuft' + i, c.map(([x, y]) => [x * s, -y * s, z * s]), .0085 * s), M: HM, col: o.tuftCol || ink, line: o.tuftCol ? .007 : 0, recv: false }));   // o.tuftCol / o.hair = warna rambut (tokoh tua)
   } else if (hat === 'rani') {
     // tudung rambut + poni (batas depan tinggi, belakang rendah), kuncir di belakang + jepit kuning
     const capM = G3.mesh.cap('rani', ph => { const b = (1 - Math.cos(ph)) / 2; return 1.02 + .95 * Math.pow(b, 1.25) + .08 * Math.sin(ph * 5) * Math.max(0, Math.cos(ph)); });
-    G3.add({ mesh: capM, M: M4.mul(HM, M4.S(hr * 1.055)), col: TK3.hair, line, rim: .15 });
-    G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(HM, M4.T(0, -.2 * hr, -1.28 * hr), M4.RX(.45), M4.S(.3 * hr, .62 * hr, .3 * hr)), col: TK3.hair, line, rim: .15 });
+    G3.add({ mesh: capM, M: M4.mul(HM, M4.S(hr * 1.055)), col: o.hair || TK3.hair, line, rim: .15 });
+    G3.add({ mesh: G3.mesh.sphere(), M: M4.chain(HM, M4.T(0, -.2 * hr, -1.28 * hr), M4.RX(.45), M4.S(.3 * hr, .62 * hr, .3 * hr)), col: o.hair || TK3.hair, line, rim: .15 });
     G3.add({ mesh: G3.mesh.rbox(.36 * hr, .16 * hr, .2 * hr, .05 * hr), M: M4.chain(HM, M4.T(0, .3 * hr, -1.02 * hr), M4.RX(.5)), col: TK3.clip, line: line * .8 });
   } else if (hat === 'chef') {
     G3.add({ mesh: G3.mesh.lathe('chef', [[0, 0], [.75, 0], [.78, .4], [1.05, .55], [1.1, .8], [.8, 1.02], [0, 1.08]]), M: M4.chain(HM, M4.T(0, .62 * hr, 0), M4.S(hr * .78)), col: '#ffffff', line });
