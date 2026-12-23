@@ -15,7 +15,7 @@ Ini khusus di dalam rumah. Kalau lagi di luar, segera berteduh. Cabut casan sebe
 
 #faktaunik #mitosrumahan #petir #hp #mitosataufakta #shorts
 
-**Jadwal upload:** Kamis 24-12-2026 17.30 WIB (sesudah Cegukan 24-12 05.30). Pilih "not Made for Kids". Upload **`petir-hp.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Kamis 24-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/2RWBFAlk21U . Komentar pin belum.
+**Jadwal upload:** Kamis 24-12-2026 17.30 WIB (sesudah Cegukan 24-12 05.30). Pilih "not Made for Kids". Upload **`petir-hp.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Kamis 24-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/2RWBFAlk21U . Komentar pin tidak dipasang (keputusan pemilik 23-12).
 
 ## Tag
 petir, hp saat petir, main hp saat petir, hp disambar petir, ngecas hp saat petir, hujan petir, bahaya petir, colokan listrik, fakta petir, fakta unik, mitos rumahan

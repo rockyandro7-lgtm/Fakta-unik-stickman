@@ -15,7 +15,7 @@ Bukan pengganti saran dokter. Kalau kena mata, segera bilas dengan air mengalir 
 
 #faktaunik #mitosrumahan #tomcat #serangga #mitosataufakta #shorts
 
-**Jadwal upload:** Jumat 25-12-2026 17.30 WIB (sesudah Kuping 25-12 05.30). Pilih "not Made for Kids". Upload **`tomcat.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Jumat 25-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/pC6YSqtP2-s . Komentar pin belum.
+**Jadwal upload:** Jumat 25-12-2026 17.30 WIB (sesudah Kuping 25-12 05.30). Pilih "not Made for Kids". Upload **`tomcat.mp4`** (asli), bukan `_kecil`. Status: SUDAH DIUPLOAD dan TERJADWAL Jumat 25-12-2026 17.30 WIB (23-12-2026, judul 1): https://youtube.com/shorts/pC6YSqtP2-s . Komentar pin tidak dipasang (keputusan pemilik 23-12).
 
 ## Tag
 tomcat, serangga tomcat, digigit tomcat, luka tomcat, racun tomcat, kulit melepuh, cara mengatasi tomcat, tomcat di rumah, serangga berbahaya, fakta unik, mitos rumahan
