@@ -42,3 +42,33 @@ function kartu3(key, M, w, h, pw, ph, draw, o = {}) { const tx = G3.tex(key, pw,
 // tanda silang / centang bundar di layar
 const silangS = (ctx, x, y, r, k) => { if (k <= 0) return; scr(ctx, c => { c.translate(x, y); const s = backOut(clamp(k)); c.scale(s, s); drawX(c, 0, 0, r, 1); }); };
 const centangS = (ctx, x, y, r, k) => { if (k <= 0) return; scr(ctx, c => { c.translate(x, y); const s = backOut(clamp(k)); c.scale(s, s); drawCheck(c, 0, 0, r, 1); }); };
+
+// ===== IRAMA GAMBAR v9 (23-12-2026, permintaan pemilik: shot, pergantian adegan, dan gerak kamera lebih banyak; lihat reference/irama-gambar-v9.md) =====
+// potong(t, segs, tEnd): satu adegan 3D dipotong jadi beberapa gambar, kamera selalu bergerak.
+// segs = [[t0, A, B?, o?], ...]; A, B = [ex, ey, ez, ax, ay, az, fov] atau fungsi(t) -> itu (kamera mengikuti benda). B kosong = maju pelan 7%.
+// o: { e: easing A->B (bawaan lurus), hentak: [waktu] (kamera menyentak maju di kata kunci), goyang: [waktu], amp, roll: [a, b], tangan: kuat goyang tangan, maju: skala jarak akhir }
+// Semua t0 dicatat di IRAMA; alat tools/win/cek_irama.js menghitung jumlah gambar, rata-rata, dan jeda terpanjang.
+const IRAMA = window.IRAMA = new Set();
+const dorong = (A, k = .93) => [lerp(A[3], A[0], k), lerp(A[4], A[1], k), lerp(A[5], A[2], k), A[3], A[4], A[5], A[6]];
+const hentakK = (t, hits) => { let k = 0; for (const h of hits || []) { const d = t - h; if (d >= 0 && d < .7) k = Math.max(k, d < .09 ? d / .09 : Math.pow(1 - (d - .09) / .61, 2)); } return k; };
+function potong(t, segs, tEnd) {
+  for (const s of segs) IRAMA.add(+s[0].toFixed(3));
+  let i = 0; while (i + 1 < segs.length && t >= segs[i + 1][0]) i++;
+  const [t0, A0, B0, o = {}] = segs[i], t1 = i + 1 < segs.length ? segs[i + 1][0] : tEnd, d = t - t0, val = v => typeof v === 'function' ? v(t) : v;
+  const A = val(A0), B = B0 ? val(B0) : dorong(A, o.maju || .93), q = clamp(d / Math.max(.05, t1 - t0)), c = lerpA(A, B, o.e ? o.e(q) : q);
+  // mendarat: 0,25 dtk pertama kamera masih menyelesaikan gerakan; lalu goyang tangan halus + sentakan di kata kunci
+  const land = i || o.darat ? .05 * Math.pow(1 - clamp(d / .25), 2) : 0, k = 1 + land - .1 * hentakK(t, o.hentak), at = [c[3], c[4], c[5]], eye = V3.add(at, V3.mul(V3.sub([c[0], c[1], c[2]], at), k)), L = V3.len(V3.sub(eye, at)), h = (o.tangan == null ? 1 : o.tangan) * .0038 * L, u = t + 40 + i * 3.7;
+  eye[0] += h * (Math.sin(u * 1.7) + .6 * Math.sin(u * 2.9 + 1)); eye[1] += h * (Math.sin(u * 1.3 + 2) + .5 * Math.sin(u * 3.1));
+  const cam = { eye, at, fov: c[6] || 40, shCenter: [at[0], .9, -.5], roll: o.roll ? lerp(o.roll[0], o.roll[1], ease3(q)) : 0 };
+  return o.goyang ? goyang(cam, t, o.goyang, o.amp || .02) : cam;
+}
+// kamera menatap (x, y, z) dari jarak d; az = ke samping, el = ketinggian. Ukuran: d 1,2 sisipan | 1,8 dekat | 2,6 sedang | 3,6 lebar
+const lht = (x, y, z, d, az = 0, el = .06, fov = 40) => orbZ([x, y, z], d, az, el, fov);
+// easing untuk potong(): gerak besar terjadi di antara waktu a..b saja, sisanya merayap pelan. Pakai { e: geserDi(t0, t1, a, b) }
+const geserDi = (t0, t1, a, b) => q => .16 * q + .84 * ease3(inv(a, b, lerp(t0, t1, q)));
+// kepulan debu 2D di titik dunia p, k 0..1 umur
+function debu(ctx, p, k, o = {}) { if (k <= 0 || k >= 1) return; const a = G3.project(p), z = 2.4 / Math.max(.4, a[2]) * (o.s || 1), n = o.n || 9, R = rng(o.seed || 6); scr(ctx, c => { for (let i = 0; i < n; i++) { const an = Math.PI + (i / (n - 1)) * Math.PI, v = (150 + R() * 230) * z * easeOut(k); uap(c, a[0] + Math.cos(an) * v * 1.25, a[1] + Math.sin(an) * v * .5, (70 + R() * 60) * z * (.5 + k * .7), (o.a || .75) * (1 - k), o.col || '240,226,204'); } }); }
+// bidikan tokoh berdiri: puncak kepala selalu di bawah label (y layar ±380), berapa pun jaraknya. dy = geser bidikan
+const bdk = (x, z, d, az = 0, el = .04, dy = 0) => lht(x, 1.44 - .22 * d + dy, z, d, az, el);
+// kaburkan gambar yang sudah ada di layar (px). Dipakai untuk mata minus / silau
+function kaburS(ctx, px) { if (px < .5) return; scr(ctx, c => { c.filter = `blur(${px.toFixed(1)}px)`; c.drawImage(c.canvas, -12, -20, W + 24, H + 40); c.filter = 'none'; }); }

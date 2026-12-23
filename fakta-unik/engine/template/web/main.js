@@ -58,6 +58,8 @@ function blit(src, dx, blur) {
 const XT_DEF = { dissolve: .14, portal: .4, match: .34, spin: .22 };
 const xtOf = sh => sh && XT_DEF[sh.tr] ? (sh.xt || XT_DEF[sh.tr]) : 0;
 const buf2 = document.createElement('canvas'); buf2.width = W; buf2.height = H; const bctx2 = buf2.getContext('2d');
+// radius bukaan: r, atau dari w/h, atau bawaan d (tanpa ini zoomOut {x, y} saja membuat skala NaN: gambar bergeser dan menyisakan pita hitam)
+const regR = (o, d) => o.r || (o.w ? Math.hypot(o.w, o.h) / 2 : d);
 function regionK(r) { return Math.hypot(W, H) / 2 / Math.max(8, r) * 1.05; }
 function drawScaled(src, cx, cy, k, q, rot = 0, alpha = 1, blurPx = 0) {
   // skala k di sekitar (cx,cy); titik itu bergeser ke tengah layar sebanding q (0..1); putar rot
@@ -71,20 +73,20 @@ function compositeX(X, t) {
   out.fillStyle = '#000'; out.fillRect(0, 0, W, H);
   if (X.tr === 'dissolve') { drawScaled(buf, W / 2, H / 2, 1, 0); drawScaled(buf2, W / 2, H / 2, 1, 0, 0, ease(p)); return; }
   if (X.tr === 'portal') {
-    const o = A.zoomOut || { x: W / 2, y: H / 2, r: 200 }, rr = o.r || Math.hypot(o.w, o.h) / 2;
+    const o = A.zoomOut || { x: W / 2, y: H / 2, r: 200 }, rr = regR(o, 200);
     const Ka = Math.max(1.5, o.w ? Math.max(W / o.w, H / o.h) * 1.02 : regionK(rr)); // skala saat bukaan menutup layar
     const e = p * (.7 + .3 * p), k = Math.pow(Ka, e), cx = lerp(o.x, W / 2, e), cy = lerp(o.y, H / 2, e);
     drawScaled(buf, o.x, o.y, k, e, 0, 1, 0);
     out.save(); out.setTransform(1, 0, 0, 1, 0, 0); out.beginPath();
     if (o.w) out.rect(cx - o.w / 2 * k, cy - o.h / 2 * k, o.w * k, o.h * k); else out.arc(cx, cy, rr * k, 0, TAU);
-    out.clip(); out.globalAlpha = sstepX(inv(0, .2, p)); const kb = k / Ka; out.translate(cx, cy); out.scale(kb, kb); out.translate(-W / 2, -H / 2); out.drawImage(buf2, 0, 0); out.restore();
+    out.clip(); out.globalAlpha = sstepX(inv(0, .2, p)); const kb = o.w ? k / Ka : Math.min(1, rr * k / (Math.min(W, H) / 2)) * (1 + 2 * Math.max(Math.abs(cx - W / 2) / W, Math.abs(cy - H / 2) / H)); /* lingkaran: isi menutup seluruh bukaan (iris) */ out.translate(cx, cy); out.scale(kb, kb); out.translate(-W / 2, -H / 2); out.drawImage(buf2, 0, 0); out.restore();
     return;
   }
   if (X.tr === 'match') {
     // keluar: menembus area zoomOut (jendela, mulut meriam, lingkaran) sampai memenuhi layar;
     // masuk: mulai dari area zoomIn yang memenuhi layar lalu mundur ke framing normal. Bentuk yang sama = match cut.
     const o = A.zoomOut || { x: W / 2, y: H / 2, r: 160 }, n = Bs.zoomIn || { x: W / 2, y: H / 2, r: 160 };
-    const Ka = regionK(o.r), Kb = regionK(n.r);
+    const Ka = regionK(regR(o, 220)), Kb = regionK(regR(n, 220));
     // kalibrasi referensi: puncak zoom ~7-10%/frame -> easing kuadrat (bukan kubik); biarkan SHOT mendorong kamera
     // sampai bukaan mengisi ~50% layar, transisi hanya menyelesaikan sisanya
     if (p < .5) { const q = p / .5, e = q * q, k = Math.pow(Ka, e); drawScaled(buf, o.x, o.y, k, e, 0, 1, e * 8); }
