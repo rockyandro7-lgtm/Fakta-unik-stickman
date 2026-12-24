@@ -1,0 +1,120 @@
+// ---------- Mitos Rumahan: "Mimisan, kepalanya harus ndongak?" (3D, ~59 dtk, tanpa CTA, irama v9) ----------
+// Bentuk cerita ke-73 "sekelas jadi dokter": sekelas nyuruh ndongak -> kelihatan berhenti -> ditelan terus, ijo, mual -> begitu nunduk netes lagi.
+// Jawaban: darahnya cuma pindah jalur ke tenggorokan. Yang bener duduk, nunduk dikit, pencet bagian empuk 10 menit. Loop: besoknya teman sebangku nyuruh ndongak lagi.
+const DG = -.62, BB = { x: -.34, z: -.32, sit: .42 }, DD = { x: .3, z: -.32, sit: .42 };
+const kls = (t, jam) => { kelas3d(t, { jam }); bangkuKls(0, .16); };
+const berhidung = B => (hidung3(B.HM), B), budiM = (t, o) => berhidung(orang(Object.assign({ t }, BB, o)));
+// ===== 0 HOOK =====
+const T0 = { ke: wt(0, 'kelas'), se: wt(0, 'sekelas'), ny: wt(0, 'nyuruh'), nd: wt(0, 'ndongak') };
+function hookScene(ctx, lt) {
+  const te = lt + 70, k = inv(-.75, -.25, lt), S2 = T0.se - .06, S3 = T0.nd - .1, q = easeOut(inv(S3 - .04, S3 + .2, lt));
+  adegan(ctx, lt, [
+    [-3, lht(-.3, 1.08, -.25, 2.15, .22, .03), lht(-.33, 1.06, -.22, 1.95, .12, .03), {}, () => budiH(0)], [0, lht(-.33, 1.06, -.22, 1.95, .12, .03), lht(-.34, 1.05, -.2, 1.55, -.06, .02), { hentak: [T0.ke] }, () => budiH(0)],
+    [S2, lht(0, 1.08, -.4, 5.0, .1, .09), lht(0, 1.1, -.4, 4.3, -.02, .09), { hentak: [T0.ny] }, () => budiH(1)],
+    [S3, lht(-.3, 1.12, -.3, 2.3, .3, .2), lht(-.32, 1.14, -.3, 1.85, .1, .24), { goyang: [S3 + .1], amp: .02 }, () => budiH(2)]], ls(1));
+  function budiH(m) {
+    kls(te, 9); const pan = Math.sin(lt * 17) * .05 * k, B = budiM(te, { headPitch: m === 2 ? DG * q : .06, headTilt: pan * .6, face: m === 2 ? { eyes: 'wide', mouth: 'teeth', browUp: 1, browAng: .3 } : EM(lt, [[-3, 'netral', { look: [.3, .5] }], [-1.0, 'sadar', { look: [0, .8] }], [-.4, { eyes: 'wide', mouth: 'wobble', browUp: 1, browAng: .4 }, { look: [0, .7] }], [T0.se, 'kaget', { look: [.6, -.2] }]], 1), arms: k > 0 && m < 2 ? { L: lok(.13, .84 + pan, .33, [1, -.7, 0]), R: lok(.13, .84 - pan, .33, [1, -.7, 0]) } : dua(lok(.2, .7, .26, [.9, -.4, 0])) });
+    mimisan3(B.HM, k * (m === 2 ? .5 : .65 + .35 * Math.sin(lt * 5) ** 2)); if (k >= 1 && m < 2) tetes3(diMuka(B.HM, .04, -.12, .02), .68, lt + 5, { col: DRH, v: 1.6, n: 1, r: .022 });
+    const D = m && lt > S2; orang(Object.assign({ P: DODO3, t: te, face: D ? { eyes: 'wide', mouth: 'teeth', browAng: -.3 } : EM(lt, [[-3, 'netral', { look: [0, .6] }], [-.2, 'kaget', { look: [-.8, 0] }]], 2), arms: m === 2 ? { L: ke(M4.pt(B.HM, [.08, -.25, .12]), [.6, -1, 0], 2.4), R: LG.atas } : D ? { L: lok(.3, 1.3 + .06 * Math.sin(lt * 13), .12, [1, -.2, 0]), R: LG.siap } : dua(lok(.2, .7, .26)) }, DD));
+    if (m) { const J = i => .07 * Math.abs(Math.sin(lt * 9 + i)); [[RANI3, -.82, -.72, .3, 0], [SARI3, .8, -.74, -.3, 1], [TONO3, .0, -1.02, 0, 2]].forEach(([P, x, z, yaw, i]) => orang({ P, x, z, yaw, t: te + i, y: J(i) + (i === 2 ? .12 : 0), face: bicara({ eyes: 'wide', mouth: 'teeth', browUp: .5 }, lt, T0.se, ls(1)), arms: { L: lok(.3, 1.36 + J(i), .1, [1, -.2, 0]), R: i % 2 ? LG.siap : lok(.3, 1.36 + J(i), .1, [1, -.2, 0]) } })); }
+    return B;
+  }
+  tag(ctx, 'MIMISAN!', win(lt, .05, S2 - .04), '#ff6a5a', 540, 290, 146); tag(ctx, 'NDONGAK! NDONGAK!', win(lt, T0.ny - .3, ls(1) + .1), '#ffe45a', 540, 290, 86, .03);
+}
+SH(0, ls(1), { tr: 'whip' }, (ctx, lt) => hookScene(ctx, lt));
+// ===== 1 Rani: "Ke atas, biar darahnya masuk lagi!" =====
+const T1 = { ke: wt(1, 'ke'), at: wt(1, 'atas'), bi: wt(1, 'biar'), da: wt(1, 'darahnya'), ma: wt(1, 'masuk') };
+const budiNd = (t, o = {}) => { const B = budiM(t, Object.assign({ headPitch: DG, face: EM(t, [[0, 'sadar', { look: [0, -.8] }]], 3), arms: dua(lok(.2, .7, .26)) }, o)); return B; };
+BR(ls(1), ls(2), {}, [
+  [ls(1), lht(.03, 1.02, -.25, 3.8, .16, .06), lht(.03, 1.04, -.25, 3.3, .04, .05), { hentak: [T1.at] }, t => { kls(t, 9); mimisan3(budiNd(t).HM, .5); orang({ P: RANI3, x: .36, z: -.3, yaw: -.3, t, face: bicara(EM(t, [[ls(1), 'sombong', { look: [-.4, 0] }], [T1.at, 'bangga']], 4), t, T1.ke, ls(2)), arms: { L: LG.pinggang, R: lok(.26, 1.3 + .1 * easeOut(inv(T1.ke, T1.at, t)), .16, [1, -.3, 0]) } }); }],
+  [T1.bi - .06, lht(-.34, 1.12, -.2, 1.5, -.3, .2), lht(-.34, 1.14, -.2, 1.15, -.08, .26), { hentak: [T1.ma] }, t => { kls(t, 9); const B = budiNd(t); mimisan3(B.HM, lerp(.6, .08, inv(T1.da, T1.ma + .4, t))); return B; }, (ctx, t, u, B) => { const a = G3.project(diMuka(B.HM, .02, -.08)); scr(ctx, c => panahTebal(c, a[0] + 190, a[1] + 210, -Math.PI / 2, 260 * backOut(inv(T1.da, T1.da + .2, t)), '#7cf0a0', 44)); }],
+], [['KE ATAS!', T1.ke, T1.bi - .04, '#ffe45a'], ['BIAR MASUK LAGI', T1.da - .1, ls(2) + .1, '#7cf0a0']]);
+// ===== 2 Dicoba. Beneran berhenti! Dari hidungnya, setetes pun nggak ada. =====
+const T2 = { be: wt(2, 'beneran'), br: wt(2, 'berhenti'), hi: wt(2, 'hidungnya'), se: wt(2, 'setetes'), ad: wt(2, 'ada') };
+BR(ls(2), ls(3), { tr: 'whip' }, [
+  [ls(2), lht(-.34, 1.06, -.2, 2.0, .5, .16), lht(-.34, 1.08, -.2, 1.7, .3, .16), {}, t => { kls(t, 9); mimisan3(budiNd(t).HM, .1 * (1 - inv(ls(2), T2.be, t))); }],
+  [T2.be - .08, lht(0, 1.08, -.4, 4.9, -.12, .09), lht(0, 1.1, -.4, 4.3, .02, .09), { hentak: [T2.br] }, t => { kls(t, 9); budiNd(t, { face: EXPR.bangga }); [[DODO3, .3, -.32, 0, .42], [RANI3, -.82, -.72, .3], [SARI3, .8, -.74, -.3], [TONO3, 0, -1.02, 0]].forEach(([P, x, z, yaw, sit], i) => orang({ P, x, z, yaw, sit, t: t + i, hop: [T2.br + i * .05, T2.br + .45 + i * .05], hopH: sit ? .05 : .16, kaget: false, face: EXPR.bangga, arms: dua(LG.atas) })); }],
+  [T2.hi - .35, lht(-.3, 1.08, -.2, 1.75, -.25, .06), lht(-.32, 1.1, -.2, 1.25, -.02, .1), { hentak: [T2.ad] }, t => { kls(t, 9); const B = budiNd(t, { headPitch: -.42 }), n = diMuka(B.HM, -.02, -.13, .13); orang({ P: RANI3, x: .2, z: -.12, yaw: -.75, t, face: EM(t, [[T2.hi - .4, 'curiga', { look: [-.7, 0] }], [T2.se + .1, 'takjub', { look: [-.7, 0] }]], 5), arms: { L: ke([n[0] + .2, n[1] - .19, n[2] + .02], [.6, -1, 0], 2.3), R: LG.pinggang } }); kacaP3([n[0] + .02, n[1], n[2] + .02], .11); }],
+], [['DICOBA...', ls(2), T2.be - .1], ['BERHENTI!', T2.br - .1, T2.hi - .38, '#7cf0a0'], ['SETETES PUN NGGAK ADA', T2.se, ls(3) + .1, '#7cf0a0', 290, 74]]);
+// ===== 3 Tapi 5 menit kemudian, Budi nelen terus. Rasanya kayak nelen sendok. =====
+const T3 = { li: wt(3, '5'), bu: wt(3, 'budi'), ne: wt(3, 'nelen'), te: wt(3, 'terus'), ra: wt(3, 'rasanya'), n2: wt(3, 'nelen', 0, 1), so: wt(3, 'sendok') };
+const GLK = [T3.ne, T3.ne + .55, T3.ne + 1.1];
+BR(ls(3), ls(4), {}, [
+  [ls(3), lht(1.1, 1.7, -1.0, 2.7, -.2, .03), lht(1.45, 1.98, -1.1, 1.8, -.06, .02), {}, t => kls(t, 9 + .09 * easeInOut(inv(T3.li - .1, T3.bu - .1, t)))],
+  [T3.bu - .08, lht(-.32, 1.02, -.2, 1.95, .2, .04), lht(-.33, .98, -.2, 1.35, .04, .03), { hentak: GLK }, t => { kls(t, 9.09); let g = 0; for (const h of GLK) { const d = t - h; if (d > 0 && d < .35) g = Math.sin(d / .35 * Math.PI); } const B = budiNd(t, { headPitch: DG * .7 + g * .16, face: { eyes: g > .3 ? 'flinch' : 'normal', mouth: 'wobble', browAng: .3, sweat: 1, look: [0, .4] }, arms: dua(LG.dagu) }); bl3(M4.T(BB.x, lerp(.93, .8, g), BB.z + .21), .035 + .02 * g, .035 + .02 * g, .03, '#e8dccb', { line: .006 }); return B; }, (ctx, t) => GLK.forEach((h, i) => sfxS(ctx, 'GLEK', 300 + i * 240, 1180 - i * 70, 96, win(t, h, h + .5), '#ff9ac0', -.1 + i * .1))],
+  [T3.ra - .06, lht(-.2, 1.12, -.1, 2.6, -.3, .05), lht(-.27, 1.08, -.1, 2.05, -.12, .05), { hentak: [T3.so] }, t => { kls(t, 9.1); const B = budiNd(t, { headPitch: -.3, face: { eyes: 'x', mouth: 'o', browUp: 1 }, arms: dua(lok(.4, .78, .2)) }), q = easeInOut(inv(T3.ra, T3.so + .1, t)), m = diMuka(B.HM, 0, -.13); sendokBesar(M4.chain(M4.T(V3.lerp([m[0] + .5, m[1] + .3, m[2] + .55], [m[0], m[1], m[2] + .02], q)), M4.RY(.35), M4.RX(-.35 + Math.sin(t * 8) * .05))); }],
+], [['5 MENIT KEMUDIAN', T3.li - .1, T3.bu - .1], ['NELEN TERUS', T3.te - .15, T3.ra - .08, '#ff9ac0'], ['RASA SENDOK?', T3.so - .3, ls(4) + .1, '#cfe0f5']]);
+// ===== 4 Mukanya ijo, perutnya mual, terus lari ke kamar mandi. =====
+const T4 = { ij: wt(4, 'ijo'), pe: wt(4, 'perutnya'), mu: wt(4, 'mual'), te: wt(4, 'terus'), la: wt(4, 'lari'), ka: wt(4, 'kamar'), ma: wt(4, 'mandi') };
+const hijau = (k, f) => mukaWarna(mixC('#f6f2ea', IJO, k), f);
+const LR = t => lerp(-1.6, 1.9, inv(T4.te - .1, ls(5) + .1, t));
+BR(ls(4), ls(5), { tr: 'whip' }, [
+  [ls(4), lht(-.33, 1.08, -.2, 1.75, .3, .03), lht(-.33, 1.08, -.2, 1.3, .1, .02), { hentak: [T4.ij] }, t => { kls(t, 9.1); hijau(easeInOut(inv(ls(4), T4.ij + .15, t)), () => budiM(t, { face: { eyes: 'half', mouth: 'wobble', browAng: .4, sweat: 1 }, headTilt: Math.sin(t * 5) * .06, arms: dua(LG.siap) })); }],
+  [T4.pe - .06, lht(-.2, .82, -.15, 2.4, -.35, .1), lht(-.28, .8, -.15, 1.9, -.12, .08), { hentak: [T4.mu] }, t => { kls(t, 9.1); hijau(1, () => budiM(t, { x: -.34, face: { eyes: 'spiral', mouth: 'wobble', browAng: .4 }, lean: Math.sin(t * 4) * .09, headTilt: Math.sin(t * 4 + .6) * .14, arms: dua(lok(.09, .62, .24, [1, -.3, 0])) })); orang(Object.assign({ P: DODO3, t, face: { eyes: 'wide', mouth: 'wobble', look: [-.8, 0] }, lean: .16, arms: dua(LG.dada) }, DD)); }],
+  [T4.te - .08, u => lht(LR(u) - .1, .86, -.3, 3.2, .5, .08), u => lht(LR(u) + .1, .86, -.3, 3.0, .35, .08), {}, t => { ruangPolos('#ffd98f', '#e0b483', { motif: 'garis' }); pintu3(1.95, -1.24, { col: '#4fb4dc' }); kartu3('mm:toilet', M4.T(1.95, 1.62, -1.16), .5, .2, 500, 200, (c, w, h) => { rrect(c, 6, 6, w - 12, h - 12, 30); fillStroke(c, '#fff', 12); text(c, 'KAMAR MANDI', w / 2, h / 2 + 4, 64, INK, null, 0); }, { dyn: false }); const x = LR(t); hijau(1, () => orang({ x, z: -.3, yaw: 1.35, t, walk: { dist: x + 3, amp: .6 }, lean: 0, headPitch: .1, face: { eyes: 'wide', mouth: 'teeth', browAng: .4, puff: 1 }, arms: { L: lok(.02, .9, .28, [1, -.5, 0]), R: lok(.02, .62, .24, [1, -.3, 0]) } })); }, (ctx, t) => { const x = LR(t); for (let i = 0; i < 3; i++) debu(ctx, [x - .3 - i * .25, .02, -.3], (t * 1.8 + i / 3) % 1, { n: 5, s: .4, a: .5 }); }],
+], [['MUKANYA IJO', T4.ij - .1, T4.pe - .04, '#a8e06a'], ['PERUTNYA MUAL', T4.mu - .15, T4.te - .06, '#a8e06a'], ['LARIII!', T4.la - .05, ls(5) + .1, '#ffe45a']]);
+// ===== 5 Begitu nunduk, darahnya netes lagi. Loh, katanya udah berhenti? =====
+const T5 = { nu: wt(5, 'nunduk'), da: wt(5, 'darahnya'), ne: wt(5, 'netes'), lo: wt(5, 'loh'), ud: wt(5, 'udah'), be: wt(5, 'berhenti') };
+const bakB = (t, k) => { mandi3d(t, { riak: t > T5.da }); const B = hijau(1 - .7 * inv(T5.da, T5.lo, t), () => orang({ x: -.3, z: -.62, yaw: 1.1, pitch: .72 * k, t, headPitch: .1 * k, face: EM(t, [[ls(5), 'ngeden'], [T5.da, 'sadar', { look: [0, .9] }], [T5.lo, 'cemas', { look: [.2, .7] }]], 6), arms: dua(ke([-.12, .72, -.5], [1, .4, 0], 2.2)) })); if (t > T5.da - .1) { mimisan3(B.HM, .8); const p = diMuka(B.HM, .03, -.1, .03); tetes3(p, .58, t, { col: DRH, v: 1.7, n: 2, r: .024 }); } return B; };
+BR(ls(5), ls(6), { tr: 'match', zoomOut: { x: 560, y: 800 } }, [
+  [ls(5), lht(.0, .98, -.6, 3.1, .5, .08), lht(.05, .92, -.6, 2.6, .35, .1), { hentak: [T5.nu + .2] }, t => bakB(t, easeOut(inv(ls(5) + .1, T5.nu + .25, t)))],
+  [T5.da - .06, lht(.2, .74, -.45, 1.85, .75, .35), lht(.2, .7, -.45, 1.45, .6, .4), { hentak: [T5.ne] }, t => bakB(t, 1), (ctx, t) => sfxS(ctx, 'tes... tes...', 700, 1180, 92, win(t, T5.ne, T5.lo - .1), '#ff6a5a', .06)],
+  [T5.lo - .08, lht(-.48, .92, -.4, 4.0, -.1, .06), lht(-.48, .96, -.4, 3.5, .04, .05), { hentak: [T5.be] }, t => { bakB(t, .6); orang({ P: RANI3, x: -.98, z: -.35, yaw: .6, t, face: bicara({ eyes: 'wide', mouth: 'o', browUp: 1, look: [.8, 0] }, t, T5.lo, ls(6)), arms: { L: lok(.36, .8, .2), R: lok(.3, .95, .25) } }); }],
+], [['BEGITU NUNDUK...', ls(5), T5.da - .1], ['NETES LAGI!', T5.ne - .1, T5.lo - .1, '#ff6a5a'], ['KATANYA BERHENTI?', T5.ud - .2, ls(6) + .1, '#ffe45a']]);
+// ===== 6 Jadi begini. Waktu ndongak, darahnya nggak berhenti. Cuma pindah jalur... =====
+const T6 = { wa: wt(6, 'waktu'), nd: wt(6, 'ndongak'), be: wt(6, 'berhenti'), cu: wt(6, 'cuma'), pi: wt(6, 'pindah'), ja: wt(6, 'jalur'), te: wt(6, 'tenggorokan'), ma: wt(6, 'masuk'), pe: wt(6, 'perut') };
+const kartuKp = (o, M) => { latarJB('#8fd6e8', '#d9f5fb'); kartu3('mm:irisan', M || M4.T(0, .95, 0), 1.5, 2.25, 1000, 1500, c => irisanKepala(c, o)); };
+const kpT = t => ({ t, a: .68 * easeInOut(inv(T6.nd - .1, T6.nd + .35, t)), keluar: 1 - inv(T6.nd, T6.nd + .3, t), alir: inv(T6.nd + .2, T6.nd + .5, t), isi: .75 * inv(T6.te, T6.pe + .4, t), mual: 1 });
+BR(ls(6), ls(7), { tr: 'whip' }, [
+  [ls(6), lht(.02, 1.2, 0, 3.5, -.2, .02), lht(.02, 1.15, 0, 3.0, 0, .02), {}, t => kartuKp(kpT(t))],
+  [T6.nd - .1, lht(.05, 1.48, 0, 2.0, .22, .02), lht(-.02, 1.4, 0, 1.6, .02, .02), { hentak: [T6.be] }, t => kartuKp(kpT(t))],
+  [T6.cu - .06, lht(-.08, 1.35, 0, 1.55, -.3, .04), lht(-.1, 1.1, 0, 1.5, -.12, .02), { hentak: [T6.ja] }, t => kartuKp(kpT(t))],
+  [T6.te - .3, lht(-.1, 1.0, 0, 1.5, .25, 0), lht(-.1, .36, 0, 1.55, .0, .02), { e: geserDi(T6.te - .3, ls(7), T6.te, T6.pe), hentak: [T6.pe] }, t => kartuKp(kpT(t))],
+], [['NGGAK BERHENTI', T6.be - .3, T6.cu - .05, '#ff6a5a'], ['PINDAH JALUR', T6.pi - .05, T6.te - .32, '#ffe45a'], ['TENGGOROKAN', T6.te - .1, T6.ma - .05, '#ffffff', 1600], ['PERUT!', T6.pe - .1, ls(7) + .1, '#ff6a5a', 1600]]);
+// ===== 7 Kayak keran bocor, embernya dipindah ke belakang. Depannya kering, belakangnya banjir. =====
+const T7 = { ke: wt(7, 'keran'), em: wt(7, 'embernya'), di: wt(7, 'dipindah'), bl: wt(7, 'belakang'), de: wt(7, 'depannya'), kr: wt(7, 'kering'), b2: wt(7, 'belakangnya'), ba: wt(7, 'banjir') };
+const tlg = (t, o = {}) => { kebun3d(t, { pagar: true, bunga: 1 }); const m = lerp(-.24, .24, easeInOut(inv(T7.em, T7.di + .3, t))), u = talangKeran(m, t), bj = inv(T7.b2 - .4, T7.ba + .2, t); tb3([u[0], u[1] - .03, u[2]], [u[0], .3, u[2]], .026, DRH, { recv: false }); if (bj > 0) { basah3(.85, .1, .95, .6, .3 + .7 * bj, '229,60,60'); } return bj; };
+BR(ls(7), ls(8), { tr: 'whip' }, [
+  [ls(7), lht(-.3, 1.2, -.1, 4.4, .2, .04), lht(-.34, 1.12, -.1, 3.8, .08, .05), { hentak: [T7.ke] }, t => { tlg(t); ember3(-.74, 0, -.1, { isi: .5, air: DRH }); }],
+  [T7.em - .06, lht(.1, .92, 0, 4.9, -.15, .08), lht(.62, .92, 0, 4.5, .0, .08), { hentak: [T7.bl] }, t => { tlg(t); const q = easeInOut(inv(T7.em, T7.bl + .1, t)), x = lerp(-.74, .74, q); ember3(x, .28 * Math.sin(q * Math.PI), .12 - .22 * q * q, { isi: .5, air: DRH, gagang: .16 }); orang({ x: x + .42, z: -.25, yaw: 0, t, walk: { dist: x + 2, w: Math.sin(q * Math.PI) }, face: EM(t, [[T7.em - .1, 'bangga']], 7), arms: { L: ke([x + .05, .5 + .28 * Math.sin(q * Math.PI), .04], [.6, -.6, 0], 2.2), R: LG.pinggang } }); }],
+  [T7.de - .06, lht(-.8, .72, 0, 2.7, .3, .1), lht(-.8, .74, 0, 2.35, .1, .1), { hentak: [T7.kr] }, t => { tlg(t); orang({ P: RANI3, x: -.85, z: -.15, yaw: .1, t, face: EXPR.bangga, arms: { L: LG.pinggang, R: lok(.3, 1.02, .24) } }); }],
+  [T7.b2 - .06, lht(.7, .72, 0, 3.4, -.35, .16), lht(.78, .66, 0, 2.7, -.12, .2), { hentak: [T7.ba] }, t => { const b = tlg(t); ember3(.74, .02, -.1, { isi: 1, air: DRH }); orang({ x: 1.12, z: -.2, yaw: -.35, t, face: { eyes: 'wide', mouth: 'wobble', browAng: .4, look: [-.4, .8], sweat: 1 }, arms: dua(LG.lebar), legs: { L: [.16, -.05], R: [.16, -.05] } }); bl3(M4.chain(M4.T(.45, .05 + .015 * Math.sin(t * 5), .32), M4.RZ(Math.sin(t * 4) * .15)), .09, .07, .12, '#ffd23a'); bl3(M4.T(.45, .15 + .015 * Math.sin(t * 5), .38), .055, .055, .055, '#ffd23a'); bl3(M4.T(.45, .145 + .015 * Math.sin(t * 5), .44), .025, .012, .03, '#ff8a3a'); return b; }],
+], [['KERAN BOCOR', T7.ke - .1, T7.em - .06], ['EMBERNYA PINDAH', T7.di - .1, T7.de - .08, '#8fe6ff'], ['DEPAN: KERING', T7.de, T7.b2 - .08, '#7cf0a0'], ['BELAKANG: BANJIR', T7.b2, ls(8) + .1, '#ff6a5a']]);
+// ===== 8 Yang bener malah kebalik. Duduk, nunduk dikit, napas lewat mulut. =====
+const T8 = { ke: wt(8, 'kebalik'), du: wt(8, 'duduk'), nu: wt(8, 'nunduk'), na: wt(8, 'napas'), mu: wt(8, 'mulut') };
+const duduk = (t, o = {}) => { kelas3d(t, { jam: 10 }); kursi3(0, -.4); return berhidung(orang(Object.assign({ x: 0, z: -.3, sit: .47, t, arms: dua(lok(.16, .56, .3)) }, o))); };
+BR(ls(8), ls(9), {}, [
+  [ls(8), lht(.02, .98, -.3, 3.9, -.2, .06), lht(.02, 1.0, -.3, 3.4, 0, .06), { hentak: [T8.ke + .1] }, t => { kelas3d(t, { jam: 10 }); const q = easeInOut(inv(T8.ke - .1, T8.ke + .35, t)); orang({ x: -.36, z: -.3, t, headPitch: lerp(DG, .28, q), face: EM(t, [[ls(8), 'sadar', { look: [0, -.8] }], [T8.ke + .1, 'netral', { look: [0, .4] }]], 8), arms: dua(LG.siap) }); orang({ P: IBU3, x: .4, z: -.35, yaw: -.4, t, face: bicara(EXPR.lega, t, ls(8), T8.du), arms: { L: ke([-.1, 1.36 - .1 * q, -.1], [.6, -1, 0], 2.2), R: LG.pinggang } }); }],
+  [T8.du - .06, lht(0, .72, -.3, 3.0, .5, .1), lht(0, .74, -.3, 2.6, .35, .08), { goyang: [T8.du + .16], amp: .01 }, t => { const q = easeOut(inv(T8.du - .04, T8.du + .16, t)); duduk(t, { sit: lerp(.62, .47, q), face: EXPR.lega }); }],
+  [T8.nu - .06, lht(0, .92, -.2, 2.2, .9, .05), lht(0, .9, -.18, 1.85, .7, .05), { hentak: [T8.nu + .1] }, t => duduk(t, { pitch: .22 * easeOut(inv(T8.nu, T8.nu + .3, t)), headPitch: .26 * easeOut(inv(T8.nu, T8.nu + .3, t)), face: EXPR.netral })],
+  [T8.na - .06, lht(0, 1.0, -.1, 1.7, -.4, .02), lht(0, .98, -.1, 1.4, -.2, .02), {}, t => duduk(t, { pitch: .22, headPitch: .22, face: { eyes: 'happy', mouth: 'o' } }), (ctx, t, u, B) => { const a = G3.project(diMuka(B.HM, 0, -.14)); scr(ctx, c => { for (let i = 0; i < 4; i++) { const q = (t * .8 + i / 4) % 1; uap(c, a[0] - q * 190, a[1] + q * 120, 30 + q * 80, .85 * (1 - q), '255,255,255'); } }); }],
+], [['MALAH KEBALIK!', T8.ke - .2, T8.du - .08, '#ffe45a'], ['1. DUDUK', T8.du, T8.nu - .06, '#7cf0a0'], ['2. NUNDUK DIKIT', T8.nu, T8.na - .06, '#7cf0a0'], ['3. NAPAS MULUT', T8.na, ls(9) + .1, '#7cf0a0']]);
+// ===== 9 Terus pencet hidungnya, di bagian yang empuk. 10 menit, jangan diintip. =====
+const T9 = { pe: wt(9, 'pencet'), hi: wt(9, 'hidungnya'), em: wt(9, 'empuk'), se: wt(9, '10'), ja: wt(9, 'jangan') };
+const jepit = (B, k = 1) => { const n = diMuka(B.HM, 0, -.05, .015); bl3(M4.T(n), .035, .03, .035, '#f6f2ea', { line: .007 }); for (const s of [-1, 1]) { const e = [n[0] + s * lerp(.13, .04, k), n[1] - .02, n[2] + .01]; tb3([e[0] + s * .05, e[1] - .09, e[2] + .05], e, .018, INK, { line: 0, recv: false }); bl3(M4.T(e), .021, .021, .021, INK, { line: 0, recv: false }); } return [n[0], n[1] - .13, n[2] + .06]; };
+const pencet = (t, o = {}) => { const B = duduk(t, Object.assign({ pitch: .2, headPitch: .16, face: { eyes: 'happy', mouth: 'o' }, arms: { L: lok(.16, .56, .3), R: lok(-.02, .96, .42, [1, -.6, 0]) } }, o)); jepit(B, o.k == null ? 1 : o.k); return B; };
+BR(ls(9), ls(10), { tr: 'whip' }, [
+  [ls(9), lht(0, .98, -.1, 2.3, .35, .04), lht(0, .98, -.05, 1.8, .15, .03), { hentak: [T9.pe] }, t => pencet(t, { k: easeOut(inv(T9.pe - .1, T9.pe + .1, t)) })],
+  [T9.hi + .1, lht(0, .98, .1, 1.2, -.35, .04), lht(0, .96, .12, .85, -.12, .03), { hentak: [T9.em] }, t => pencet(t), (ctx, t) => scr(ctx, c => { const a = G3.project([0, .98, .16]); c.save(); c.translate(a[0], a[1]); c.beginPath(); c.arc(0, 0, 150 + 10 * Math.sin(t * 10), 0, TAU); c.setLineDash([44, 26]); c.lineDashOffset = -t * 90; c.lineWidth = 14; c.strokeStyle = '#ffe45a'; c.stroke(); c.restore(); })],
+  [T9.se - .06, lht(.18, .84, -.1, 2.8, .2, .06), lht(.18, .84, -.1, 2.4, .02, .06), { hentak: [T9.ja] }, t => { pencet(t); kt3(M4.T(.72, .3, -.4), .36, .6, .36, .04, '#c98b4e'); weker3(.72, .6, -.35, { t, jam: 10, s: 1.15 }); }],
+], [['PENCET HIDUNG', T9.pe - .1, T9.hi + .06, '#ffffff'], ['BAGIAN YANG EMPUK', T9.em - .4, T9.se - .08, '#ffe45a'], ['10 MENIT', T9.se, T9.ja - .04, '#7cf0a0'], ['JANGAN DIINTIP!', T9.ja, ls(10) + .1, '#ff7a5a']]);
+// ===== 10 Budi ngintip di menit kedua. Netes lagi, ulang dari nol. =====
+const TA = { ng: wt(10, 'ngintip'), me: wt(10, 'menit'), ne: wt(10, 'netes'), ul: wt(10, 'ulang'), no: wt(10, 'nol') };
+BR(ls(10), ls(11), {}, [
+  [ls(10), lht(0, 1.0, -.05, 1.6, .3, .02), lht(0, 1.0, -.05, 1.25, .1, .02), { hentak: [TA.ng] }, t => { const q = inv(TA.ng - .05, TA.ng + .15, t); pencet(t, { k: 1 - .8 * inv(TA.me, TA.me + .3, t), face: { eyes: 'happy', eyesR: q > .5 ? 'wide' : 'happy', mouth: 'smirk', look: [0, .9], browUp: q } }); }, (ctx, t) => digital(ctx, 540, 1600, '02:00', win(t, TA.me - .1, TA.ne), '#ffe45a')],
+  [TA.ne - .06, lht(0, .86, .1, 1.9, -.5, .1), lht(0, .8, .1, 1.5, -.3, .12), { hentak: [TA.ne + .05] }, t => { const B = duduk(t, { pitch: .2, headPitch: .16, face: { eyes: 'wide', mouth: 'teeth', browUp: 1, look: [0, .9] }, arms: { L: lok(.3, .7, .3), R: lok(.34, .86, .3) } }); mimisan3(B.HM, .9); tetes3(diMuka(B.HM, .04, -.11, .03), .5, t, { col: DRH, v: 1.7, r: .025 }); }],
+  [TA.ul - .06, lht(.32, .9, -.2, 4.0, .12, .05), lht(.32, .92, -.2, 3.5, .0, .05), { hentak: [TA.no] }, t => { const B = duduk(t, { x: 0, pitch: .1, face: EM(t, [[TA.ul - .1, 'cemas', { look: [.8, 0] }]], 9), arms: dua(LG.siap) }); mimisan3(B.HM, .6); orang({ P: RANI3, x: .66, z: -.3, yaw: -.5, t, face: { eyes: 'flinch', mouth: 'flat', browAng: -.4 }, headPitch: .12, arms: { L: lok(.08, 1.2, .3, [1, -.4, 0]), R: LG.pinggang } }); }, (ctx, t) => digital(ctx, 540, 1600, '00:00', win(t, TA.no - .15, ls(11)), '#ff6a5a')],
+], [['NGINTIP...', TA.ng - .1, TA.me - .1], ['NETES LAGI', TA.ne, TA.ul - .06, '#ff6a5a'], ['ULANG DARI NOL', TA.ul, ls(11) + .1, '#ffe45a']]);
+// ===== 11 Kali ini tahan 10 menit penuh. Baru beneran berhenti. =====
+const TB = { ta: wt(11, 'tahan'), se: wt(11, '10'), pe: wt(11, 'penuh'), ba: wt(11, 'baru'), be: wt(11, 'berhenti') };
+BR(ls(11), ls(12), { tr: 'whip' }, [
+  [ls(11), lht(.1, .9, -.2, 2.9, -.3, .06), lht(.06, .92, -.2, 2.3, -.08, .05), { hentak: [TB.pe] }, t => { pencet(t, { face: { eyes: 'happy', mouth: 'flat', browAng: -.3 } }); kt3(M4.T(.72, .3, -.4), .36, .6, .36, .04, '#c98b4e'); weker3(.72, .6, -.35, { t, jam: 10 + .1667 * inv(ls(11) + .3, TB.pe + .3, t), s: 1.15 }); }, (ctx, t) => { const q = inv(ls(11) + .3, TB.pe + .25, t) * 10, m = Math.floor(q), s = Math.floor((q - m) * 60); digital(ctx, 540, 1600, String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'), win(t, ls(11) + .15, TB.ba), '#7cf0a0'); }],
+  [TB.ba - .06, lht(0, 1.0, -.1, 2.2, .3, .03), lht(0, 1.02, -.1, 1.7, .05, .02), { hentak: [TB.be] }, t => { duduk(t, { hop: [TB.be], hopH: .06, kaget: false, face: EM(t, [[TB.ba - .1, 'takjub', { look: [0, .6] }], [TB.be - .1, 'bangga']], 10), arms: t > TB.be - .1 ? dua(LG.atas) : dua(lok(.2, .8, .3)) }); }, (ctx, t) => scr(ctx, c => { for (let i = 0; i < 6; i++) star5(c, i % 2 ? 950 : 130, 560 + Math.floor(i / 2) * 330 + 20 * Math.sin(t * 4 + i), 50 * backOut(inv(TB.be, TB.be + .25, t)) * (1 + .2 * Math.sin(t * 9 + i)), t + i, '#ffe45a'); })],
+], [['TAHAN...', TB.ta - .1, TB.ba - .08], ['BERHENTI BENERAN', TB.be - .3, ls(12) + .1, '#7cf0a0']]);
+// ===== 12 Rani udah hafal caranya. Teman sebangkunya belum. Jadi besoknya, waktu -> loop =====
+const TC = { ha: wt(12, 'hafal'), te: wt(12, 'teman'), be: wt(12, 'belum'), ja: wt(12, 'jadi') };
+BR(ls(12), TC.ja - .05, {}, [
+  [ls(12), lht(.0, 1.05, -.2, 2.8, -.25, .05), lht(0, 1.06, -.2, 2.3, -.05, .05), { hentak: [TC.ha] }, t => { kls(t, 8); orang({ P: RANI3, x: 0, z: -.3, t, face: EM(t, [[ls(12), 'sombong', { look: [0, 0] }], [TC.ha + .1, 'bangga']], 11), arms: { L: LG.pinggang, R: LG.tunjuk } }); }],
+  [TC.te - .06, lht(0, 1.04, -.2, 3.9, .25, .05), lht(0, 1.06, -.2, 3.2, .08, .04), { hentak: [TC.be] }, t => { kls(t, 8); const B = budiM(t, { face: EM(t, [[TC.te - .1, 'lega'], [TC.be, 'cemas', { look: [.8, 0] }]], 12), arms: dua(lok(.2, .7, .26)) }); orang(Object.assign({ P: DODO3, t, yaw: -.3, face: EM(t, [[TC.te - .1, 'licik', { look: [-.7, 0] }]], 13), arms: { L: ke(V3.lerp([.0, .75, .05], M4.pt(B.HM, [.12, -.24, .16]), easeInOut(inv(TC.te, TC.be + .1, t))), [.6, -1, 0], 2.3), R: LG.siap } }, DD)); }],
+], [['RANI HAFAL', TC.ha - .2, TC.te - .08, '#7cf0a0'], ['YANG INI BELUM', TC.be - .25, TC.ja, '#ffe45a']]);
+SH(TC.ja - .05, ENDT, {}, (ctx, lt, t) => hookScene(ctx, Math.min(0, t - ENDT + 1 / FPS)));

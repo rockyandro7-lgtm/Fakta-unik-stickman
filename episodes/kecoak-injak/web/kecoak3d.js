@@ -1,0 +1,39 @@
+// ---------- kecoak3d.js: aset episode "Kecoak diinjak, telurnya nyebar?" (25-12-2026) ----------
+// Kecoak berwajah (jalan/gepeng), kantong telur = dompet kecil, sandal + kaki close-up, telur beterbangan, tisu, kuman, kotak telur, telur ceplok.
+const KCP = { badan: '#8a4a22', sayap: '#a65c2c', gelap: '#4a2412', perut: '#c98146', dompet: '#7a3b1c', emas: '#ffc93a', telur: '#fff6de', kuman: '#7ed957' };
+// p = titik di lantai, yaw = arah kepala (0 = ke kamera). f = muka
+function kecoak3(p, yaw, s, t, o = {}) {
+  const g = clamp(o.gepeng || 0), w = o.jalan ? 1 : 0, bb = w * Math.abs(Math.sin(t * 13 + (o.id || 0))) * .03, M = M4.chain(M4.T(p[0], p[1] + bb * s, p[2]), M4.RY(yaw), M4.RX(o.miring || 0), M4.S(s * (1 + .35 * g), s * (1 - .82 * g), s * (1 + .3 * g))), A = (x, y, z, a, b, c, col, ln = .007) => G3.add({ mesh: SPH(), M: M4.chain(M, M4.T(x, y, z), M4.S(a, b, c)), col, line: ln, rim: .3 }), T3 = (a, b, r, col) => G3.add({ mesh: G3.mesh.tube(), M: M4.seg(M4.pt(M, a), M4.pt(M, b), r * s), col: col || KCP.gelap, line: .004, recv: false });
+  for (const q of [-1, 1]) for (let i = 0; i < 3; i++) { const ph = Math.sin(t * 24 + i * 2.1 + (q > 0 ? Math.PI : 0)) * .09 * w, z = .16 - i * .17; T3([q * .12, .13, z], [q * .3, .2, z + ph * .5 + (1 - i) * .05], .02); T3([q * .3, .2, z + ph * .5 + (1 - i) * .05], [q * .42, .0, z + ph + (1 - i) * .12], .017); }
+  A(0, .15, -.1, .2, .12, .4, KCP.badan); for (const q of [-1, 1]) A(q * .075, .195, -.14, .125, .1, .38, KCP.sayap); A(0, .19, .22, .19, .13, .15, KCP.badan); A(0, .24, .36, .155, .15, .12, KCP.perut);
+  for (const q of [-1, 1]) { const e = [q * .09, .37, .42], m = [q * (.2 + .03 * Math.sin(t * 5 + q)), .62, .5], u = [q * (.36 + .05 * Math.sin(t * 5 + q + .6)), .7 + .04 * Math.sin(t * 7), .62]; T3(e, m, .013); T3(m, u, .011); }
+  const h = M4.pt(M, [0, .27, .36]); if (o.f !== null) kartu3('kc:muka' + (o.id || 0), M4.chain(M4.T(h[0] + Math.sin(yaw) * .03 * s, h[1], h[2] + Math.cos(yaw) * .1 * s + (Math.abs(Math.sin(yaw)) > .7 ? .16 * s : .02)), M4.RY(yaw * .2), M4.S(1, 1 - .5 * g, 1)), .36 * s, .29 * s, 360, 290, (c, W2, H2) => propFace(c, W2 / 2, H2 / 2, 320, o.f || { eyes: 'half', mouth: 'smirk' }, { t }));
+  bayang3(p[0], .002, p[2], .34 * s, .4 * s, .25); return h;
+}
+// dompet telur. M = tengah. buka 0..1 = tutup terangkat, telur berjajar. f muka opsional
+function dompet3(M, o = {}) {
+  const A = kerangka(M), b = clamp(o.buka || 0), g = clamp(o.gepeng || 0), N = M4.S(1 + .4 * g, 1 - .8 * g, 1 + .3 * g); A(M4.chain(N, M4.T(0, -.02, 0)), { mesh: G3.mesh.rbox(.34, .16, .13, .06), col: KCP.dompet, line: .01, rim: .4 }); for (let i = -2; i <= 2; i++) A(M4.chain(N, M4.T(i * .06, -.02, .064)), { mesh: G3.mesh.rbox(.012, .13, .012, .005), col: '#5a2810', line: 0, recv: false });
+  if (b > 0) { A(M4.T(0, .057, 0), { mesh: G3.mesh.rbox(.3, .012, .1, .005), col: '#3b1a0a', line: 0, recv: false }); for (let i = 0; i < 12; i++) A(M4.chain(M4.T(-.125 + (i % 6) * .05, .062 + .02 * b, i < 6 ? -.022 : .024), M4.RZ((i % 3 - 1) * .12), M4.S(.02, .032, .02)), { mesh: SPH(), col: '#ffe3a3', line: .005 }); }
+  A(M4.chain(N, M4.T(0, .06, -.055), M4.RX(-1.9 * b), M4.T(0, .012, .055)), { mesh: G3.mesh.rbox(.35, .055, .14, .025), col: '#93491f', line: .009, rim: .4 }); A(M4.chain(N, M4.T(0, .06, -.055), M4.RX(-1.9 * b), M4.T(0, .012, .13), M4.S(.026)), { mesh: SPH(), col: KCP.emas, line: .006, rim: .6 });
+  if (o.f) kartu3('kc:mukaD', M4.mul(M, M4.T(0, -.025, .075)), .2, .15, 320, 240, (c, w, h) => propFace(c, w / 2, h / 2, 270, o.f, { t: o.t || 0 }));
+}
+// sandal jepit satu sisi. M = tengah telapak (sumbu Z = arah jari)
+function sandalK(M, o = {}) {
+  const A = kerangka(M), col = o.col || '#ff6fa3'; A(M4.T(0, .018, 0), { mesh: G3.mesh.rbox(.13, .036, .3, .018), col, line: .009, rim: .3 }); A(M4.T(0, .038, 0), { mesh: G3.mesh.rbox(.11, .006, .275, .003), col: mixC(col, '#ffffff', .35), recv: false });
+  const P = s => [[0, .04, .085], [s * .03, .085, .045], [s * .06, .07, -.01], [s * .06, .03, -.05]]; for (const s of [-1, 1]) A(M4.I(), { mesh: G3.mesh.path('kc:tali' + s, P(s), .012, 8), col: '#ffffff', line: .005 });
+}
+// kaki bersandal close-up: telapak di p, betis naik ke atas
+function kakiK(p, s = 1.7, o = {}) { const M = M4.chain(M4.T(p), M4.RY(o.yaw || 0), M4.RX(o.miring || 0), M4.S(s)); sandalK(M, o); const a = M4.pt(M, [0, .075, -.05]); bl3(M4.chain(M, M4.T(0, .068, .0)), .05, .036, .1, INK, { line: 0 }); tb3(a, [a[0] + (o.dx || .1), a[1] + 1.7, a[2] - .35], .036 * s, INK, { line: 0 }); return M; }
+// sandal terpasang di kaki tokoh: B = hasil orang()
+const pakaiSandal = (B, yaw, col, ang = {}) => { for (const k of ['L', 'R']) { const f = B.foot[k]; if (f) sandalK(M4.chain(M4.T(f[0], Math.max(0, f[1] - .062), f[2]), M4.RY(yaw || 0), M4.T(0, 0, .035)), { col }); } };
+const telurK = (p, r = .03, rot = 0) => bl3(M4.chain(M4.T(p), M4.RZ(rot)), r, r * 1.35, r, KCP.telur, { line: .006 });
+// telur muncrat dari p sejak t0
+function telurNyebar(p, u, n = 26, R = 1.3) { if (u < 0) return; const r = rng(17); for (let i = 0; i < n; i++) { const a = r() * TAU, v = .4 + r() * R, h = .7 + r() * 1.5, q = u * 1.1, y = Math.max(.04, p[1] + h * q * 2 - 2.4 * q * q); telurK([p[0] + Math.cos(a) * v * q, y, p[2] + Math.sin(a) * v * q * .7 + .1], .034, a + u * 5); } }
+// kuman berwajah
+function kuman3(p, s, t, i, k = 1) { if (k <= 0) return; const c0 = ['#7ed957', '#b06ee8', '#ff9a3c'][i % 3], q = s * backOut(clamp(k)), y = p[1] + Math.abs(Math.sin(t * 4 + i * 1.3)) * .03; for (let j = 0; j < 8; j++) { const a = j / 8 * TAU + t * .6; bl3(M4.T(p[0] + Math.cos(a) * q * 1.08, y + q + Math.sin(a) * q * 1.08, p[2]), q * .2, q * .2, q * .2, mixC(c0, '#1b1620', .2), { line: .004 }); } bl3(M4.T(p[0], y + q, p[2]), q, q, q * .9, c0, { line: .007 }); kartu3('kc:kuman' + i, M4.T(p[0], y + q, p[2] + q * .93), q * 1.5, q * 1.2, 300, 240, (c, w, h) => propFace(c, w / 2, h / 2, 250, i % 2 ? EXPR.licik : { eyes: 'wide', mouth: 'grin', browAng: -.4 }, { t })); }
+// kotak telur 2x3
+function kotakTelur(M, k = 0) { const A = kerangka(M); A(M4.S(1, 1 - .6 * k, 1), { mesh: G3.mesh.rbox(.62, .12, .42, .04), col: '#b9b2a6', line: .01 }); for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) { const x = -.19 + i * .19, z = -.095 + j * .19; A(M4.chain(M4.T(x, .1 * (1 - .8 * k), z), M4.S(.075 * (1 + .2 * k), .1 * (1 - .8 * k) + .008, .075 * (1 + .2 * k))), { mesh: SPH(), col: '#f0c9a0', line: .008, rim: .2 }); } }
+function ceplok3(M, o = {}) { const k = o.k == null ? 1 : backOut(clamp(o.k)); G3.add({ mesh: G3.mesh.lathe('kc:putih', [[.3, 0], [.315, .012], [.28, .03], [0, .036]], 40), M: M4.mul(M, M4.S(1.15 * k, 1, .95 * k)), col: '#ffffff', line: .009, rim: .2 }); bl3(M4.mul(M, M4.T(.02, .045, 0)), .13 * k, .07 * k, .13 * k, '#ffb52e', { rim: .5 }); if (o.f) kartu3('kc:ceplok', M4.chain(M, M4.T(.02, .1, .1), M4.RX(-.6)), .2, .16, 300, 240, (c, w, h) => propFace(c, w / 2, h / 2, 250, o.f, { t: o.t || 0 })); }
+function anakAyam3(p, t, f) { bl3(M4.T(p[0], p[1] + .16, p[2]), .15, .16, .15, '#ffe04a'); bl3(M4.T(p[0], p[1] + .38, p[2] + .02), .12, .12, .12, '#ffe04a'); kartu3('kc:ayam', M4.T(p[0], p[1] + .4, p[2] + .145), .19, .15, 300, 240, (c, w, h) => { propFace(c, w / 2, h / 2, 250, f, { t }); }); for (const s of [-1, 1]) { bl3(M4.chain(M4.T(p[0] + s * .15, p[1] + .18, p[2]), M4.RZ(s * (.5 + .3 * Math.sin(t * 12)))), .05, .09, .07, '#ffcb2e'); tb3([p[0] + s * .05, p[1] + .04, p[2]], [p[0] + s * .05, p[1], p[2] + .02], .014, '#ff8a3a'); } }
+const tisuK = M => { const A = kerangka(M); A(M4.S(.13, .05, .12), { mesh: SPH(), col: '#ffffff', line: .008 }); A(M4.chain(M4.T(.05, .04, .02), M4.S(.08, .05, .07)), { mesh: SPH(), col: '#f2f6fb', line: .007 }); A(M4.chain(M4.T(-.06, .035, -.02), M4.S(.07, .045, .06)), { mesh: SPH(), col: '#ffffff', line: .007 }); };
+const tanganK = (a, b, r = .06) => { tb3(a, b, r * .7, INK, { line: 0 }); bl3(M4.T(b), r, r, r, INK, { line: 0 }); };

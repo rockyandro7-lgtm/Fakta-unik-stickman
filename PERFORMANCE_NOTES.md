@@ -715,3 +715,10 @@ Belum ada video 3D di atas median 2D. **Belum bisa disimpulkan 3D penyebabnya**:
 **Aturan keputusan 3D vs 2D (usulan, cek 28-12):** lihat video 3D bertopik "masalah nyata" (Petir, Korek kuping, Tomcat, Telur berdarah, Jambu, Baterai). Kalau mayoritas masih di bawah 158K (jam ke-9,5, slot 05.30) atau 99K (jam ke-21,5, slot 17.30), kembali ke 2D untuk Januari atau bagi dua. Kalau di atas, teruskan 3D.
 
 **Monetisasi (tab Earn, dibaca 23-12):** 13.869 subs, **8,8 juta qualified Shorts views (data 18-12)** dari 10 juta. Angka engaged lifetime sampai 18-12 = 8,80 juta, jadi qualified hampir sama dengan engaged. Engaged sesudahnya: 19-12 660K, 20-12 659K, 21-12 479K, 22-12 308K, jadi **10 juta kemungkinan sudah lewat pada 20-12** dan baru tampil di tab Earn sekitar 25-12 (data tertinggal ±5 hari). Sesudah itu YouTube masih meninjau channel.
+
+## Snapshot 25-12-2026, ±01.55 WIB (Studio lewat Chrome, dibaca singkat sebelum produksi 10 video)
+- 14.186 subscriber. Tab Earn: **9,4 juta qualified Shorts views (data 19-12)** dari 10 juta.
+- Video 3D: **Petir dan HP 46,9K dalam ±8 jam** (tayang 24-12 17.30; 497 like, 1 komentar), Nyamuk ngiung 38K, Voice note 33K, Cegukan 31K, Soda 29K.
+- 48 jam terakhir yang paling banyak: HP dicas 380,3K, Lalat kamar mandi 184,3K, HP di beras 164,4K (ketiganya 2D, "masalah nyata").
+- Petir belum bisa dibandingkan dengan patokan slot 17.30 (99K di jam ke-21,5); baca lagi 28-12 bersama Korek kuping, Tomcat, Telur berdarah, Jambu, Baterai. Belum cukup untuk memutuskan 3D atau 2D.
+- Pemilik minta 10 video berikutnya sebelum data 28-12 ada, jadi batch 4-9 Januari tetap 3D. Kalau 28-12 ternyata 2D lebih baik, naskah dan suaranya bisa dipakai ulang untuk versi 2D sebelum tayang.
