@@ -722,3 +722,9 @@ Belum ada video 3D di atas median 2D. **Belum bisa disimpulkan 3D penyebabnya**:
 - 48 jam terakhir yang paling banyak: HP dicas 380,3K, Lalat kamar mandi 184,3K, HP di beras 164,4K (ketiganya 2D, "masalah nyata").
 - Petir belum bisa dibandingkan dengan patokan slot 17.30 (99K di jam ke-21,5); baca lagi 28-12 bersama Korek kuping, Tomcat, Telur berdarah, Jambu, Baterai. Belum cukup untuk memutuskan 3D atau 2D.
 - Pemilik minta 10 video berikutnya sebelum data 28-12 ada, jadi batch 4-9 Januari tetap 3D. Kalau 28-12 ternyata 2D lebih baik, naskah dan suaranya bisa dipakai ulang untuk versi 2D sebelum tayang.
+
+## Snapshot 25-12-2026, 20.39 WIB (screenshot app Studio, pemilik)
+- 14.641 subscriber. 28 hari terakhir: **19,9 juta views, 179,4K jam tonton, +12,8K subs**, estimated revenue $0.
+- **Tomcat (3D, tayang 25-12 17.30): 156,8K views dalam 3 jam 9 menit**, APV 87,8%, 1,1K like, 5 komentar, ranking 1 dari 10. Sudah di atas median 2D slot 17.30 (99K di jam ke-21,5) dan di atas semua video 3D sebelumnya kecuali Tutup aplikasi (176,9K di jam ke-42). Topiknya kelompok "masalah nyata".
+- **Monetisasi:** tab Earn sekarang punya halaman "Watch Page Ads" dan "Shorts Feed Ads", dua-duanya $0 dengan ikon jam, grafik sampai 24-12. Pagi harinya (±01.55 WIB) tab Earn masih 9,4 dari 10 juta, jadi iklan paling cepat terbuka 25-12. Tanggal modul Shorts disetujui belum dikonfirmasi pemilik.
+- Aturan YouTube (support.google.com/youtube/answer/12504220, dibaca lewat kutipan pencarian): bagi hasil Shorts dihitung mulai tanggal Shorts Monetization Module disetujui; views sebelum itu tidak dibayar. Jadi 19,9 juta views 28 hari ini tidak menghasilkan uang iklan.
