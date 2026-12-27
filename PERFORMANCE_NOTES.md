@@ -735,3 +735,20 @@ Belum ada video 3D di atas median 2D. **Belum bisa disimpulkan 3D penyebabnya**:
 - **Ukuran di naskah kita (`script.json`):** sejak 10-12, 59 dari 60 naskah punya kalimat yang dibuka "Jadi begini" (sebelumnya 4 dari 29), 48 dari 60 punya kalimat analogi "Kayak ...", 60 dari 60 memakai Budi, 58 dari 60 Rani.
 - Bila ditangguhkan: banding paling lambat 21 hari, daftar ulang sesudah 90 hari (answer/9564590). Bukti proses yang bisa dipakai: `NASKAH.md`, `SUMBER.md`, riwayat git.
 - **Usulan, BELUM disetujui pemilik:** mulai batch sesudah 9-1, variasikan pembuka penjelasan, siapa yang menjelaskan, dan ada/tidaknya analogi.
+
+## Snapshot 27-12-2026, 07.50 WIB (screenshot app Studio, pemilik): HARI PERTAMA ADA PENDAPATAN IKLAN
+- Estimated revenue 28 hari (28-11 s.d. 25-12): **$20,05, semuanya dari satu hari: 25-12 waktu Pasifik** (= 25-12 15.00 s.d. 26-12 15.00 WIB). Hari-hari sebelumnya $0. Jadi iklan Shorts **sudah aktif sejak 25-12**; 25-12 itu sendiri belum tentu hari penuh.
+| Video | Tayang (WIB) | Lama tayang di hari itu | Pendapatan |
+|---|---|---|---|
+| Telur berdarah (3D) | 26-12 05.30 | 9,5 jam | $8,57 |
+| Tomcat (3D) | 25-12 17.30 | 21,5 jam | $5,86 |
+| Korek kuping (3D) | 25-12 05.30 | sehari penuh | $1,87 |
+| Petir dan HP (3D) | 24-12 17.30 | sehari penuh | $1,76 |
+| HP dicas (2D) | 15-12 05.30 | sehari penuh | $0,63 |
+| HP di beras (2D) | 18-12 05.30 | sehari penuh | $0,41 |
+| Lainnya (tidak terlihat di screenshot) | | | $0,95 |
+- Empat video 3D terbaru = $18,06 (**90%**). Pendapatan hampir seluruhnya dari video yang baru tayang 1-2 hari, bukan ekor video lama.
+- Views hari itu tidak ada di screenshot, jadi **RPM belum bisa dihitung**. Perkiraan 14-12 (±$1 per hari) jauh terlalu rendah, tetapi satu hari belum bisa dijadikan patokan bulanan.
+- **Untuk cek data 28-12:** baca juga views, engaged views, dan RPM per hari sejak 25-12, serta views Telur berdarah di jam ke-9,5 (patokan 2D 158K) dan Tomcat di jam ke-21,5 (patokan 2D 99K).
+- Aturan pembayaran (bantuan YouTube/AdSense, dibaca lewat kutipan pencarian 27-12): angka di Studio masih perkiraan; angka final masuk AdSense tanggal 7-12 bulan berikutnya, dibayar tanggal 21-26 bila saldo sudah $100, kalau belum digulung ke bulan berikutnya (answer/14728151, adsense/answer/1709858). Saldo $10 memicu PIN lewat pos ke alamat AdSense, 2-4 minggu, wajib dimasukkan dalam 4 bulan (answer/157667). Tanpa data pajak AS, potongan bisa sampai 24% dari seluruh pendapatan (answer/10391362).
+- Mulai 1-2-2027 bagi hasil Shorts bulan itu hanya dibayar bila ada 10 juta qualified views dalam 90 hari terakhir (±111K per hari; terakhir terbaca 308K engaged pada 22-12). Kalau turun di bawah itu, berhenti sementara lalu jalan lagi otomatis (answer/12843009).
