@@ -42,6 +42,7 @@ function stick3d(o) {
     const p = limbPts(side * .055, -.3, side, a1, a2, .155, .155);
     let knee = [p[1][0] * s, -p[1][1] * s, 0], foot = [p[2][0] * s, -p[2][1] * s, 0];
     if (o.sit != null) { knee = V3.add(hip, [0, -.02 * s, .155 * s]); foot = V3.add(knee, [0, -.07 * s, .135 * s]); }
+    const kl = o.kaki && o.kaki[k]; if (kl) { knee = V3.add(hip, V3.mul(kl[0], s)); foot = V3.add(knee, V3.mul(kl[1], s)); }   // o.kaki = {L: [lutut dari pinggul, telapak dari lutut]} satuan s, mis. kaki menjulur dari kasur
     if (ww > 0) {
       const amp = wk.amp || .34, q = ph + (side < 0 ? 0 : Math.PI), th = amp * Math.sin(q), sw = Math.max(0, Math.cos(q - .35)), kb = .06 + .78 * sw * sw;
       const kn = V3.add(hip, [0, -l * Math.cos(th), l * Math.sin(th)]), ft = V3.add(kn, [0, -l * Math.cos(th - kb), l * Math.sin(th - kb)]);

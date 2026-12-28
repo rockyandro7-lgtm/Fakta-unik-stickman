@@ -213,6 +213,17 @@ Cadangan yang tersisa: sakit mata nular lewat tatapan, HP dicas kerasa nyetrum h
 **Dicoret 23-12:** bayam dipanasin lagi jadi racun (sumber bertentangan: BfR Jerman melarang, sumber lain menyebut mitos), kulit telur ngusir cicak (tidak ada penelitian ke dua arah), galon hijau lumutan (masuk perdebatan BPA).
 Musim: 1 Ramadan 1448 H versi Muhammadiyah Senin 8-2-2027 (pemerintah menunggu isbat), jadi topik puasa bisa disiapkan untuk akhir Januari.
 
+## Usulan video full 16:9, 5-7 menit (28-12-2026, permintaan pemilik; BELUM ada yang disetujui)
+Bentuk: satu cerita 4-5 babak yang makin gawat, bukan penjelasan per bab seperti Tidak Tidur 11 Hari (57 views). Judul = kejadian dan taruhannya. Fakta semua topik belum dicek khusus untuk versi panjang.
+| # | Judul (draf) | Dasar | Risiko |
+|---|---|---|---|
+| 1 | Ular Masuk Kamar Jam 2 Malam, Jangan Lakukan Ini (3 konsep thumbnail: `episodes/ular-kamar/`) | Short Ular 2,11 jt, musimnya | Fakta gigitan belum dicek |
+| 2 | HP Kembar, Setahun Kemudian Satu Rusak | Short HP dicas 4,93 jt | Jawaban sudah dikenal, topik HP banyak |
+| 3 | Token Rp100 Ribu Habis 5 Hari, Siapa Pelakunya? | Short AC 1,56 jt | Kulkas dan Magic com hanya 31K |
+| 4 | 14 Hari Perang Lawan Kutu Rambut | Short Kutu rambut 1,19 jt | Penonton lebih sempit |
+| 5 | Puasa Jam per Jam, Badanmu Ngapain Aja? | Ramadan sekitar 8-2-2027 | Belum ada data, topik kesehatan |
+| 6 | Jam 2 Pagi, Siapa yang Bangun di Rumahmu? | Short Ekor cicak 1,08 jt, Semut 713K | Kelompok "penasaran" sering sepi |
+
 ## Seri sejarah perang Indonesia (13-11-2026, sudut pandang: taktik)
 Semua [Perlu cek]. Hindari topik sensitif (1965, Timor Timur, konflik Aceh/GAM modern).
 - **Palagan Ambarawa (1945), taktik supit urang Soedirman** (SUDAH DIRENDER 16-11-2026: `episodes/ambarawa/`, 60,6 dtk, jadwal upload 16-11 18.30-19.30 WIB; rencana 15-12 dibatalkan pemilik)

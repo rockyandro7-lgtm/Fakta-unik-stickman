@@ -65,7 +65,7 @@ void main(){ vec4 w=uM*vec4(aP,1.); vW=w.xyz; vN=uNM*aN; vL=aP; vU=aU; vS=uLVP*w
   const FS = `#version 300 es
 precision highp float; precision highp sampler2DShadow;
 in vec3 vW; in vec3 vN; in vec3 vL; in vec2 vU; in vec4 vS;
-uniform vec3 uCol, uL, uEye, uTint, uShT; uniform float uA, uRecv, uRim, uMode, uFlat, uTx, uS0, uS1;
+uniform vec3 uCol, uL, uEye, uTint, uShT, uMul; uniform float uA, uRecv, uRim, uMode, uFlat, uTx, uS0, uS1;
 uniform vec4 uUVT; uniform sampler2D uTex; uniform sampler2DShadow uSh;
 out vec4 o;
 float shadowAt(vec3 N){
@@ -89,7 +89,7 @@ void main(){
   col*=mix(.93,1.,N.y*.5+.5);
   vec3 V=normalize(uEye-vW);
   col+=pow(1.-clamp(dot(N,V),0.,1.),3.)*uRim*vec3(1.,.96,.88)*(.35+.65*lit);
-  o=vec4(col,a);
+  o=vec4(col*uMul,a);
 }`;
   const VS_LINE = `#version 300 es
 layout(location=0) in vec3 aP; layout(location=3) in vec3 aO;
@@ -171,12 +171,12 @@ precision highp float; void main(){}`;
     });
   }
   const tube = () => lathe('tube', [[1, 0], [1, .5], [1, 1]], 20);
-  // tabung mengikuti garis titik-titik [[x,y,z],...] (rambut, kabel), ujung dibulatkan
+  // tabung mengikuti garis titik-titik [[x,y,z],...] (rambut, kabel), ujung dibulatkan; r boleh fungsi(q 0..1) untuk badan yang mengecil (ular, ekor)
   function path(key, pts, r, seg = 12) {
     return cached('pa:' + key, () => {
       const P = [], N = [], U = [], I = [], K = pts.length; let ref = [0, 0, 1];
       const ring = (c, tg, rr, v) => { let x = V3.cross(ref, tg); if (V3.len(x) < 1e-4) x = V3.cross([1, 0, 0], tg); x = V3.norm(x); const y = V3.cross(tg, x); ref = y; for (let i = 0; i <= seg; i++) { const a = i / seg * TAU, n = V3.add(V3.mul(x, Math.cos(a)), V3.mul(y, Math.sin(a))); P.push(...V3.add(c, V3.mul(n, rr))); N.push(...n); U.push(i / seg, v); } };
-      for (let k = 0; k < K; k++) { const a = pts[Math.max(0, k - 1)], b = pts[Math.min(K - 1, k + 1)]; ring(pts[k], V3.norm(V3.sub(b, a)), r * (k === 0 || k === K - 1 ? .75 : 1), k / (K - 1)); }
+      for (let k = 0; k < K; k++) { const a = pts[Math.max(0, k - 1)], b = pts[Math.min(K - 1, k + 1)]; ring(pts[k], V3.norm(V3.sub(b, a)), typeof r === 'function' ? r(k / (K - 1)) : r * (k === 0 || k === K - 1 ? .75 : 1), k / (K - 1)); }
       for (let k = 0; k < K - 1; k++) for (let i = 0; i < seg; i++) { const a = k * (seg + 1) + i, b = a + 1, c = a + seg + 1, d = c + 1; I.push(a, c, b, b, c, d); }
       return mesh(P, N, U, I);
     });
@@ -235,6 +235,7 @@ precision highp float; void main(){}`;
     S.LVP = M4.mul(M4.ortho(-4.2, 4.2, -4.2, 4.2, 1, 30), M4.lookAt(e, c, [0, 1, 0]));
     if (cam.tint) S.tint = hex(cam.tint);
   }
+  const PUTIH = [1, 1, 1];   // it.mul = [r,g,b] pengali warna per benda (mis. ruangan digelapkan, tokoh tetap terang)
   const add = it => { S.items.push(it); return it; };
   function project(p) { const m = S.VP, x = p[0], y = p[1], z = p[2], w = m[3] * x + m[7] * y + m[11] * z + m[15]; return [((m[0] * x + m[4] * y + m[8] * z + m[12]) / w * .5 + .5) * W, (1 - ((m[1] * x + m[5] * y + m[9] * z + m[13]) / w * .5 + .5)) * H, w]; }
   function render() {
@@ -256,7 +257,7 @@ precision highp float; void main(){}`;
     const draw = it => {
       it.NM = it.NM || M4.nrm(it.M);
       gl.uniformMatrix4fv(u.uM, false, it.M); gl.uniformMatrix3fv(u.uNM, false, it.NM);
-      gl.uniform3fv(u.uCol, hex(it.col || '#ffffff')); gl.uniform1f(u.uA, it.alpha || 1); gl.uniform1f(u.uRecv, it.recv === false ? 0 : 1);
+      gl.uniform3fv(u.uCol, hex(it.col || '#ffffff')); gl.uniform1f(u.uA, it.alpha || 1); gl.uniform3fv(u.uMul, it.mul || PUTIH); gl.uniform1f(u.uRecv, it.recv === false ? 0 : 1);
       gl.uniform1f(u.uRim, it.rim || 0); gl.uniform1f(u.uMode, it.mode || 0); gl.uniform1f(u.uFlat, it.flat || 0);
       gl.uniform1f(u.uS0, it.s0 == null ? S.s0 : it.s0); gl.uniform1f(u.uS1, it.s1 == null ? S.s1 : it.s1);
       gl.uniform4fv(u.uUVT, it.uvt || [1, 1, 0, 0]); gl.bindTexture(gl.TEXTURE_2D, it.tex || white);
