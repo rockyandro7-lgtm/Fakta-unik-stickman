@@ -213,11 +213,11 @@ Cadangan yang tersisa: sakit mata nular lewat tatapan, HP dicas kerasa nyetrum h
 **Dicoret 23-12:** bayam dipanasin lagi jadi racun (sumber bertentangan: BfR Jerman melarang, sumber lain menyebut mitos), kulit telur ngusir cicak (tidak ada penelitian ke dua arah), galon hijau lumutan (masuk perdebatan BPA).
 Musim: 1 Ramadan 1448 H versi Muhammadiyah Senin 8-2-2027 (pemerintah menunggu isbat), jadi topik puasa bisa disiapkan untuk akhir Januari.
 
-## Usulan video full 16:9, 5-7 menit (28-12-2026, permintaan pemilik; BELUM ada yang disetujui)
+## Usulan video full 16:9, 5-7 menit (28-12-2026, permintaan pemilik; nomor 1 sedang dikerjakan)
 Bentuk: satu cerita 4-5 babak yang makin gawat, bukan penjelasan per bab seperti Tidak Tidur 11 Hari (57 views). Judul = kejadian dan taruhannya. Fakta semua topik belum dicek khusus untuk versi panjang.
 | # | Judul (draf) | Dasar | Risiko |
 |---|---|---|---|
-| 1 | Ular Masuk Kamar Jam 2 Malam, Jangan Lakukan Ini (3 konsep thumbnail: `episodes/ular-kamar/`) | Short Ular 2,11 jt, musimnya | Fakta gigitan belum dicek |
+| 1 | Ular Masuk Kamar Jam 2 Malam, Harus Gimana? (thumbnail C dipilih pemilik 28-12, naskah draf di `episodes/ular-kamar/`) | Short Ular 2,11 jt, musimnya | Dua angka baru punya satu sumber |
 | 2 | HP Kembar, Setahun Kemudian Satu Rusak | Short HP dicas 4,93 jt | Jawaban sudah dikenal, topik HP banyak |
 | 3 | Token Rp100 Ribu Habis 5 Hari, Siapa Pelakunya? | Short AC 1,56 jt | Kulkas dan Magic com hanya 31K |
 | 4 | 14 Hari Perang Lawan Kutu Rambut | Short Kutu rambut 1,19 jt | Penonton lebih sempit |
