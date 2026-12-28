@@ -752,3 +752,42 @@ Belum ada video 3D di atas median 2D. **Belum bisa disimpulkan 3D penyebabnya**:
 - **Untuk cek data 28-12:** baca juga views, engaged views, dan RPM per hari sejak 25-12, serta views Telur berdarah di jam ke-9,5 (patokan 2D 158K) dan Tomcat di jam ke-21,5 (patokan 2D 99K).
 - Aturan pembayaran (bantuan YouTube/AdSense, dibaca lewat kutipan pencarian 27-12): angka di Studio masih perkiraan; angka final masuk AdSense tanggal 7-12 bulan berikutnya, dibayar tanggal 21-26 bila saldo sudah $100, kalau belum digulung ke bulan berikutnya (answer/14728151, adsense/answer/1709858). Saldo $10 memicu PIN lewat pos ke alamat AdSense, 2-4 minggu, wajib dimasukkan dalam 4 bulan (answer/157667). Tanpa data pajak AS, potongan bisa sampai 24% dari seluruh pendapatan (answer/10391362).
 - Mulai 1-2-2027 bagi hasil Shorts bulan itu hanya dibayar bila ada 10 juta qualified views dalam 90 hari terakhir (±111K per hari; terakhir terbaca 308K engaged pada 22-12). Kalau turun di bawah itu, berhenti sementara lalu jalan lagi otomatis (answer/12843009).
+
+## Snapshot 28-12-2026, ±20.10 WIB (Studio lewat Chrome, tugas terjadwal): KEPUTUSAN 3D vs 2D
+**Hasil aturan 23-12: 5 dari 6 video 3D bertopik "masalah nyata" di atas batas slotnya, jadi menurut aturan 3D diteruskan.** Keputusan akhir menunggu pemilik.
+
+| Video 3D (masalah nyata) | Tayang | Views hari Studio pertama | Batas (median 2D) | Hasil | Total s.d. 27-12 | Stayed | APV |
+|---|---|---|---|---|---|---|---|
+| Korek kuping | 25-12 05.30 | 107.804 | 158K | di bawah | 366.124 | 83,9% | 92% |
+| Telur berdarah | 26-12 05.30 | 902.027 | 158K | di atas | 1.978.532 | 85,7% | 92% |
+| Jambu berulat | 27-12 05.30 | 326.526 | 158K | di atas | 478.054 | 87,1% | 89% |
+| Petir dan HP | 24-12 17.30 | 187.891 | 99K | di atas | 452.313 | 81,0% | 90% |
+| Tomcat | 25-12 17.30 | 599.374 | 99K | di atas | 864.523 | 83,9% | 87% |
+| Baterai dijemur | 27-12 17.30 | 146.843 | 99K | di atas | 146.843 | 81,4% | belum tersedia |
+
+Pembanding (3D, topik penasaran, tidak dihitung): Cegukan (24-12 05.30) 29.187 di hari pertama, total 38.926, stayed 80,9%, APV 86%. Kretek jari (26-12 17.30) 134.112, total 167.771, stayed 86,5%, APV 89%.
+Hari pertama = jam ke-9,5 (slot 05.30) atau jam ke-21,5 (slot 17.30). Hari Studio 27-12 sudah berganti 15.00 WIB dan sudah tampil; angkanya masih bisa bergeser sedikit.
+
+**Pembanding yang lebih adil (2D yang topiknya juga "masalah nyata", angka dari snapshot 23-12):**
+| Slot | Median 2D masalah nyata | Median 3D masalah nyata (video di atas) |
+|---|---|---|
+| 05.30 | 242K (6 video) | 327K (3 video) |
+| 17.30 | 177K (4 video) | 188K (3 video) |
+Dengan patokan ini 4 dari 6 di atas (Korek kuping dan Baterai di bawah), selisihnya kecil di slot 17.30. **Jadi yang terbukti hanya "3D tidak terlihat lebih buruk", bukan "3D menaikkan views".**
+
+**Keterbatasan:** hanya 6 video (3 per slot); topik ikut berpengaruh (batas 158K/99K memakai campuran topik, sedangkan enam video ini semuanya masalah nyata); minggu Natal/libur bisa mengubah penonton; tidak ada video 2D baru yang tayang di minggu yang sama. Tutup aplikasi (3D, masalah nyata, 139K di slot 05.30) tayang sebelum aturan dibuat, jadi tidak dihitung, tetapi angkanya di bawah batas.
+**Uji dugaan topik:** Cegukan sepi sesuai dugaan, Kretek jari tidak (di atas 99K dan hampir menyamai Baterai). Uban dan Begadang belum bisa dicek.
+
+**Channel per hari (waktu Pasifik):**
+| Hari | Views | Engaged | Estimasi pendapatan | Per 1.000 views | Per 1.000 engaged |
+|---|---|---|---|---|---|
+| 21-12 | 958.410 | 478.296 | - | | |
+| 22-12 | 611.547 | 307.771 | - | | |
+| 23-12 | 648.722 | 330.204 | - | | |
+| 24-12 | 562.579 | 287.273 | - | | |
+| 25-12 | 2.091.323 | 1.083.750 | $20,05 | $0,0096 | $0,0185 |
+| 26-12 | 1.876.306 | 984.860 | $18,80 | $0,0100 | $0,0191 |
+| 27-12 | 732.690 | 383.517 | belum tampil | | |
+- Total pendapatan $38,85: Telur berdarah $17,65, Tomcat $8,11, Jambu $3,18, Korek kuping $2,29, Petir $2,27. Kolom per 1.000 dihitung sendiri (pendapatan dibagi views/engaged), baru dua hari.
+- 16.911 subscriber, 28 hari: 23,4 juta views, 211,9K jam tonton.
+- **Perlu tindakan pemilik:** Studio menampilkan pemberitahuan untuk masuk ke akun AdSense dan memverifikasi identitas; menurut pemberitahuan itu wajib supaya pembayaran dan monetisasi berlanjut.
