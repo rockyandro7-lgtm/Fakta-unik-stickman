@@ -7,7 +7,7 @@ function adegan(ctx, t, segs, tEnd) {
   const u = t - segs[i][0]; draw3d(ctx, cam, () => { R = segs[i][4](t, u); }); if (segs[i][5]) segs[i][5](ctx, t, u, R); return i;
 }
 const pasTag = s => Math.min(140, Math.round(1500 / Math.max(6, s.length)));
-const TG = (ctx, t, L) => (L || []).forEach(([s, a, b, col, y, size, rot]) => tag(ctx, s, win(t, a, b), col || '#ffffff', W / 2, y || (window.REEL || {}).TAG_Y || 290, size || pasTag(s), rot == null ? .025 : rot));
+const TG = (ctx, t, L) => (L || []).forEach(([s, a, b, col, y, size, rot, x]) => tag(ctx, s, win(t, a, b), col || '#ffffff', x || W / 2, y || (window.REEL || {}).TAG_Y || 290, size || pasTag(s), rot == null ? .025 : rot));
 const BR = (a, b, o, segs, tags, post) => SH(a, b, o || {}, (ctx, lt, t) => { adegan(ctx, t, segs, b); if (post) post(ctx, t); TG(ctx, t, tags); });
 // lengan siap pakai (satuan meter dari kaki tokoh)
 const LG = { turun: [.3, -.12], siap: lok(.2, .6, .2, [.9, -.4, 0]), dada: lok(.18, .96, .24, [.9, -.5, 0]), pinggang: lok(.17, .55, .2, [.9, -.4, 0]), tunjuk: lok(.24, 1.02, .3, [.9, -.6, 0]), atas: lok(.36, 1.24, .1, [1, -.2, 0]), lebar: lok(.42, .9, .14, [.9, -.4, 0]), pipi: lok(.24, 1.04, .22, [1, -.6, 0]), kepala: lok(.2, 1.42, .06, [1.2, .2, 0]), dagu: lok(.07, .93, .27, [.9, -.7, 0]), hidung: lok(.02, 1.1, .33, [1, -.8, 0]) };

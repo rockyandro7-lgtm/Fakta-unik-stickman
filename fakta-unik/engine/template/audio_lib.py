@@ -12,7 +12,8 @@ def toNew(x):
     for i in range(len(A) - 1):
         if x <= A[i + 1][0]: k = (x - A[i][0]) / (A[i + 1][0] - A[i][0]); return A[i][1] + k * (A[i + 1][1] - A[i][1])
     return x - A[-1][0] + A[-1][1]
-DUR = (WARP['new_end'] + 0.6 if WARP else 40.0) + 0.6
+EKOR = 0.6   # detik sesudah kata terakhir; samakan dengan EKOR di web/config.js bila diubah
+DUR = (WARP['new_end'] + EKOR if WARP else 40.0) + 0.6
 N = int(DUR * SR)
 rng = np.random.default_rng(3)
 def T(n): return np.arange(n) / SR

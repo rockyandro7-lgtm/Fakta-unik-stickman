@@ -1,11 +1,11 @@
-# Naskah video full: Ular masuk kamar jam 2 malam (28-12-2026, DRAF, menunggu persetujuan pemilik)
+# Naskah video full: Ular masuk kamar jam 2 malam (disetujui pemilik 28-12-2026, sudah dirender)
 
 Video full 16:9 pertama sejak Tidak Tidur 11 Hari. Pemilik memilih thumbnail C "JANGAN GERAK!" (28-12-2026).
 Judul: **Ular Masuk Kamar Jam 2 Malam, Harus Gimana?** (diganti dari "..., Jangan Lakukan Ini" supaya kata "Jangan" tidak dua kali).
 Tokoh Budi, Rani, Ibu + petugas damkar. Tanpa CTA, tanpa taruhan.
 
 Bentuk: satu malam yang makin gawat, 7 babak. Tiap babak ditutup pertanyaan yang baru terjawab di babak berikutnya. Petunjuk "tikus di plafon udah nggak berisik" ditanam di pembuka dan dibayar di babak 7.
-Perkiraan 5,5 menit menurut kecepatan suara Shorts (2,29 kata per detik), ±6 menit dengan jeda. Sumber tiap klaim: `SUMBER.md`. Teks mentah: `naskah.json`.
+Durasi jadi 5 menit 56 detik (suara 354,3 dtk). Waktu tiap babak di judul bagian di bawah adalah perkiraan sebelum suara dibuat; waktu sebenarnya ada di `YOUTUBE_METADATA.md`. Sumber tiap klaim: `SUMBER.md`. Teks mentah: `naskah.json`.
 
 ## Pembuka (mulai ±0:00)
 Gambar: Adegan thumbnail C: Budi duduk di kasur, kobra berdiri di atas selimutnya. Muncul di detik ke-5, bukan disimpan.
@@ -116,6 +116,11 @@ Pertanyaan yang bikin lanjut: Tamat; layar akhir tanpa ajakan di suara.
 - Teks layar di babak 4 dan 7: "112 atau nomor damkar kotamu" (layanan 112 berbeda antardaerah).
 - Deskripsi wajib: "Bukan pengganti saran dokter. Kalau digigit atau kena semburan, langsung ke rumah sakit. Jangan tangkap ular sendiri."
 
-## Yang perlu disiapkan kalau disetujui
-- Mesin 3D di `engine/template_landscape` (belum ada), set kamar malam versi lebar, petugas damkar, kolong kasur, dunia dalam kaki.
-- Suara: ±5.000 karakter. Dengan promo 50% konektor (sampai 31-12-2026) ±2.700 kredit, sesudahnya ±5.000.
+## Produksi (16:9, 3D)
+- **Ukuran layar lewat `web/config.js` (`window.REEL`)**: 1920x1080, 24 fps, caption 4 kata di y 985, `EKOR` 1,6 dtk sesudah kata terakhir (samakan dengan `EKOR` di `audio_lib.py`). `gl3d.js`, `adegan3d.js`, `shots_base.js`, `bantu3d.js`, `main.js` membaca `REEL`; tanpa `config.js` hasilnya tetap 1080x1920 seperti Shorts.
+- **Set dan benda:** `web/ularkamar3d.js` (kamar Budi malam/siang `kamarU`, lorong `lorongU`, dapur, kantor damkar, plafon, gedung, kaki, telur kobra, petugas `damkarU`), `web/ular3d.js` (badan dan kepala ular). Shot di `web/shots.js`: `U(baris, w => [[waktu, kamA, kamB, opsi, gambar3D, gambar2D], ...], w => [[tulisan, mulai, selesai, warna, y, ukuran, miring, x], ...])`, dan `w('kata', geser, ke-n)` membaca waktu kata di baris itu.
+- **Suara:** ElevenLabs eleven_v4, voice Jonathan Wiratama, satu kali generate (2.534 kredit), prompt `audio/prompt.txt`. Ejaan: `hape`; angka `dua ribu dua puluh empat`, `seratus tiga puluh`, `seratus lima puluh enam` di prompt, angka biasa di caption.
+- **Buat ulang `audio/vo.wav`** (tidak di-commit), dari folder episode: `T=../../fakta-unik/tools/sync; J=$(python3 kata.py); rm -f audio/words_ref.json; python3 $T/tighten.py audio/vo_raw.mp3 --keep .3 --jeda "$J"; python3 $T/mapwords.py scribe_raw.json; python3 $T/snaponset.py scribe_words.json; python3 ../../fakta-unik/engine/tools/align_scribe.py scribe_words.json; python3 $T/mulut.py`. `--jeda` memberi napas panjang di jeda yang memang dramatis ("Kosong.", "Tumpukannya gerak.").
+- **Render:** Linux `bash fakta-unik/engine/make.sh episodes/ular-kamar` (tanpa GPU ±20 menit dengan 4 pekerja).
+- Pemeriksaan: `cek_irama.js` (`DAFTAR=1` mencetak semua waktu potongan), `cek_tepi.js` (`LANGKAH=24 BAGIAN=0/4` untuk dibagi 4 proses), `cek_kata.py`, `cek_nama.py`, `cek_sfx.py`. Tepi hitam di 92-94 (kolong kasur) dan 215-216 (adegan "kayak di film" berbingkai) memang disengaja.
+- **Beda irama dari Shorts:** rata-rata 2,0 dtk per gambar, paling lama 3,8 dtk, tulisan babak kecil di kiri atas, tanpa loop.

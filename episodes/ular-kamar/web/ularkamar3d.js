@@ -11,6 +11,7 @@ function pintuU(x, z, o = {}) {
   for (const s of [-1, 1]) A(M4.T(s * (w / 2 + .06), h / 2 + .03, .03), { mesh: G3.mesh.rbox(.12, h + .06, .14, .02), col: '#8a5a34', line: .01 });
   A(M4.T(0, h + .1, .03), { mesh: G3.mesh.rbox(w + .24, .13, .14, .02), col: '#8a5a34', line: .01 });
   A(M4.T(0, h / 2, -.01), { mesh: G3.mesh.rbox(w, h, .02, .005), col: o.dalam || '#1d1730', flat: 1, recv: false, cast: false });
+  A(M4.T(0, .065, .028), { mesh: G3.mesh.rbox(w - .005, .13, .01, .003), col: o.dalam || '#1d1730', flat: 1, recv: false, cast: false });
   const hh = h - cl; B(M4.T(w / 2, cl + hh / 2, 0), { mesh: G3.mesh.rbox(w - .01, hh - .01, .055, .02), col, line: .01, rim: .15 });
   for (const [y, k] of [[.3, .36], [.75, .38]]) { B(M4.T(w / 2, h * y, .028), { mesh: G3.mesh.rbox(w * .7, h * k, .018, .012), col: mixC(col, '#8a5a34', .35), line: .006 }); B(M4.T(w / 2, h * y, .036), { mesh: G3.mesh.rbox(w * .6, h * k - .09, .02, .012), col: mixC(col, '#ffffff', .12), line: .005 }); }
   B(M4.chain(M4.T(w - .09, h * .49, .07), M4.S(.04)), { mesh: SPH(), col: '#ffd23a', line: .007, rim: .5 });
@@ -81,7 +82,7 @@ function lorongU(t, o = {}) {
   }, o.m || [.93, .87, .86]);
   return P;
 }
-const hangat = (ctx, a = .34) => sinarU(ctx, [1.5, 2.1, -1.1], 760, '255,214,130', a);
+const hangat = (ctx, a = .22) => sinarU(ctx, [1.5, 2.12, -1.1], 330, '255,214,130', a);
 // cahaya lembut di titik dunia p (dipanggil di layar)
 function sinarU(ctx, p, r, col = '255,240,170', a = .5) { const q = G3.project(p); if (q[2] <= .05) return; scr(ctx, c => { c.globalCompositeOperation = 'lighter'; const g = c.createRadialGradient(q[0], q[1], 0, q[0], q[1], r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`); c.fillStyle = g; c.fillRect(0, 0, W, H); }); }
 const vinyetU = (ctx, a = .55) => scr(ctx, ctx2 => { const g = ctx2.createRadialGradient(W / 2, H / 2, H * .5, W / 2, H / 2, W * .62); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(8,4,30,${a})`); ctx2.fillStyle = g; ctx2.fillRect(0, 0, W, H); });
@@ -158,5 +159,5 @@ const garisBelah = ctx => scr(ctx, c => { line(c, W / 2 + 50, -10, W / 2 - 50, H
 // hujan garis-garis di layar
 function hujanU(ctx, t, k = 1) { if (k <= 0) return; scr(ctx, c => { const R = rng(4); c.strokeStyle = `rgba(210,232,255,${.5 * k})`; c.lineCap = 'round'; for (let i = 0; i < 90; i++) { const x = R() * (W + 300), v = 1500 + R() * 900, y = (R() * 1400 + t * v) % 1400 - 200; c.lineWidth = 3 + R() * 4; c.beginPath(); c.moveTo(x - y * .16, y); c.lineTo(x - y * .16 - 12, y + 72); c.stroke(); } }); }
 // satu baris naskah = satu SH. U(i, w => [[awal | kamera..., ]], w => tulisan, o). w('kata', geser, ke-n) = waktu kata di baris itu
-const AKHIR = window.WARP ? WARP.new_end + .6 : ENDT, lsU = i => LN[i] ? ls(i) : AKHIR;
+const AKHIR = window.WARP ? WARP.new_end + 1.6 : ENDT, lsU = i => LN[i] ? ls(i) : AKHIR;
 function U(i, segs, tags, o = {}) { const w = (s, d = 0, n = 0) => wt(i, s, d, n), a = lsU(i), b = lsU(i + 1), S = segs(w, a, b); if (S[0][0] == null) S[0][0] = a; BR(a, b, o, S, tags ? tags(w, a, b).map(g => { const z = g.slice(); if (z[2] == null) z[2] = b + .1; return z; }) : null, o.post ? (ctx, t) => o.post(ctx, t, w, a, b) : null); }
