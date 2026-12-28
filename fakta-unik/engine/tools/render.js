@@ -5,9 +5,12 @@ const { spawn } = require('child_process');
 const fs = require('fs');
 (async () => {
   const mode = process.argv[2];
-  const browser = await chromium.launch({ ...(process.env.CHROME ? { executablePath: process.env.CHROME } : {}), args: ['--allow-file-access-from-files'] });
+  // episode 3D (web/index.html memuat gl3d.js) di Linux tanpa GPU: WebGL2 lewat SwiftShader (28-12-2026)
+  const is3d = fs.readFileSync('web/index.html', 'utf8').includes('gl3d.js');
+  const args = ['--allow-file-access-from-files'].concat(is3d ? ['--ignore-gpu-blocklist', '--enable-webgl', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : []);
+  const browser = await chromium.launch({ ...(process.env.CHROME ? { executablePath: process.env.CHROME } : {}), args });
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
-  page.on('console', m => console.log('[page]', m.text()));
+  page.on('console', m => { if (!m.text().includes('GL Driver Message')) console.log('[page]', m.text()); });
   page.on('pageerror', e => console.log('[err]', e.message));
   await page.goto('file://' + process.cwd() + '/web/index.html');
   await page.evaluate(async () => { await document.fonts.load('700 40px Poppins'); await document.fonts.load('700 40px Lora'); await document.fonts.load('600 40px Lora'); });

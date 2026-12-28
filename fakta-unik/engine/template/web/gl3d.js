@@ -56,6 +56,7 @@ const G3 = (() => {
   const aniso = gl.getExtension('EXT_texture_filter_anisotropic');
   gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
 
+  const RCG = window.REEL || {}, PCF = RCG.PCF || 2;   // kelembutan tepi bayangan; 1 = sepertiga lebih cepat di mesin tanpa GPU (config.js)
   // ---------- shader ----------
   const VS = `#version 300 es
 layout(location=0) in vec3 aP; layout(location=1) in vec3 aN; layout(location=2) in vec2 aU;
@@ -72,8 +73,8 @@ float shadowAt(vec3 N){
   vec3 p=vS.xyz/vS.w*.5+.5;
   if(p.x<0.||p.x>1.||p.y<0.||p.y>1.||p.z>1.) return 1.;
   float b=.0006+.0022*(1.-clamp(dot(N,uL),0.,1.)); float s=0.;
-  for(int i=-2;i<=2;i++) for(int j=-2;j<=2;j++) s+=texture(uSh, vec3(p.xy+vec2(float(i),float(j))*uTx, p.z-b));
-  return s/25.;
+  for(int i=-${PCF};i<=${PCF};i++) for(int j=-${PCF};j<=${PCF};j++) s+=texture(uSh, vec3(p.xy+vec2(float(i),float(j))*uTx, p.z-b));
+  return s/${(2 * PCF + 1) ** 2}.;
 }
 void main(){
   vec3 N=normalize(vN); if(!gl_FrontFacing) N=-N;
@@ -125,14 +126,16 @@ precision highp float; void main(){}`;
       if (fx * (nrm[a] + nrm[b] + nrm[c]) + fy * (nrm[a + 1] + nrm[b + 1] + nrm[c + 1]) + fz * (nrm[a + 2] + nrm[b + 2] + nrm[c + 2]) < 0) { const k = idx[t + 1]; idx[t + 1] = idx[t + 2]; idx[t + 2] = k; }
     }
     const vao = gl.createVertexArray(); gl.bindVertexArray(vao);
-    const buf = (data, loc, n) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data), gl.STATIC_DRAW); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, 0, 0); };
+    const bufs = [], buf = (data, loc, n) => { const b = gl.createBuffer(); bufs.push(b); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data), gl.STATIC_DRAW); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, 0, 0); };
     buf(pos, 0, 3); buf(nrm, 1, 3); buf(uv, 2, 2); buf(on || nrm, 3, 3);
-    const ib = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint32Array(idx), gl.STATIC_DRAW);
+    const ib = gl.createBuffer(); bufs.push(ib); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint32Array(idx), gl.STATIC_DRAW);
     gl.bindVertexArray(null);
-    return { vao, n: idx.length };
+    return { vao, n: idx.length, bufs };
   }
   const cache = {};
   const cached = (key, f) => cache[key] || (cache[key] = f());
+  // buang mesh ber-key supaya panggilan berikutnya membangun ulang (bentuk yang berubah tiap frame, mis. badan ular merayap)
+  const lupa = key => { const m = cache[key]; if (!m) return; gl.deleteVertexArray(m.vao); for (const b of m.bufs || []) gl.deleteBuffer(b); delete cache[key]; };
   const grid = (nu, nv, f) => { // f(u,v) -> [p, n, uv]
     const P = [], N = [], U = [], I = [];
     for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) { const [p, n, uv] = f(i / nu, j / nv); P.push(...p); N.push(...n); U.push(...uv); }
@@ -219,7 +222,7 @@ precision highp float; void main(){}`;
   }
 
   // ---------- bayangan ----------
-  const SM = 4096, shTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, shTex);
+  const SM = RCG.SM || 4096, shTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, shTex);
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.DEPTH_COMPONENT32F, SM, SM, 0, gl.DEPTH_COMPONENT, gl.FLOAT, null);
   for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_COMPARE_MODE, gl.COMPARE_REF_TO_TEXTURE], [gl.TEXTURE_COMPARE_FUNC, gl.LEQUAL]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
   const shFB = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, shFB); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.TEXTURE_2D, shTex, 0);
@@ -252,7 +255,7 @@ precision highp float; void main(){}`;
     const bg = hex(S.bg); gl.clearColor(bg[0], bg[1], bg[2], 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.useProgram(PM.p); const u = PM.u;
     gl.uniformMatrix4fv(u.uVP, false, S.VP); gl.uniformMatrix4fv(u.uLVP, false, S.LVP); gl.uniform3fv(u.uL, S.L); gl.uniform3fv(u.uEye, S.eye); gl.uniform3fv(u.uTint, S.tint); gl.uniform3fv(u.uShT, S.shT);
-    gl.uniform1f(u.uTx, 1.1 / SM); gl.uniform1i(u.uTex, 0); gl.uniform1i(u.uSh, 1);
+    gl.uniform1f(u.uTx, (PCF > 1 ? 1.1 : 1.6) / SM); gl.uniform1i(u.uTex, 0); gl.uniform1i(u.uSh, 1);
     gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, shTex); gl.activeTexture(gl.TEXTURE0);
     const draw = it => {
       it.NM = it.NM || M4.nrm(it.M);
@@ -280,5 +283,5 @@ precision highp float; void main(){}`;
     }
     gl.bindVertexArray(null);
   }
-  return { canvas, gl, info, begin, add, render, project, tex, hex, S, mesh: { sphere, cap, rbox, lathe, tube, plane, path, slab } };
+  return { canvas, gl, info, begin, add, render, project, tex, hex, S, mesh: { sphere, cap, rbox, lathe, tube, plane, path, slab, lupa } };
 })();
