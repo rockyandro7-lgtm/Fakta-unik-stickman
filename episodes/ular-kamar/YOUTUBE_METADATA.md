@@ -44,5 +44,5 @@ ular masuk kamar, ular masuk rumah, ular kobra, kobra jawa, kobra masuk rumah, c
 - `thumbnail_full_C.jpg` (1280x720): "JANGAN GERAK!", dipilih pemilik 28-12. Adegannya ada di detik ke-6 video.
 
 ## Data pendukung
-- 1920x1080, 24 fps, 179 gambar (rata-rata 2,0 dtk), 200 efek bunyi (5,6 per 10 dtk). MP4 tidak di-commit.
+- 1920x1080, 24 fps, 179 gambar (rata-rata 2,0 dtk), 200 efek bunyi (5,6 per 10 dtk). `ular-kamar.mp4` 90 MB (**upload yang ini**), `ular-kamar_kecil.mp4` 31 MB (1280x720, hanya untuk dilihat). MP4 tidak di-commit.
 - Tanpa CTA, tanpa taruhan. Sumber fakta: `SUMBER.md`.

@@ -43,5 +43,8 @@ if [ "$SZ" -gt 95000000 ]; then
 fi
 # versi kecil untuk dikirim ke pemilik (wajib dilampirkan otomatis bersama MP4 asli, permintaan pemilik 21-11-2026)
 echo "== versi kecil"
-ffmpeg -v error -y -i "$NAME.mp4" -c:v libx264 -preset slow -crf 24 -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart "${NAME}_kecil.part.mp4"
+KECIL=(-c:v libx264 -preset slow -crf 24)
+# video full (> 2,5 menit): turunkan ke lebar 1280, kalau tidak "kecil"-nya hampir sebesar aslinya
+[ "$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$NAME.mp4" | cut -d. -f1)" -gt 150 ] && KECIL=(-vf scale=1280:-2 -c:v libx264 -preset medium -crf 27)
+ffmpeg -v error -y -i "$NAME.mp4" "${KECIL[@]}" -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart "${NAME}_kecil.part.mp4"
 mv "${NAME}_kecil.part.mp4" "${NAME}_kecil.mp4"; echo "kecil: $DIR/${NAME}_kecil.mp4 ($(du -h "${NAME}_kecil.mp4" | cut -f1))"
